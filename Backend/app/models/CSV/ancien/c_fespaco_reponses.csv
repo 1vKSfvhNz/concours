@@ -1,0 +1,477 @@
+id_question;texte_reponse;est_correcte;ordre_affichage;annee
+1;1968;false;1;2026
+1;1969;true;2;2026
+1;1970;false;3;2026
+1;1972;false;4;2026
+2;1969;false;1;2026
+2;1970;false;2;2026
+2;1972;true;3;2026
+2;1973;false;4;2026
+3;Chaque année;false;1;2026
+3;Tous les trois ans;false;2;2026
+3;Tous les deux ans;true;3;2026
+3;Tous les cinq ans;false;4;2026
+4;En janvier des années paires;false;1;2026
+4;En février des années paires;false;2;2026
+4;En février des années impaires;true;3;2026
+4;En mars des années impaires;false;4;2026
+5;Mariam Traoré;false;1;2026
+5;Alimata Salembéré;true;2;2026
+5;Aminata Diallo;false;3;2026
+5;Monique Ilboudo;false;4;2026
+6;Fillipe Sawadogo;false;1;2026
+6;Baba Hama;false;2;2026
+6;Louis Tombiano;true;3;2026
+6;Michel Ouédraogo;false;4;2026
+7;Michel Ouédraogo;false;1;2026
+7;Baba Hama;true;2;2026
+7;Ardiouma Soma;false;3;2026
+7;Alex Moussa Sawadogo;false;4;2026
+8;Culture et politique;false;1;2026
+8;Festival et colloque;false;2;2026
+8;Institution et festival;true;3;2026
+8;Cinéma et télévision;false;4;2026
+9;1969;false;1;2026
+9;1970;false;2;2026
+9;1972;true;3;2026
+9;1973;false;4;2026
+10;Baara;false;1;2026
+10;Muna Moto;false;2;2026
+10;Le Wazzou polygame;true;3;2026
+10;Sarraounia;false;4;2026
+11;1976;false;1;2026
+11;1979;true;2;2026
+11;1981;false;3;2026
+11;1983;false;4;2026
+12;Buud Yam;false;1;2026
+12;Tilaï;true;2;2026
+12;Guimba;false;3;2026
+12;Finyè;false;4;2026
+13;Cinéma et libertés;false;1;2026
+13;Cinéma et identité culturelle;false;2;2026
+13;Cinéma, enfance et jeunesse;true;3;2026
+13;Cinéma et environnement;false;4;2026
+14;1995;false;1;2026
+14;1997;true;2;2026
+14;1999;false;3;2026
+14;2001;false;4;2026
+15;2001;false;1;2026
+15;2003;false;2;2026
+15;2005;true;3;2026
+15;2007;false;4;2026
+16;2007;false;1;2026
+16;2009;true;2;2026
+16;2011;false;3;2026
+16;2013;false;4;2026
+17;2017;false;1;2026
+17;2018;false;2;2026
+17;2019;true;3;2026
+17;2021;false;4;2026
+18;Cinémas d'Afrique et identités culturelles;false;1;2026
+18;Cinéma africain et marchés;false;2;2026
+18;Cinémas d'Afrique et culture de la paix;true;3;2026
+18;Cinéma africain et diversité culturelle;false;4;2026
+19;Du 20 au 28 février 2025;false;1;2026
+19;Du 22 février au 1er mars 2025;true;2;2026
+19;Du 25 février au 3 mars 2025;false;3;2026
+19;Du 1er au 8 mars 2025;false;4;2026
+20;Ashkal;false;1;2026
+20;Félicité;false;2;2026
+20;Katanga, la danse des scorpions;true;3;2026
+20;The Mercy of the Jungle;false;4;2026
+21;5 jours;false;1;2026
+21;7 jours;true;2;2026
+21;10 jours;false;3;2026
+21;14 jours;false;4;2026
+22;Comité national du cinéma;false;1;2026
+22;Ministère de la Culture;false;2;2026
+22;Délégation générale du FESPACO;true;3;2026
+22;Union africaine du cinéma;false;4;2026
+23;Ardiouma Soma;false;1;2026
+23;Michel Ouédraogo;false;2;2026
+23;Gervais Hien;true;3;2026
+23;Alex Moussa Sawadogo;false;4;2026
+24;Baba Hama;false;1;2026
+24;Michel Ouédraogo;false;2;2026
+24;Ardiouma Soma;false;3;2026
+24;Alex Moussa Sawadogo;true;4;2026
+25;3e FESPACO;false;1;2026
+25;4e FESPACO;true;2;2026
+25;5e FESPACO;false;3;2026
+25;6e FESPACO;false;4;2026
+26;1969;false;1;2026
+26;1970;false;2;2026
+26;1972;true;3;2026
+26;1973;false;4;2026
+27;Ali Zaoua;false;1;2026
+27;Sarraounia;false;2;2026
+27;Les Mille et Une Mains;true;3;2026
+27;Heritage Africa;false;4;2026
+28;1973;false;1;2026
+28;1976;true;2;2026
+28;1979;false;3;2026
+28;1981;false;4;2026
+29;1979;false;1;2026
+29;1981;true;2;2026
+29;1983;false;3;2026
+29;1985;false;4;2026
+30;1983;false;1;2026
+30;1985;true;2;2026
+30;1987;false;3;2026
+30;1989;false;4;2026
+31;Guimba;false;1;2026
+31;Sarraounia;false;2;2026
+31;Histoire d'une rencontre;true;3;2026
+31;Pièces d'identités;false;4;2026
+32;1985;false;1;2026
+32;1987;true;2;2026
+32;1989;false;3;2026
+32;1991;false;4;2026
+33;Cameroun;false;1;2026
+33;Ghana;true;2;2026
+33;Côte d'Ivoire;false;3;2026
+33;Mali;false;4;2026
+34;1991;false;1;2026
+34;1993;true;2;2026
+34;1995;false;3;2026
+34;1997;false;4;2026
+35;Djeli;false;1;2026
+35;Au nom du Christ;true;2;2026
+35;Guimba;false;3;2026
+35;Tilaï;false;4;2026
+36;1993;false;1;2026
+36;1995;true;2;2026
+36;1997;false;3;2026
+36;1999;false;4;2026
+37;Cameroun;false;1;2026
+37;Mali;false;2;2026
+37;RDC;true;3;2026
+37;Nigeria;false;4;2026
+38;1999;false;1;2026
+38;2001;true;2;2026
+38;2003;false;3;2026
+38;2005;false;4;2026
+39;Mali;false;1;2026
+39;Niger;false;2;2026
+39;Tchad;true;3;2026
+39;Sénégal;false;4;2026
+40;Nigeria;false;1;2026
+40;Ghana;false;2;2026
+40;Afrique du Sud;true;3;2026
+40;Rwanda;false;4;2026
+41;Le ministère de la Culture;false;1;2026
+41;Un groupe de journalistes;false;2;2026
+41;Un groupe de cinéphiles;true;3;2026
+41;Une association panafricaine;false;4;2026
+42;Cinéma mondial;false;1;2026
+42;Cinéma africain;true;2;2026
+42;Cinéma francophone;false;3;2026
+42;Cinéma du tiers-monde;false;4;2026
+43;2e;false;1;2026
+43;3e;true;2;2026
+43;4e;false;3;2026
+43;5e;false;4;2026
+44;De la colonisation;false;1;2026
+44;De la guerre;false;2;2026
+44;De la polygamie;true;3;2026
+44;De l'exode rural;false;4;2026
+45;La production cinématographique;false;1;2026
+45;Le critique de film africain;false;2;2026
+45;Le cinéaste africain du futur;true;3;2026
+45;La distribution des films;false;4;2026
+46;Gaston Kaboré;false;1;2026
+46;Jean-Pierre Dikongué Pipa;true;2;2026
+46;Souleymane Cissé;false;3;2026
+46;Kwaw Ansah;false;4;2026
+47;Le rôle du critique;false;1;2026
+47;Le public africain;false;2;2026
+47;La production et la distribution;true;3;2026
+47;Les nouvelles technologies;false;4;2026
+48;Au nom du Christ;false;1;2026
+48;Djeli;true;2;2026
+48;Guimba;false;3;2026
+48;Buud Yam;false;4;2026
+49;1985;false;1;2026
+49;1987;true;2;2026
+49;1989;false;3;2026
+49;1991;false;4;2026
+50;Sarraounia;true;1;2026
+50;Ali Zaoua;false;2;2026
+50;En attendant le bonheur;false;3;2026
+50;Drum;false;4;2026
+51;1989;false;1;2026
+51;1991;true;2;2026
+51;1993;false;3;2026
+51;1995;false;4;2026
+52;Dani Kouyaté;false;1;2026
+52;Gaston Kaboré;false;2;2026
+52;Idrissa Ouédraogo;true;3;2026
+52;Apolline Traoré;false;4;2026
+54;Burkina Faso;false;1;2026
+54;Niger;false;2;2026
+54;Mali;true;3;2026
+54;Sénégal;false;4;2026
+55;1995;false;1;2026
+55;1997;true;2;2026
+55;1999;false;3;2026
+55;2001;false;4;2026
+56;Ezra;false;1;2026
+56;Ali Zaoua;true;2;2026
+56;Pégase;false;3;2026
+56;Ashkal;false;4;2026
+57;Les marchés du cinéma;false;1;2026
+57;La professionnalisation;false;2;2026
+57;Le comédien dans la création;true;3;2026
+57;Le tourisme culturel;false;4;2026
+58;Ashkal;false;1;2026
+58;Ezra;false;2;2026
+58;Félicité;false;3;2026
+58;The Mercy of the Jungle;true;4;2026
+59;Cinémas d'Afrique et culture de la paix;false;1;2026
+59;Cinéma africain et marchés;false;2;2026
+59;Cinéma d'Afrique et de la diaspora;true;3;2026
+59;Cinéma africain et identités culturelles;false;4;2026
+60;Gaston Kaboré;false;1;2026
+60;Idrissa Ouédraogo;false;2;2026
+60;Dani Kouyaté;true;3;2026
+60;Apolline Traoré;false;4;2026
+61;Métaphore;false;1;2026
+61;Comparaison;true;2;2026
+61;Personnification;false;3;2026
+61;Paradoxe;false;4;2026
+62;Comparaison;false;1;2026
+62;Hyperbole;false;2;2026
+62;Métaphore;true;3;2026
+62;Personnification;false;4;2026
+63;Allégorie;false;1;2026
+63;Personnification;true;2;2026
+63;Paradoxe;false;3;2026
+63;Antithèse;false;4;2026
+64;L'emploi d'une exagération;false;1;2026
+64;L'usage d'une comparaison;false;2;2026
+64;L'emploi d'une majuscule;true;3;2026
+64;Une construction inversée;false;4;2026
+65;Une métaphore originale;false;1;2026
+65;Une comparaison;false;2;2026
+65;Une métaphore usée;true;3;2026
+65;Une allégorie;false;4;2026
+66;Périphrase;false;1;2026
+66;Métonymie;true;2;2026
+66;Synecdoque;false;3;2026
+66;Antiphrase;false;4;2026
+67;Métonymie;false;1;2026
+67;Antiphrase;false;2;2026
+67;Synecdoque;true;3;2026
+67;Métaphore;false;4;2026
+68;Allégorie;false;1;2026
+68;Périphrase;true;2;2026
+68;Antithèse;false;3;2026
+68;Gradation;false;4;2026
+69;Litote;false;1;2026
+69;Hyperbole;true;2;2026
+69;Gradation;false;3;2026
+69;Parallélisme;false;4;2026
+70;Accumulation;false;1;2026
+70;Gradation;true;2;2026
+70;Parallélisme;false;3;2026
+70;Anaphore;false;4;2026
+71;Litote;false;1;2026
+71;Hyperbole;false;2;2026
+71;Euphémisme;true;3;2026
+71;Antiphrase;false;4;2026
+72;Euphémisme;false;1;2026
+72;Litote;true;2;2026
+72;Paradoxe;false;3;2026
+72;Antithèse;false;4;2026
+73;Parallélisme;false;1;2026
+73;Accumulation;false;2;2026
+73;Anaphore;true;3;2026
+73;Chiasme;false;4;2026
+74;Anaphore;false;1;2026
+74;Parallélisme;true;2;2026
+74;Chiasme;false;3;2026
+74;Antithèse;false;4;2026
+75;Question oratoire;true;1;2026
+75;Antiphrase;false;2;2026
+75;Paradoxe;false;3;2026
+75;Litote;false;4;2026
+76;Antithèse;false;1;2026
+76;Oxymore;true;2;2026
+76;Paradoxe;false;3;2026
+76;Hyperbole;false;4;2026
+77;Paradoxe;false;1;2026
+77;Antiphrase;true;2;2026
+77;Litote;false;3;2026
+77;Euphémisme;false;4;2026
+78;Parallélisme;false;1;2026
+78;Chiasme;true;2;2026
+78;Oxymore;false;3;2026
+78;Zeugma;false;4;2026
+79;Ellipse;false;1;2026
+79;Zeugma;false;2;2026
+79;Anacoluthe;true;3;2026
+79;Paradoxe;false;4;2026
+80;Assonance;false;1;2026
+80;Paronomase;false;2;2026
+80;Allitération;true;3;2026
+80;Accumulation;false;4;2026
+81;Métonymie;false;1;2026
+81;Synecdoque;true;2;2026
+81;Allégorie;false;3;2026
+81;Antithèse;false;4;2026
+82;Comparaison;false;1;2026
+82;Métaphore;true;2;2026
+82;Hyperbole;false;3;2026
+82;Allégorie;false;4;2026
+83;Oxymore;false;1;2026
+83;Antithèse;true;2;2026
+83;Paradoxe;false;3;2026
+83;Antiphrase;false;4;2026
+84;Comparaison;false;1;2026
+84;Hyperbole;false;2;2026
+84;Métaphore;true;3;2026
+84;Accumulation;false;4;2026
+85;Allégorie;false;1;2026
+85;Métaphore;false;2;2026
+85;Personnification;true;3;2026
+85;Antiphrase;false;4;2026
+86;Euphémisme;false;1;2026
+86;Hyperbole;false;2;2026
+86;Litote;true;3;2026
+86;Antithèse;false;4;2026
+87;Antithèse;false;1;2026
+87;Oxymore;false;2;2026
+87;Paradoxe;true;3;2026
+87;Chiasme;false;4;2026
+88;Synecdoque;false;1;2026
+88;Périphrase;false;2;2026
+88;Métonymie;true;3;2026
+88;Métaphore;false;4;2026
+89;Métonymie;false;1;2026
+89;Synecdoque;true;2;2026
+89;Métaphore;false;3;2026
+89;Comparaison;false;4;2026
+90;Métaphore;false;1;2026
+90;Périphrase;true;2;2026
+90;Allégorie;false;3;2026
+90;Comparaison;false;4;2026
+91;Hyperbole;true;1;2026
+91;Métaphore;false;2;2026
+91;Litote;false;3;2026
+91;Euphémisme;false;4;2026
+92;Accumulation;true;1;2026
+92;Gradation;false;2;2026
+92;Anaphore;false;3;2026
+92;Parallélisme;false;4;2026
+93;Accumulation;false;1;2026
+93;Anaphore;false;2;2026
+93;Gradation;true;3;2026
+93;Parallélisme;false;4;2026
+94;Litote;false;1;2026
+94;Euphémisme;true;2;2026
+94;Antiphrase;false;3;2026
+94;Paradoxe;false;4;2026
+95;Parallélisme;false;1;2026
+95;Anaphore;true;2;2026
+95;Accumulation;false;3;2026
+95;Gradation;false;4;2026
+96;Antithèse;false;1;2026
+96;Parallélisme;true;2;2026
+96;Chiasme;false;3;2026
+96;Oxymore;false;4;2026
+97;Question réelle;false;1;2026
+97;Antithèse;false;2;2026
+97;Question rhétorique;true;3;2026
+97;Paradoxe;false;4;2026
+98;Antiphrase;true;1;2026
+98;Ironie simple;false;2;2026
+98;Litote;false;3;2026
+98;Euphémisme;false;4;2026
+99;Allitération;false;1;2026
+99;Paronomase;false;2;2026
+99;Assonance;true;3;2026
+99;Anaphore;false;4;2026
+100;Antithèse;false;1;2026
+100;Chiasme;true;2;2026
+100;Paradoxe;false;3;2026
+100;Oxymore;false;4;2026
+101;Comparaison;false;1;2026
+101;Métaphore;true;2;2026
+101;Allégorie;false;3;2026
+101;Antithèse;false;4;2026
+102;Comparaison;false;1;2026
+102;Métaphore;true;2;2026
+102;Oxymore;false;3;2026
+102;Paradoxe;false;4;2026
+103;Hyperbole;false;1;2026
+103;Comparaison;false;2;2026
+103;Métaphore;true;3;2026
+103;Personnification;false;4;2026
+104;Allégorie;false;1;2026
+104;Personnification;true;2;2026
+104;Métaphore;false;3;2026
+104;Antithèse;false;4;2026
+105;Comparaison;false;1;2026
+105;Allégorie;false;2;2026
+105;Métaphore;true;3;2026
+105;Paradoxe;false;4;2026
+106;Métaphore;false;1;2026
+106;Personnification;false;2;2026
+106;Allégorie;true;3;2026
+106;Antithèse;false;4;2026
+107;Antithèse;false;1;2026
+107;Parallélisme;true;2;2026
+107;Gradation;false;3;2026
+107;Chiasme;false;4;2026
+108;Comparaison;false;1;2026
+108;Métaphore;true;2;2026
+108;Allégorie;false;3;2026
+108;Oxymore;false;4;2026
+109;Paradoxe;true;1;2026
+109;Antithèse;false;2;2026
+109;Oxymore;false;3;2026
+109;Hyperbole;false;4;2026
+110;Antithèse;false;1;2026
+110;Chiasme;true;2;2026
+110;Oxymore;false;3;2026
+110;Parallélisme;false;4;2026
+111;Antithèse;false;1;2026
+111;Paradoxe;false;2;2026
+111;Oxymore;true;3;2026
+111;Antiphrase;false;4;2026
+112;Euphémisme;false;1;2026
+112;Litote;true;2;2026
+112;Antiphrase;false;3;2026
+112;Hyperbole;false;4;2026
+113;Métaphore;false;1;2026
+113;Hyperbole;true;2;2026
+113;Accumulation;false;3;2026
+113;Gradation;false;4;2026
+114;Antithèse;false;1;2026
+114;Paradoxe;true;2;2026
+114;Oxymore;false;3;2026
+114;Chiasme;false;4;2026
+115;Métaphore;true;1;2026
+115;Allégorie;false;2;2026
+115;Comparaison;false;3;2026
+115;Synecdoque;false;4;2026
+116;Antithèse;true;1;2026
+116;Parallélisme;false;2;2026
+116;Opposition implicite;false;3;2026
+116;Accumulation;false;4;2026
+117;Parallélisme;true;1;2026
+117;Chiasme;false;2;2026
+117;Antithèse;false;3;2026
+117;Gradation;false;4;2026
+118;Hyperbole;false;1;2026
+118;Litote;false;2;2026
+118;Paradoxe;true;3;2026
+118;Euphémisme;false;4;2026
+119;Métaphore;false;1;2026
+119;Personnification;true;2;2026
+119;Allégorie;false;3;2026
+119;Comparaison;false;4;2026
+120;Antithèse;false;1;2026
+120;Oxymore;false;2;2026
+120;Paradoxe;true;3;2026
+120;Hyperbole;false;4;2026

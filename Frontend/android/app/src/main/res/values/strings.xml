@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Concours+</string>
+    <string name="title_activity_main">Concours+</string>
+    <string name="package_name">com.concours.app</string>
+    <string name="custom_url_scheme">com.concours.app</string>
+</resources>

@@ -1,0 +1,501 @@
+id_question;texte_reponse;est_correcte;ordre_affichage;annee
+1;Le vol commis avec violence;false;1;2026
+1;Le détournement de biens remis à titre précaire;true;2;2026
+1;La destruction volontaire d'un bien;false;3;2026
+1;L'escorquerie par manœuvres frauduleuses;false;4;2026
+2;Une infraction punie uniquement d'amende;false;1;2026
+2;Une infraction punie de 1 à 10 ans de prison;false;2;2026
+2;Une infraction punie de 11 jours à 5 ans d'emprisonnement;true;3;2026
+2;Une infraction criminelle;false;4;2026
+3;Une amende uniquement;false;1;2026
+3;Des peines afflictives et infamantes;true;2;2026
+3;Une peine inférieure à 5 ans;false;3;2026
+3;Une peine civile;false;4;2026
+4;Une voie de recours extraordinaire;false;1;2026
+4;Un recours devant la Cour de cassation;false;2;2026
+4;Un recours contre une décision de premier degré;true;3;2026
+4;Une décision définitive;false;4;2026
+5;De juger définitivement l'affaire;false;1;2026
+5;D'organiser une instruction ou une situation provisoire;true;2;2026
+5;D'annuler une décision;false;3;2026
+5;De rejeter une demande;false;4;2026
+6;L'absence d'intention;false;1;2026
+6;La préméditation ou le guet-apens;true;2;2026
+6;Une violence involontaire;false;3;2026
+6;Une négligence grave;false;4;2026
+7;Une nouvelle appréciation des faits;false;1;2026
+7;L'annulation d'une décision pour violation de la loi;true;2;2026
+7;Un jugement en équité;false;3;2026
+7;Une transaction judiciaire;false;4;2026
+8;Le juge d'instruction;false;1;2026
+8;Le tribunal;false;2;2026
+8;Le ministère public;true;3;2026
+8;La Cour d'appel;false;4;2026
+9;Une infraction criminelle;false;1;2026
+9;Une infraction sanctionnée par une amende;true;2;2026
+9;Une infraction civile;false;3;2026
+9;Un délit grave;false;4;2026
+10;La responsabilité pénale du juge;false;1;2026
+10;La responsabilité d'un comptable public;true;2;2026
+10;La responsabilité civile d'un citoyen;false;3;2026
+10;La responsabilité politique;false;4;2026
+11;Une peine définitive;false;1;2026
+11;Une mesure éducative;false;2;2026
+11;Une mesure d'incarcération pendant l'instruction;true;3;2026
+11;Une liberté conditionnelle;false;4;2026
+12;De la peine de mort;false;1;2026
+12;D'une peine correctionnelle;true;2;2026
+12;D'une simple réparation civile;false;3;2026
+12;D'un avertissement;false;4;2026
+13;Une violence physique;false;1;2026
+13;Un abus d'autorité;false;2;2026
+13;Des manœuvres frauduleuses;true;3;2026
+13;Une simple négligence;false;4;2026
+14;Un délit ancien;false;1;2026
+14;Une infraction jugée en appel;false;2;2026
+14;Une infraction en train de se commettre;true;3;2026
+14;Une infraction classée;false;4;2026
+15;Une sanction pénale;false;1;2026
+15;Une procédure simplifiée de recouvrement;true;2;2026
+15;Une peine correctionnelle;false;3;2026
+15;Une mesure disciplinaire;false;4;2026
+16;Le juge est absent;false;1;2026
+16;Le défendeur ne comparaît pas;true;2;2026
+16;Les parties sont présentes;false;3;2026
+16;L'affaire est rejetée;false;4;2026
+17;Longue et complexe;false;1;2026
+17;De jugement définitif;false;2;2026
+17;D'urgence;true;3;2026
+17;Pénale obligatoire;false;4;2026
+18;Voler un bien;false;1;2026
+18;Détruire un bien;false;2;2026
+18;Détenir un bien issu d'un crime en connaissance de cause;true;3;2026
+18;Falsifier un document;false;4;2026
+19;Une atteinte morale;false;1;2026
+19;Un acte de pénétration sexuelle sans consentement;true;2;2026
+19;Une injure grave;false;3;2026
+19;Une violence verbale;false;4;2026
+20;L'absence d'intention;false;1;2026
+20;La présence d'effraction, de violence ou d'armes;true;2;2026
+20;Le montant du bien;false;3;2026
+20;Le lieu de commission;false;4;2026
+21;La juridiction rejette la demande;false;1;2026
+21;La juridiction tranche totalement en faveur de la partie;false;2;2026
+21;La juridiction tranche partiellement en faveur de la partie;true;3;2026
+21;La juridiction se déclare incompétente;false;4;2026
+22;Une affaire déjà jugée;false;1;2026
+22;Une affaire dont l'instruction n'est pas clôturée;true;2;2026
+22;Une affaire classée sans suite;false;3;2026
+22;Une affaire définitivement rejetée;false;4;2026
+23;Dont l'instruction est terminée;false;1;2026
+23;Ayant fait l'objet d'un appel;false;2;2026
+23;Pour laquelle une décision a été rendue;true;3;2026
+23;Classée par le parquet;false;4;2026
+24;La suspension d'une décision;false;1;2026
+24;Le rejet d'une demande;false;2;2026
+24;L'anéantissement rétroactif d'une décision;true;3;2026
+24;Une simple rectification;false;4;2026
+25;La procédure uniquement;false;1;2026
+25;Les mesures provisoires;false;2;2026
+25;Les questions de fait et de droit;true;3;2026
+25;Les délais de recours;false;4;2026
+26;De clore définitivement un compte;false;1;2026
+26;D'enjoindre des explications complémentaires;true;2;2026
+26;D'infliger une peine pénale;false;3;2026
+26;De rejeter un recours;false;4;2026
+27;Le bulletin n°1;false;1;2026
+27;Le bulletin n°2;false;2;2026
+27;Le bulletin n°3;true;3;2026
+27;Un extrait intégral;false;4;2026
+28;De saisir la Cour de cassation;false;1;2026
+28;De saisir directement le tribunal;true;2;2026
+28;De suspendre une procédure;false;3;2026
+28;D'exécuter une décision;false;4;2026
+29;Les juges;false;1;2026
+29;Les ordonnateurs;false;2;2026
+29;Les comptables publics;true;3;2026
+29;Les greffiers;false;4;2026
+30;Une annulation totale;false;1;2026
+30;Une réformation partielle;false;2;2026
+30;Le maintien de la décision des premiers juges;true;3;2026
+30;Un rejet définitif;false;4;2026
+31;Les tribunaux ordinaires;false;1;2026
+31;Le Conseil d'État;false;2;2026
+31;La Cour des comptes;true;3;2026
+31;La Cour d'appel;false;4;2026
+32;L'intention de donner la mort;false;1;2026
+32;L'absence de violence;false;2;2026
+32;L'absence d'intention homicide;true;3;2026
+32;La préméditation;false;4;2026
+33;Engage la responsabilité pénale;false;1;2026
+33;Apure le compte du comptable;true;2;2026
+33;Suspend l'instance;false;3;2026
+33;Entraîne une amende;false;4;2026
+34;Le procureur du Faso;false;1;2026
+34;Le juge d'instruction;true;2;2026
+34;Le tribunal de jugement;false;3;2026
+34;Le président du tribunal;false;4;2026
+35;Une voie de recours;false;1;2026
+35;Une sanction judiciaire;false;2;2026
+35;Une renonciation à l'action;true;3;2026
+35;Une annulation d'office;false;4;2026
+36;De prononcer la peine;false;1;2026
+36;De concilier les parties;false;2;2026
+36;De rechercher la vérité;true;3;2026
+36;D'exécuter la décision;false;4;2026
+37;L'affaire est jugée au fond;false;1;2026
+37;La demande est rejetée sans examen;true;2;2026
+37;La décision est annulée;false;3;2026
+37;L'affaire est renvoyée;false;4;2026
+38;De séparer deux affaires;false;1;2026
+38;De juger plusieurs affaires ensemble;true;2;2026
+38;De classer une affaire;false;3;2026
+38;D'annuler une procédure;false;4;2026
+39;Un arrêt définitif;false;1;2026
+39;Une décision contradictoire;false;2;2026
+39;Une décision rendue par défaut;true;3;2026
+39;Une ordonnance de référé;false;4;2026
+40;Une décision partiellement favorable;false;1;2026
+40;Une annulation;false;2;2026
+40;Une décision totalement défavorable;true;3;2026
+40;Une suspension;false;4;2026
+41;Réformation;false;1;2026
+41;Infirmation;false;2;2026
+41;Annulation;true;3;2026
+41;Cassation;false;4;2026
+42;Rejuge les faits;false;1;2026
+42;Statue en équité;false;2;2026
+42;Vérifie uniquement la légalité;true;3;2026
+42;Est provisoire;false;4;2026
+43;Décision provisoire;false;1;2026
+43;Décision avant dire droit;false;2;2026
+43;Décision sur le fond;true;3;2026
+43;Décision incidente;false;4;2026
+44;De rejeter l'action;false;1;2026
+44;D'organiser l'instruction ou une mesure provisoire;true;2;2026
+44;D'exécuter la décision;false;3;2026
+44;De mettre fin à l'instance;false;4;2026
+45;Une affaire en cours;false;1;2026
+45;Une affaire nouvelle;false;2;2026
+45;Une affaire dont l'instruction est terminée;true;3;2026
+45;Une affaire jugée;false;4;2026
+46;Réputée contradictoire;false;1;2026
+46;Contradictoire;false;2;2026
+46;Rendue par défaut;true;3;2026
+46;Irrévocable;false;4;2026
+47;Les parties sont absentes;false;1;2026
+47;Le défendeur cité à personne ne comparaît pas;true;2;2026
+47;Le juge statue en référé;false;3;2026
+47;Il est rendu par défaut;false;4;2026
+48;L'appel;false;1;2026
+48;Le pourvoi;false;2;2026
+48;L'opposition;true;3;2026
+48;La révision;false;4;2026
+49;Une annulation totale;false;1;2026
+49;Une infirmation partielle;true;2;2026
+49;Une confirmation;false;3;2026
+49;Un rejet;false;4;2026
+50;Une infirmation;false;1;2026
+50;Une annulation;false;2;2026
+50;Une confirmation;true;3;2026
+50;Un rejet;false;4;2026
+52;Elle statue sur le fond;false;1;2026
+52;Elle rejette sans examen du fond;true;2;2026
+52;Elle confirme la décision;false;3;2026
+52;Elle annule la procédure;false;4;2026
+53;Uniquement par voie d'appel;false;1;2026
+53;Par assignation, requête ou déclaration;true;2;2026
+53;Par cassation;false;3;2026
+53;Par référé exclusivement;false;4;2026
+54;Suspend l'action publique;false;1;2026
+54;Émane du ministère public ou de la victime;true;2;2026
+54;Est rendue par ordonnance;false;3;2026
+54;Ne vise que le civil;false;4;2026
+55;Un jugement rendu;true;1;2026
+55;Un jugement rédigé;false;2;2026
+55;Un arrêt provisoire;false;3;2026
+55;Une ordonnance;false;4;2026
+56;Son caractère définitif;false;1;2026
+56;Son caractère disciplinaire;false;2;2026
+56;Son urgence et sa rapidité;true;3;2026
+56;Son absence de contradictoire;false;4;2026
+57;En appel;false;1;2026
+57;En premier et dernier ressort;true;2;2026
+57;En cassation;false;3;2026
+57;En référé;false;4;2026
+58;Rejuge toutes les affaires;false;1;2026
+58;Statue en équité;false;2;2026
+58;Vérifie la légalité des décisions;true;3;2026
+58;Statue sur les faits;false;4;2026
+59;Une annulation;false;1;2026
+59;Une suspension;false;2;2026
+59;Une renonciation à l'action;true;3;2026
+59;Une condamnation;false;4;2026
+60;Une décision partiellement favorable;false;1;2026
+60;Une décision totalement défavorable;true;2;2026
+60;Une annulation rétroactive;false;3;2026
+60;Une mesure provisoire;false;4;2026
+61;Déjà jugée;false;1;2026
+61;En appel;false;2;2026
+61;Nouvellement arrivée et enregistrée;true;3;2026
+61;Dont l'instruction est terminée;false;4;2026
+62;Un jugement rendu;false;1;2026
+62;Une ordonnance de non-lieu, de renvoi ou de transmission;true;2;2026
+62;Une décision d'appel;false;3;2026
+62;Une cassation;false;4;2026
+63;L'affaire est en cours;false;1;2026
+63;La décision a été signée par le juge;true;2;2026
+63;L'affaire est frappée d'appel;false;3;2026
+63;La décision est orale;false;4;2026
+64;Est provisoire;false;1;2026
+64;Dessaisit la juridiction;true;2;2026
+64;Est toujours contradictoire;false;3;2026
+64;Est susceptible de référé;false;4;2026
+65;Le tribunal correctionnel;false;1;2026
+65;Le procureur;false;2;2026
+65;La Cour des comptes;true;3;2026
+65;La Cour d'appel;false;4;2026
+66;Provisoirement sur un compte;false;1;2026
+66;Définitivement sur un compte de gestion;true;2;2026
+66;Sur une affaire pénale;false;3;2026
+66;Sur un appel;false;4;2026
+67;La détention provisoire;false;1;2026
+67;La formation agricole des détenus;true;2;2026
+67;La garde des mineurs;false;3;2026
+67;L'isolement disciplinaire;false;4;2026
+68;Le maire;false;1;2026
+68;Le procureur;false;2;2026
+68;Le président du TGI;true;3;2026
+68;Le préfet;false;4;2026
+69;Les magistrats;false;1;2026
+69;Les justiciables;false;2;2026
+69;L'ordonnateur;true;3;2026
+69;Le greffier;false;4;2026
+70;Les décisions pénales;false;1;2026
+70;Les comptes des comptables publics;true;2;2026
+70;Les marchés publics;false;3;2026
+70;Les litiges civils;false;4;2026
+71;Une annulation rétroactive;false;1;2026
+71;Une confirmation;false;2;2026
+71;Une annulation totale en appel;true;3;2026
+71;Une réformation partielle;false;4;2026
+72;Des sanctions pénales;false;1;2026
+72;Des irrégularités administratives mineures;true;2;2026
+72;Des crimes financiers;false;3;2026
+72;Des appels judiciaires;false;4;2026
+73;La fin définitive de l'instance;false;1;2026
+73;La suspension administrative de l'instance;true;2;2026
+73;Une condamnation;false;3;2026
+73;Une cassation;false;4;2026
+74;Tous les cinq ans;false;1;2026
+74;À la demande du gouvernement;false;2;2026
+74;Chaque année;true;3;2026
+74;À la fin de chaque législature;false;4;2026
+75;Les magistrats;false;1;2026
+75;Les agents contractuels;false;2;2026
+75;La validation de périodes d'activités antérieures;true;3;2026
+75;Les sanctions disciplinaires;false;4;2026
+76;Un recours;false;1;2026
+76;Une exécution de peine;false;2;2026
+76;L'introduction d'une nouvelle affaire pénale;true;3;2026
+76;Une instruction clôturée;false;4;2026
+77;Du contentieux pénal;false;1;2026
+77;Du contentieux électoral;false;2;2026
+77;Du contentieux administratif;true;3;2026
+77;Du contentieux social;false;4;2026
+78;Des crimes;false;1;2026
+78;Des délits;false;2;2026
+78;Des contraventions;true;3;2026
+78;Des appels criminels;false;4;2026
+79;En appel des décisions du TGI;false;1;2026
+79;En matière civile uniquement;false;2;2026
+79;En appel des décisions du juge des enfants;true;3;2026
+79;En cassation;false;4;2026
+80;La fabrication du faux;false;1;2026
+80;L'utilisation consciente d'un écrit falsifié;true;2;2026
+80;L'altération involontaire;false;3;2026
+80;Une simple négligence;false;4;2026
+81;Un mineur a commis un crime;false;1;2026
+81;Un mineur est détenu provisoirement;false;2;2026
+81;La santé ou la moralité d'un mineur est gravement compromise;true;3;2026
+81;Un mineur est émancipé;false;4;2026
+82;Lorsqu'un crime est consommé;false;1;2026
+82;Dès l'exécution de l'infraction;false;2;2026
+82;Par la seule résolution d'agir en commun;true;3;2026
+82;Uniquement après condamnation;false;4;2026
+83;Une décision obligatoire;false;1;2026
+83;Une sanction;false;2;2026
+83;Une opinion sur une question juridique;true;3;2026
+83;Un jugement définitif;false;4;2026
+84;Un document judiciaire;false;1;2026
+84;Un acte administratif disciplinaire;false;2;2026
+84;Un document présentant recettes et dépenses prévues;true;3;2026
+84;Un compte de gestion;false;4;2026
+85;Le principe de légalité;false;1;2026
+85;Le principe de séparation des pouvoirs;false;2;2026
+85;Le principe de l'opportunité des poursuites;true;3;2026
+85;Le principe du contradictoire;false;4;2026
+86;Aux crédits annulés;false;1;2026
+86;Aux crédits effectivement utilisés;true;2;2026
+86;Aux recettes encaissées;false;3;2026
+86;Aux soldes budgétaires;false;4;2026
+87;Une absence d’intention;false;1;2026
+87;Une incapacité inférieure à 24 heures;false;2;2026
+87;Une volonté de porter atteinte à l’intégrité physique;true;3;2026
+87;Une intention homicide;false;4;2026
+88;Le montant de l’amende;false;1;2026
+88;La nature des peines encourues;true;2;2026
+88;Le tribunal compétent;false;3;2026
+88;La durée de l’instruction;false;4;2026
+89;À la peine prononcée;false;1;2026
+89;À la durée de l’enquête;false;2;2026
+89;Au temps passé sous mandat de dépôt;true;3;2026
+89;À la durée de la garde à vue;false;4;2026
+90;Les litiges du travail;false;1;2026
+90;Les litiges fiscaux;false;2;2026
+90;Les contestations liées aux élections;true;3;2026
+90;Les marchés publics;false;4;2026
+91;L’administration de substances nuisibles;false;1;2026
+91;Une intention de blesser;false;2;2026
+91;L’administration de substances entraînant la mort;true;3;2026
+91;Une imprudence grave;false;4;2026
+92;Une condamnation définitive;false;1;2026
+92;Une détention régulière ou arrestation;true;2;2026
+92;Une libération conditionnelle;false;3;2026
+92;Une erreur judiciaire;false;4;2026
+93;L'absence de violence;false;1;2026
+93;L'usage de contrainte ou de violence;true;2;2026
+93;L'intention frauduleuse;false;3;2026
+93;La valeur du bien;false;4;2026
+94;Une simple erreur matérielle;false;1;2026
+94;Une altération frauduleuse de la vérité;true;2;2026
+94;Une omission involontaire;false;3;2026
+94;Une imprudence administrative;false;4;2026
+95;Les contrats de travail;false;1;2026
+95;Les impôts;false;2;2026
+95;Les droits sur une portion du territoire;true;3;2026
+95;Les marchés publics;false;4;2026
+96;Une personne définitivement condamnée;false;1;2026
+96;Une personne poursuivie en instruction;true;2;2026
+96;Une personne acquittée;false;3;2026
+96;Une victime;false;4;2026
+97;Une erreur de jugement;false;1;2026
+97;Un refus de juger;false;2;2026
+97;Un défaut d'aptitude légale à connaître de l'affaire;true;3;2026
+97;Une annulation;false;4;2026
+98;Ayant commis une infraction;false;1;2026
+98;En détention provisoire;false;2;2026
+98;Dont la santé ou la moralité sont compromises;true;3;2026
+98;Âgé de moins de 16 ans;false;4;2026
+99;Le condamner;false;1;2026
+99;Le remettre en détention;false;2;2026
+99;Le retirer provisoirement de sa famille;true;3;2026
+99;Le juger en appel;false;4;2026
+100;Le montant du préjudice;false;1;2026
+100;La nature des peines encourues;true;2;2026
+100;Le nombre de victimes;false;3;2026
+100;Le lieu de commission;false;4;2026
+102;L'auteur principal;false;1;2026
+102;La détention consciente d'un bien issu d'un crime ou d'un délit;true;2;2026
+102;L'intention homicide;false;3;2026
+102;Une simple détention involontaire;false;4;2026
+103;La ruse;false;1;2026
+103;La contrainte ou la violence;true;2;2026
+103;L'erreur;false;3;2026
+103;L'omission;false;4;2026
+104;L'intention;false;1;2026
+104;La préméditation ou le guet-apens;true;2;2026
+104;Le mobile;false;3;2026
+104;Le nombre de complices;false;4;2026
+105;Un homicide involontaire;false;1;2026
+105;Des violences volontaires ayant entraîné la mort sans intention de la donner;true;2;2026
+105;Un assassinat;false;3;2026
+105;Une tentative de meurtre;false;4;2026
+106;D'une intention de tuer;false;1;2026
+106;D'une imprudence ou négligence;true;2;2026
+106;D'une préméditation;false;3;2026
+106;D'un guet-apens;false;4;2026
+107;Le consentement de la victime;false;1;2026
+107;La surprise, contrainte, menace ou violence;true;2;2026
+107;Une relation contractuelle;false;3;2026
+107;Une simple tentative verbale;false;4;2026
+108;Une remise volontaire;false;1;2026
+108;La soustraction frauduleuse de la chose d'autrui;true;2;2026
+108;Une violence obligatoire;false;3;2026
+108;Un abus de confiance;false;4;2026
+109;La valeur du bien;false;1;2026
+109;Des circonstances aggravantes;true;2;2026
+109;Le nombre de victimes;false;3;2026
+109;Le lieu public;false;4;2026
+110;Une simple erreur;false;1;2026
+110;Une altération frauduleuse de la vérité;true;2;2026
+110;Une omission involontaire;false;3;2026
+110;Une imprudence administrative;false;4;2026
+112;Une négligence;false;1;2026
+112;L'appropriation frauduleuse de fonds publics;true;2;2026
+112;Une erreur comptable;false;3;2026
+112;Un simple retard;false;4;2026
+113;Un acte gratuit;false;1;2026
+113;Un pacte entre deux parties;true;2;2026
+113;Une simple promesse sans contrepartie;false;3;2026
+113;Une imprudence;false;4;2026
+114;Voler un bien privé;false;1;2026
+114;Exiger des sommes indues;true;2;2026
+114;Recevoir un don volontaire;false;3;2026
+114;Négliger ses fonctions;false;4;2026
+115;Une soustraction violente;false;1;2026
+115;Un détournement d'un bien remis à titre précaire;true;2;2026
+115;Une erreur;false;3;2026
+115;Une omission;false;4;2026
+116;Influencer l'opinion publique;false;1;2026
+116;Abuser de son influence réelle ou supposée;true;2;2026
+116;Dénoncer un fait;false;3;2026
+116;Informer une autorité;false;4;2026
+117;Elle est toujours excusable;false;1;2026
+117;La loi le prévoit;true;2;2026
+117;L'auteur renonce volontairement;false;3;2026
+117;Il n'y a aucun commencement d'exécution;false;4;2026
+118;Une simple présence;false;1;2026
+118;Une participation intentionnelle;true;2;2026
+118;Une ignorance totale;false;3;2026
+118;Une contrainte subie;false;4;2026
+119;Deux infractions différentes;false;1;2026
+119;Une condamnation antérieure définitive;true;2;2026
+119;Une simple suspicion;false;3;2026
+119;Une infraction involontaire;false;4;2026
+120;D'effacer la peine uniquement;false;1;2026
+120;D'effacer l'infraction;true;2;2026
+120;D'aggraver la peine;false;3;2026
+120;De suspendre le jugement;false;4;2026
+121;Efface la condamnation;false;1;2026
+121;Supprime ou réduit la peine;true;2;2026
+121;Annule l'infraction;false;3;2026
+121;Efface le casier judiciaire;false;4;2026
+122;Une peine principale uniquement;false;1;2026
+122;Une peine complémentaire;true;2;2026
+122;Une mesure administrative;false;3;2026
+122;Une sanction civile;false;4;2026
+123;L'exécution de la peine;false;1;2026
+123;L'extinction des poursuites;true;2;2026
+123;L'aggravation de la peine;false;3;2026
+123;La récidive;false;4;2026
+124;Que l'infraction n'existe plus;false;1;2026
+124;Que la peine ne peut plus être exécutée;true;2;2026
+124;Que le jugement est annulé;false;3;2026
+124;Que l'action publique est ouverte;false;4;2026
+125;Une agression injuste et actuelle;true;1;2026
+125;Une vengeance;false;2;2026
+125;Une préméditation;false;3;2026
+125;Une provocation volontaire;false;4;2026
+126;Une faute intentionnelle;false;1;2026
+126;Un danger actuel ou imminent;true;2;2026
+126;Une récidive;false;3;2026
+126;Une imprudence;false;4;2026
+127;Une capacité de discernement;true;1;2026
+127;Une contrainte absolue;false;2;2026
+127;Une erreur invincible;false;3;2026
+127;Une démence;false;4;2026
+128;De la majorité;false;1;2026
+128;Du trouble mental abolisant le discernement;true;2;2026
+128;De la récidive;false;3;2026
+128;De la tentative;false;4;2026

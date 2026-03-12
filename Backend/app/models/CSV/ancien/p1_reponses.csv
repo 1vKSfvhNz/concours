@@ -1,0 +1,241 @@
+id_question;texte_reponse;est_correcte;ordre_affichage;annee
+1;Le poussaillon;false;1;2026
+1;Le poussin;true;2;2026
+1;Le poulet;false;3;2026
+1;Le coquelet;false;4;2026
+2;L'ânier;false;1;2026
+2;Le mulet;false;2;2026
+2;L'ânon;true;3;2026
+2;Le bardot;false;4;2026
+3;Le chevreau;false;1;2026
+3;L'agneau;true;2;2026
+3;Le mouton;false;3;2026
+3;Le veau;false;4;2026
+4;Le cabri;true;1;2026
+4;Le faon;false;2;2026
+4;Le levreau;false;3;2026
+4;Le chevreuil;false;4;2026
+5;Le poulain;true;1;2026
+5;Le poulet;false;2;2026
+5;Le chevalon;false;3;2026
+5;Le palefroi;false;4;2026
+6;Le porcin;false;1;2026
+6;Le porcelet;true;2;2026
+6;Le marcassin;false;3;2026
+6;Le goreton;false;4;2026
+7;Le levreau;false;1;2026
+7;Le lapereau;true;2;2026
+7;Le lièvre;false;3;2026
+7;Le faon;false;4;2026
+8;Le lapereau;false;1;2026
+8;Le levreau;true;2;2026
+8;Le faon;false;3;2026
+8;Le cabri;false;4;2026
+9;Le veau;true;1;2026
+9;Le taurillon;false;2;2026
+9;Le bouvillon;false;3;2026
+9;Le génisson;false;4;2026
+10;Le chiard;false;1;2026
+10;Le chiot;true;2;2026
+10;Le cabot;false;3;2026
+10;Le chiennet;false;4;2026
+11;Le chatou;false;1;2026
+11;Le minet;false;2;2026
+11;Le chaton;true;3;2026
+11;Le félin;false;4;2026
+12;L'aiglon;true;1;2026
+12;L'oisillon;false;2;2026
+12;Le fauconneau;false;3;2026
+12;Le corbillot;false;4;2026
+13;Le canardeau;false;1;2026
+13;Le caneton;true;2;2026
+13;Le canarde;false;3;2026
+13;Le palmipède;false;4;2026
+14;Le faon;false;1;2026
+14;Le ourson;true;2;2026
+14;Le louveteau;false;3;2026
+14;Le marcassin;false;4;2026
+15;Le renardeau;false;1;2026
+15;Le faon;false;2;2026
+15;Le louveteau;true;3;2026
+15;Le chiot;false;4;2026
+16;Le porcelet;false;1;2026
+16;Le marcassin;true;2;2026
+16;Le goreton;false;3;2026
+16;Le veau;false;4;2026
+17;L'éléphante;false;1;2026
+17;L'éléphanteau;true;2;2026
+17;L'éléphanton;false;3;2026
+17;Le pachyderme;false;4;2026
+18;Le lionnet;false;1;2026
+18;Le lionceau;true;2;2026
+18;Le fauve;false;3;2026
+18;Le tigreau;false;4;2026
+19;Le baleinon;false;1;2026
+19;Le baleineau;true;2;2026
+19;Le veau marin;false;3;2026
+19;Le delphineau;false;4;2026
+20;Le têtard;true;1;2026
+20;Le crapaud;false;2;2026
+20;Le grenouillon;false;3;2026
+20;Le polliwog;false;4;2026
+21;Coq – Poule – Poussin;true;1;2026
+21;Coq – Cane – Poussin;false;2;2026
+21;Coq – Poule – Poulet;false;3;2026
+21;Coq – Faisane – Faisandeau;false;4;2026
+22;Âne – Mule – Ânon;false;1;2026
+22;Âne – Ânesse – Ânon;true;2;2026
+22;Âne – Jument – Poulain;false;3;2026
+22;Âne – Laie – Marcassin;false;4;2026
+23;Bélier – Brebis – Chevreau;false;1;2026
+23;Bélier – Chèvre – Agneau;false;2;2026
+23;Bélier – Brebis – Agneau;true;3;2026
+23;Bélier – Brebis – Veau;false;4;2026
+24;Lièvre – Lapine – Lapereau;false;1;2026
+24;Lièvre – Hase – Levreau;true;2;2026
+24;Lièvre – Biche – Faon;false;3;2026
+24;Lièvre – Guenon – Guenaud;false;4;2026
+25;La génisse;false;1;2026
+25;La velle;false;2;2026
+25;La vache;true;3;2026
+25;La chevrette;false;4;2026
+26;Cochon – Laie – Marcassin;false;1;2026
+26;Cochon – Truie – Porcelet;true;2;2026
+26;Cochon – Brebis – Agneau;false;3;2026
+26;Cochon – Vache – Veau;false;4;2026
+27;Chat – Chatte – Chiot;false;1;2026
+27;Chien – Chienne – Chiot;true;2;2026
+27;Chien – Louve – Louveteau;false;3;2026
+27;Chat – Minette – Souriceau;false;4;2026
+28;Fouine – Fureton;false;1;2026
+28;Furette – Fureton;true;2;2026
+28;Belette – Souriceau;false;3;2026
+28;Furette – Chiot;false;4;2026
+29;Femelle : cane / Petit : dindet;false;1;2026
+29;Femelle : dinde / Petit : dindonneau;true;2;2026
+29;Femelle : faisane / Petit : faisandeau;false;3;2026
+29;Femelle : poule / Petit : poussin;false;4;2026
+30;Cerf – Biche – Faon;true;1;2026
+30;Cerf – Hase – Levreau;false;2;2026
+30;Cerf – Brebis – Agneau;false;3;2026
+30;Cerf – Laie – Marcassin;false;4;2026
+31;Canard – Oie – Oison;false;1;2026
+31;Canard – Cane – Caneton;true;2;2026
+31;Canard – Cygne – Cygneau;false;3;2026
+31;Canard – Poule – Poussin;false;4;2026
+32;Corbeau – Corneille – Corbillot;true;1;2026
+32;Corbeau – Cane – Caneton;false;2;2026
+32;Corbeau – Oiselle – Oisillon;false;3;2026
+32;Corbeau – Faisane – Faisandeau;false;4;2026
+33;Chameau – Chamelle – Chamelon;true;1;2026
+33;Chameau – Dromadaire – Dromelon;false;2;2026
+33;Lama – Lamelle – Lamento;false;3;2026
+33;Dromadaire – Chamelle – Chamelon;false;4;2026
+34;Femelle : lama / Petit : cria;true;1;2026
+34;Femelle : chamelle / Petit : cria;false;2;2026
+34;Femelle : lama / Petit : chameleon;false;3;2026
+34;Femelle : dromadaire / Petit : dromelon;false;4;2026
+35;Femelle : tigresse / Petit : tigreau;false;1;2026
+35;Femelle : lionne / Petit : lionceau;true;2;2026
+35;Femelle : guéparde / Petit : guépardeau;false;3;2026
+35;Femelle : léoparde / Petit : léopardeau;false;4;2026
+36;Guépard – Tigresse – Tigreau;false;1;2026
+36;Guépard – Guéparde – Guépardeau;true;2;2026
+36;Guépard – Léoparde – Léopardeau;false;3;2026
+36;Guépard – Lionne – Lionceau;false;4;2026
+37;Singe – Singesse – Singeau;false;1;2026
+37;Singe – Guenon – Guenaud / Guenuche;true;2;2026
+37;Gorille – Guenon – Gorillon;false;3;2026
+37;Gorille – Lionne – Lionceau;false;4;2026
+38;L’orqueau;true;1;2026
+38;Le baleineau;false;2;2026
+38;Le veau;false;3;2026
+38;Le delphineau;false;4;2026
+39;Requin – Requine – Requineau;true;1;2026
+39;Requin – Reine – Requinot;false;2;2026
+39;Requin – Femelle requin – Têtard;false;3;2026
+39;Requin – Baleine – Baleineau;false;4;2026
+40;L’anguilleau;false;1;2026
+40;Le têtard;false;2;2026
+40;La civelle;true;3;2026
+40;Le carpeau;false;4;2026
+41;Lièvre - Lapine - Lapereau;false;1;2026
+41;Lièvre - Hase - Levreau;true;2;2026
+41;Lièvre - Hase - Lapereau;false;3;2026
+41;Lièvre - Lapine - Levreau;false;4;2026
+42;Cochon - Laie - Marcassin;false;1;2026
+42;Cochon - Truie - Porcelet;true;2;2026
+42;Cochon - Truie - Marcassin;false;3;2026
+42;Sanglier - Truie - Porcelet;false;4;2026
+43;Le veau;false;1;2026
+43;Le blanchon;true;2;2026
+43;Le marcassin;false;3;2026
+43;Le gorillon;false;4;2026
+44;Cerf - Biche - Faon;false;1;2026
+44;Renard - Renarde - Renardeau;false;2;2026
+44;Loup - Louve - Loupceau;true;3;2026
+44;Sanglier - Laie - Marcassin;false;4;2026
+45;Une racine latine;false;1;2026
+45;Une appellation identique au chameau;false;2;2026
+45;Un nom spécifique non dérivé;true;3;2026
+45;Une terminaison en -eau;false;4;2026
+46;Chameau;false;1;2026
+46;Dromadaire;false;2;2026
+46;Lama;true;3;2026
+46;Cheval;false;4;2026
+47;Canard - Cane - Oison;false;1;2026
+47;Oie - Oie - Oison;false;2;2026
+47;Canard - Cane - Caneton;true;3;2026
+47;Cygne - Cygne - Oison;false;4;2026
+48;La femelle du corbeau;false;1;2026
+48;Le petit du corbeau;true;2;2026
+48;Le petit de la corneille;false;3;2026
+48;Un oiseau générique;false;4;2026
+49;Aiglon / Oisillon;false;1;2026
+49;Fauconneau / Aiglon;false;2;2026
+49;Oison / Caneton;false;3;2026
+49;Toutes les réponses;true;4;2026
+50;Renard;false;1;2026
+50;Loup;false;2;2026
+50;Ours;false;3;2026
+50;Singe;true;4;2026
+51;Orqueau;true;1;2026
+51;Baleineau;false;2;2026
+51;Veau;false;3;2026
+51;Delphineau;false;4;2026
+52;Lionne - Tigreau;false;1;2026
+52;Guéparde - Guépardeau;true;2;2026
+52;Léoparde - Lionceau;false;3;2026
+52;Tigresse - Lionceau;false;4;2026
+53;Le têtard;true;1;2026
+53;Le polliwog;false;2;2026
+53;La civelle;false;3;2026
+53;Le carpeau;false;4;2026
+54;Le veau est exclusivement Terrestre;false;1;2026
+54;Le veau peut être marin;true;2;2026
+54;Le veau est réservé aux bovins;false;3;2026
+54;Le veau est un oisillon;false;4;2026
+55;Zèbre;true;1;2026
+55;Girafe;false;2;2026
+55;Gorille;false;3;2026
+55;Requin;false;4;2026
+56;Girafe - Girafon uniquement;false;1;2026
+56;Girafe - Girafeau uniquement;false;2;2026
+56;Girafe - Girafon ou Girafeau;true;3;2026
+56;Girafe - Faon;false;4;2026
+57;Le dauphin;false;1;2026
+57;Le phoque;true;2;2026
+57;La baleine;false;3;2026
+57;L'orgue;false;4;2026
+58;Requin - Requine - Requineau;false;1;2026
+58;Anguille - Anguille - Civelle;false;2;2026
+58;Carpe - Carpe - Carpeau;false;3;2026
+58;Dauphin - Dauphine - Baleineau;true;4;2026
+59;Renard;false;1;2026
+59;Léopard;false;2;2026
+59;Girafe;false;3;2026
+59;Lama;true;4;2026
+60;La porcelle;false;1;2026
+60;La truie;true;2;2026
+60;La porche;false;3;2026
+60;La true;false;4;2026

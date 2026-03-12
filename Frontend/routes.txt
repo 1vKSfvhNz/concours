@@ -1,0 +1,80 @@
+src/lib/components/
+├── ui/
+│   ├── LoadingSpinner.svelte
+│   ├── Alert.svelte
+│   ├── Button.svelte
+│   ├── Card.svelte
+│   └── Modal.svelte
+├── navigation/
+│   ├── SubNavigation.svelte
+│   ├── MainNavigation.svelte
+│   ├── Footer.svelte
+│   └── Breadcrumb.svelte
+├── cours/
+│   ├── CourseCard.svelte
+│   ├── CourseHeader.svelte
+│   ├── CourseContent.svelte
+│   ├── CourseProgress.svelte
+│   ├── RelatedCourses.svelte
+│   ├── ParcoursCard.svelte
+│   ├── ParcoursDetail.svelte
+│   └── ParcoursProgress.svelte
+├── progression/
+│   ├── HistoryTimeline.svelte
+│   ├── ProgressChart.svelte
+│   ├── ActivityFeed.svelte
+│   └── StatsCard.svelte
+├── examen/
+│   ├── HistoryFilters.svelte
+│   ├── ExamenTimer.svelte
+│   ├── QuestionCard.svelte
+│   ├── ProgressBar.svelte
+│   ├── ExamenCreator.svelte
+│   ├── QuickExamen.svelte
+│   ├── SavedExams.svelte
+│   ├── StatisticsCard.svelte
+│   ├── HistoryTable.svelte
+│   ├── StatisticsSummary.svelte
+│   ├── ResultatHeader.svelte
+│   ├── ScoreCard.svelte
+│   ├── QuestionReview.svelte
+│   ├── StatisticsSection.svelte
+
+src/lib/routes/
+├── +layout.svelte                    # Layout principal avec navigation
+├── +page.svelte                      # Page d'accueil (dashboard)
+└── cours/
+    ├── +page.svelte                  # Liste des cours (publique)
+    ├── [id]/
+    │   └── +page.svelte              # Détails d'un cours
+    ├── parcours/
+    │   ├── +page.svelte              # Liste des parcours
+    │   └── [parcoursId]/
+    │       ├── +page.svelte          # Détails d'un parcours
+    │       └── cours/
+    │           └── +page.svelte      # Cours d'un parcours
+├── examen/
+│   ├── passer/
+│   │       └── +page.svelte          # Passer un examen
+│   ├── resultats/
+│   │   └── [resultatId]/
+│   │       └── +page.svelte          # Résultats d'un examen
+│   └── historique/
+│       └── +page.svelte              # Historique des examens
+├── progression/
+│   ├── +page.svelte                  # Dashboard progression
+│   ├── statistiques/
+│   │   └── +page.svelte              # Statistiques détaillées
+│   ├── historique/
+│   │   └── +page.svelte              # Historique d'apprentissage
+├── payment/
+│   ├── +page.svelte                  # Plans d'abonnement
+│   ├── +layout.svelte                  
+│   ├── abonnement/
+│   │   └── [planId]/
+│   │       └── +page.svelte          # Détails d'un plan
+│   ├── historique/
+│   │   └── +page.svelte              # Historique des paiements
+│   └── factures/
+│       └── [factureId]/
+│           └── +page.svelte          # Détails d'une facture

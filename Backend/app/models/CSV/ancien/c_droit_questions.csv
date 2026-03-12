@@ -1,0 +1,126 @@
+id_question;enonce;matiere;type_question;tags;niveau_difficulte;temps_estime_secondes;explication;plan_minimum;est_gratuit;nombre_utilisations;taux_reussite
+1;L'abus de confiance se définit comme :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'abus de confiance consiste à détourner ou dissiper des biens remis à titre de dépôt, mandat, prêt, louage ou travail, avec obligation de les rendre ou d'en faire un usage déterminé;free;true;0;0.0
+2;Une affaire correctionnelle est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le document précise qu'une affaire correctionnelle est punie d'une peine comprise entre 11 jours et 5 ans d'emprisonnement, avec ou sans amende;free;true;0;0.0
+3;Une affaire criminelle est sanctionnée par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Les affaires criminelles sont sanctionnées par des peines afflictives et infamantes telles que la mort, la réclusion à perpétuité ou à temps;free;true;0;0.0
+4;L'appel est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'appel permet de porter une affaire jugée en premier ressort devant une juridiction de second degré afin qu'elle soit rejugée;free;true;0;0.0
+5;L'arrêt avant dire droit a pour objet :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit d'une décision préparatoire visant soit une mesure provisoire, soit l'organisation de l'instruction;free;true;0;0.0
+6;L'assassinat se caractérise par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'assassinat est un meurtre commis avec préméditation ou guet-apens;free;true;0;0.0
+7;La cassation consiste en :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La Cour de cassation annule une décision rendue en violation de la loi, sans rejager les faits;free;true;0;0.0
+8;Le classement sans suite est décidé par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le ministère public peut décider de ne pas poursuivre momentanément une affaire selon le principe de l'opportunité des poursuites;free;true;0;0.0
+9;Une contravention est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La contravention est une infraction sanctionnée par une amende ou des peines complémentaires en cas de récidive;free;true;0;0.0
+10;Le débet engage :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le débet est un arrêt de la Cour des comptes engageant la responsabilité d'un comptable public pour manquement financier;free;true;0;0.0
+11;La détention provisoire est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle est ordonnée par le juge d'instruction pendant l'information judiciaire;free;true;0;0.0
+12;Le délit est puni :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le délit est puni d'une peine correctionnelle comprise entre 11 jours et 5 ans ou d'une amende supérieure à 50 000 FCFA;free;true;0;0.0
+13;L'escroquerie suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'escroquerie consiste à tromper par de faux noms, fausses qualités ou manœuvres frauduleuses;free;true;0;0.0
+14;Le flagrant délit est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit d'un crime ou délit qui se commet ou vient de se commettre, constaté par la police judiciaire;free;true;0;0.0
+15;L'injonction de payer est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle permet d'obtenir une ordonnance de paiement pour les créances civiles ou commerciales;free;true;0;0.0
+16;Le jugement par défaut intervient lorsque :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le jugement est rendu par défaut lorsque le défendeur, non cité à personne, ne comparaît pas;free;true;0;0.0
+17;Le référé est une procédure :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le référé permet d'obtenir rapidement une décision provisoire en cas d'urgence ou de trouble manifeste;free;true;0;0.0
+18;Le recel consiste à :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le recel suppose la détention ou l'utilisation d'un bien provenant d'un crime ou d'un délit en connaissance de cause;free;true;0;0.0
+19;Le viol est défini comme :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le viol est tout acte de pénétration sexuelle commis par violence, contrainte ou surprise;free;true;0;0.0
+20;Le vol aggravé se distingue du vol simple par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le vol aggravé est caractérisé par l'effraction, la violence ou l'usage d'armes;free;true;0;0.0
+21;L'acceptation partielle signifie que :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'acceptation partielle correspond à une décision favorable en partie seulement à la demande de la partie saisissante;free;true;0;0.0
+22;Une affaire en cours d'instruction est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le document précise que l'instruction n'est pas clôturée au 31 décembre de l'année considérée;free;true;0;0.0
+23;Une affaire jugée est une affaire :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Une affaire est dite jugée dès qu'une décision est rendue sur l'objet du litige;free;true;0;0.0
+24;L'annulation se définit comme :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'annulation entraîne la disparition rétroactive de la décision pour irrégularité de forme ou de fond;free;true;0;0.0
+25;L'arrêt sur le fond porte sur :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Un arrêt sur le fond statue sur les questions essentielles de fait et de droit, contrairement aux décisions procédurales;free;true;0;0.0
+26;L'arrêt provisoire de la Cour des comptes a pour objet :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit d'une décision provisoire demandant à l'agent comptable des explications écrites;free;true;0;0.0
+27;Le bulletin de casier judiciaire délivré aux demandeurs est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le greffe délivre un extrait du bulletin n°3, qui comporte les peines privatives de liberté;free;true;0;0.0
+28;La citation directe permet :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La citation directe est un acte par lequel le ministère public ou la victime saisit directement le tribunal;free;true;0;0.0
+29;Le compte de gestion concerne :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il retrace l'ensemble des opérations financières exécutées par un comptable public;free;true;0;0.0
+30;La confirmation est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La juridiction de recours consolide la décision rendue en premier ressort;free;true;0;0.0
+31;Le contrôle juridictionnel est exercé par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit du jugement des comptes des comptables publics par la Cour des comptes;free;true;0;0.0
+32;Les coups mortels se distinguent par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Les coups mortels sont portés sans intention de tuer, mais entraînent néanmoins la mort;free;true;0;0.0
+33;La décharge prononcée par la Cour des comptes :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La décharge constate qu'aucune obligation ne pèse plus sur le comptable pour l'exercice considéré;free;true;0;0.0
+34;La détention provisoire est ordonnée par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Seul le juge d'instruction peut ordonner la détention provisoire pendant l'information judiciaire;free;true;0;0.0
+35;Le désistement est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le désistement est l'acte par lequel la partie renonce à poursuivre l'action engagée;free;true;0;0.0
+36;L'instruction a pour finalité :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'instruction permet de réunir les éléments nécessaires à la manifestation de la vérité;free;true;0;0.0
+37;L'irrecevabilité signifie que :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le juge rejette la demande sans l'examiner pour non-respect des conditions légales;free;true;0;0.0
+38;La jonction permet :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle consiste à instruire et statuer en même temps sur plusieurs instances connexes;free;true;0;0.0
+39;L'opposition est ouverte contre :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'opposition permet à la partie défaillante de faire rejuger l'affaire;free;true;0;0.0
+40;Le rejet correspond à :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le rejet intervient lorsque la juridiction statue totalement en défaveur de la partie qui l'a saisie;free;true;0;0.0
+41;Une juridiction rend une décision qui anéantit rétroactivement celle d'un juge inférieur pour irrégularité. Il s'agit de :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'annulation est l'anéantissement rétroactif d'une décision pour irrégularité de forme ou de fond, prononcée par une juridiction supérieure;free;true;0;0.0
+42;La cassation se distingue de l'annulation en ce qu'elle :;DROIT;RADIOBOX;{droit};DEBUTANT;30;"La Cour de cassation juge en droit et non en fait ; elle contrôle la légalité des décisions rendues en dernier ressort";free;true;0;0.0
+43;Une décision qui statue sur les questions de fait et de droit est qualifiée de :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Une décision sur le fond tranche le cœur du litige par opposition aux décisions de procédure;free;true;0;0.0
+44;Un arrêt avant dire droit a pour finalité :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit d'une décision préparatoire, sans trancher le fond;free;true;0;0.0
+45;Une affaire dont l'instruction est clôturée par ordonnance de non-lieu est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La clôture de l'instruction peut résulter d'une ordonnance de non-lieu;free;true;0;0.0
+46;Une décision rendue sans comparution du défendeur non cité à personne est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le jugement est rendu par défaut lorsque le défendeur n’a pas comparu et n’a pas été cité à personne;free;true;0;0.0
+47;Le jugement est réputé contradictoire lorsque :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le jugement est réputé contradictoire lorsque le défendeur, cité à personne, ne comparaît pas ou s’abstient d’agir;free;true;0;0.0
+48;La voie de recours ouverte contre une décision rendue par défaut est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L’opposition permet à la partie défaillante de faire rejuger l’affaire par la même juridiction;free;true;0;0.0
+49;La réformation consiste en :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La réformation est une infirmation partielle par la Cour d’appel;free;true;0;0.0
+50;Une juridiction qui maintient intégralement la décision des premiers juges prononce :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La confirmation consolide et maintient la décision attaquée;free;true;0;0.0
+52;L’irrecevabilité se distingue du rejet en ce que :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L’irrecevabilité sanctionne le non-respect d’une condition légale sans examen du fond;free;true;0;0.0
+53;La saisine directe peut se faire :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La saisine directe introduit une affaire sans instruction préalable;free;true;0;0.0
+54;La citation directe se distingue de la saisine directe car elle :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La citation directe permet au parquet ou à la victime de saisir directement le tribunal pénal;free;true;0;0.0
+55;Une décision qui dessaisit la juridiction est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le jugement rendu met fin à la saisine de la juridiction;free;true;0;0.0
+56;Le référé se caractérise par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le référé est une procédure d'urgence donnant lieu à une décision rapide et provisoire;free;true;0;0.0
+57;La Cour d'appel statue en matière criminelle :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La Cour d'appel juge les crimes en premier et dernier ressort;free;true;0;0.0
+58;La Cour de cassation est dite juridiction suprême car elle :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle ne juge pas les faits mais contrôle la conformité des décisions à la loi;free;true;0;0.0
+59;Le désistement produit pour effet :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le désistement met fin volontairement à l'action engagée par la partie;free;true;0;0.0
+60;Le rejet se définit comme :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le rejet intervient lorsque la juridiction tranche entièrement contre la partie saisissante;free;true;0;0.0
+61;Une affaire nouvelle est une affaire :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Une affaire nouvelle est une affaire nouvellement arrivée et enregistrée dans une juridiction;free;true;0;0.0
+62;Une affaire dont l'instruction est terminée se caractérise par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La clôture de l'instruction est matérialisée par une ordonnance de non-lieu, de renvoi ou de transmission au procureur général;free;true;0;0.0
+63;Une décision rédigée suppose que :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Une décision rédigée est écrite et signée par le juge;free;true;0;0.0
+64;Le jugement rendu se distingue du jugement rédigé en ce qu'il :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le jugement rendu met fin à la saisine de la juridiction;free;true;0;0.0
+65;Une amende au sens du glossaire est infligée par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'amende est ici une sanction pécuniaire infligée par la Cour des comptes à un agent comptable;free;true;0;0.0
+66;L'arrêt définitif de la Cour des comptes statue :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il statue définitivement sur un compte de gestion (décharge, quitus, amende ou débet);free;true;0;0.0
+67;Le centre pénitentiaire agricole a pour vocation :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il accueille des condamnés en semi-liberté afin de leur donner une formation agricole;free;true;0;0.0
+68;Le certificat de nationalité est délivré par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le certificat de nationalité est délivré par le président du tribunal de grande instance;free;true;0;0.0
+69;Le contrôle de la gestion est exercé sur :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le contrôle de la gestion porte sur l'ordonnateur et est exercé par la Cour des comptes;free;true;0;0.0
+70;Le contrôle juridictionnel concerne :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit du jugement des comptes de gestion des comptables publics;free;true;0;0.0
+71;Une infirmation est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'infirmation correspond à l'annulation totale d'une décision rendue en premier ressort;free;true;0;0.0
+72;Une lettre du Président de la Cour des comptes vise :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle vise la correction d'irrégularités administratives de moindre importance;free;true;0;0.0
+73;La radiation entraîne :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La radiation suspend l'instance pour défaut de diligence procédurale;free;true;0;0.0
+74;Le rapport public de la Cour des comptes est élaboré :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La Cour des comptes élabore un rapport public annuel;free;true;0;0.0
+75;La reconstitution de carrière concerne :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle permet de valider des périodes d'activités relevant d'un autre régime;free;true;0;0.0
+76;La saisine pénale correspond à :;DROIT;RADIOBOX;{droit};DEBUTANT;30;La saisine pénale introduit une nouvelle affaire pour contravention, délit ou crime;free;true;0;0.0
+77;Le tribunal administratif est juge de droit commun :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le tribunal administratif est le juge de droit commun du contentieux administratif;free;true;0;0.0
+78;Le tribunal d'instance connaît en matière pénale :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il est compétent pour juger les contraventions;free;true;0;0.0
+79;Le tribunal pour enfants statue :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le tribunal pour enfants est juridiction d’appel des décisions du juge des enfants;free;true;0;0.0
+80;L'usage de faux suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'usage de faux consiste à utiliser sciemment un écrit falsifié pour en tirer avantage;free;true;0;0.0
+81;L'assistance éducative est une mesure prise lorsque :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'assistance éducative est une mesure de protection prise par les juridictions pour enfants lorsque la santé, la sécurité ou la moralité d'un mineur non émancipé sont compromises;free;true;0;0.0
+82;L'association de malfaiteurs existe juridiquement :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle existe dès la résolution d'agir en commun en vue de préparer ou commettre des crimes, indépendamment de leur réalisation;free;true;0;0.0
+83;Un avis émis par une haute juridiction est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'avis est une opinion émise, notamment sur la régularité d'une procédure, sans caractère juridictionnel contraignant;free;true;0;0.0
+84;Le budget prévisionnel est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le budget prévisionnel présente les prévisions de ressources et leurs utilisations;free;true;0;0.0
+85;Le classement sans suite se fonde sur :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le ministère public décide du classement sans suite en vertu du principe de l’opportunité des poursuites;free;true;0;0.0
+86;Les consommations budgétaires correspondent :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elles représentent l’utilisation effective des crédits budgétaires alloués;free;true;0;0.0
+87;Les coups et blessures volontaires supposent :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+88;Le crime se distingue du délit par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le crime est sanctionné par des peines afflictives et infamantes, contrairement au délit;free;true;0;0.0
+89;La durée de détention préventive correspond :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Elle désigne le temps pendant lequel une personne est détenue sous mandat de dépôt pour les besoins de l’instruction;free;true;0;0.0
+90;Le contentieux électoral concerne :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il couvre toutes les contestations liées aux opérations électorales;free;true;0;0.0
+91;L’empoisonnement se caractérise par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'empoisonnement est une atteinte volontaire à la vie par substances mortelles;free;true;0;0.0
+92;L’évasion suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'évasion concerne toute personne régulièrement arrêtée ou détenue qui s'échappe ou tente de s'échapper;free;true;0;0.0
+93;L'extorsion se distingue du vol par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'extorsion implique l'usage de violence ou contrainte pour obtenir un acte ou une signature;free;true;0;0.0
+94;Le faux en écriture suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit d'une altération frauduleuse de la vérité dans un écrit susceptible de causer un préjudice;free;true;0;0.0
+95;Le contentieux foncier porte sur :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il concerne les litiges relatifs aux droits fonciers, ruraux ou urbains;free;true;0;0.0
+96;L'inculpé est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'inculpé est une personne soupçonnée pendant la phase d'instruction;free;true;0;0.0
+97;L'incompétence d'une juridiction signifie :;DROIT;RADIOBOX;{droit};DEBUTANT;30;L'incompétence traduit l'absence de pouvoir légal de la juridiction pour connaître du litige;free;true;0;0.0
+98;Le mineur en danger est un mineur :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Il s'agit d'un mineur nécessitant une mesure de protection;free;true;0;0.0
+99;Le placement d'un mineur consiste à :;DROIT;RADIOBOX;{droit};DEBUTANT;30;Le placement est une mesure éducative retirant le mineur de son milieu familial pour le confier à une structure ou personne appropriée;free;true;0;0.0
+100;La peine principale a pour objet :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+102;Le recel suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+103;L'extorsion se caractérise par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+104;L'assassinat se distingue du meurtre par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+105;Les coups mortels sont :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+106;L'homicide involontaire résulte :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+107;Le viol est caractérisé par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+108;Le viol suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+109;Le viol aggravé se distingue du viol simple par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+110;Le faux en écriture consiste en :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+112;Le détournement de deniers publics implique :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+113;La corruption suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+114;La concussion consiste pour un agent public à :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+115;L'abus de confiance suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+116;Le trafic d'influence consiste à :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+117;La tentative est punissable lorsque :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+118;La complicité suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+119;La récidive légale implique :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+120;L'amnistie a pour effet :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+121;La grâce présidentielle :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+122;L'interdiction de droits civiques est :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+123;La prescription de l'action publique entraîne :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+124;La prescription de la peine signifie :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+125;La légitime défense suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+126;L'état de nécessité se caractérise par :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+127;La responsabilité pénale suppose :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0
+128;L'irresponsabilité pénale résulte notamment :;DROIT;RADIOBOX;{droit};DEBUTANT;30;;free;true;0;0.0

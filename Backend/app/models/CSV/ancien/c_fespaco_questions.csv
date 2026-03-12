@@ -1,0 +1,120 @@
+id_question;enonce;matiere;type_question;tags;niveau_difficulte;temps_estime_secondes;explication;plan_minimum;est_gratuit;nombre_utilisations;taux_reussite
+1;Le Festival du cinéma africain de Ouagadougou a été créé en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Créé en 1969.;free;true;0;0.0
+2;Le festival prend officiellement le nom de FESPACO en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 1972.;free;true;0;0.0
+3;La manifestation du FESPACO est organisée :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Tous les deux ans.;free;true;0;0.0
+4;Le FESPACO se tient :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En février des années impaires.;free;true;0;0.0
+5;La première présidente du comité des cinéphiles fondateurs fut :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Alimata Salembéré.;free;true;0;0.0
+6;Le premier délégué général du FESPACO fut :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Louis Tombiano.;free;true;0;0.0
+7;Qui a dirigé le FESPACO de 1996 à 2008 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Baba Hama.;free;true;0;0.0
+8;Le FESPACO évoque deux réalités distinctes :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Institution et festival.;free;true;0;0.0
+9;L'Étalon de Yennenga a été institué pour la première fois en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Créé en 1972.;free;true;0;0.0
+10;Le premier film ayant remporté l'Étalon de Yennenga est :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Le Wazzou polygame d'Oumarou Ganda (Niger) en 1972.;free;true;0;0.0
+11;Le film Baara a remporté l'Étalon de Yennenga en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 1979.;free;true;0;0.0
+12;Quel film burkinabè a remporté l'Étalon de Yennenga en 1991 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Tilaï d'Idrissa Ouédraogo.;free;true;0;0.0
+13;Le thème du FESPACO 1997 était :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Cinéma, enfance et jeunesse.;free;true;0;0.0
+14;Le film Buud Yam a remporté l'Étalon de Yennenga en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 1997.;free;true;0;0.0
+15;À partir de quelle édition parle-t-on officiellement d'« Étalon d'or » ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 2005.;free;true;0;0.0
+16;Le film Teza a remporté l'Étalon d'or en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 2009.;free;true;0;0.0
+17;Le cinquantenaire du FESPACO a été célébré en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 2019 (26e édition).;free;true;0;0.0
+18;Le thème du FESPACO 2023 était :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Cinémas d'Afrique et culture de la paix.;free;true;0;0.0
+19;La 29e édition du FESPACO s'est tenue :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Du 22 février au 1er mars 2025.;free;true;0;0.0
+20;Le film primé lors de la 29e édition est :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Katanga, la danse des scorpions de Dani Kouyaté.;free;true;0;0.0
+21;La durée officielle du FESPACO est de :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;7 jours.;free;true;0;0.0
+22;L'institution chargée de l'organisation du FESPACO est appelée :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Délégation générale du FESPACO.;free;true;0;0.0
+23;Quel délégué général a assuré une transition en 2020 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Gervais Hien.;free;true;0;0.0
+24;Qui est l'actuel délégué général du FESPACO selon le document ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Alex Moussa Sawadogo (depuis 2020).;free;true;0;0.0
+25;Le thème « Le rôle du cinéma dans l'éveil d'une conscience de civilisation noire » correspond à :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;4e FESPACO en 1973.;free;true;0;0.0
+26;À partir de quelle édition les thèmes de discussion ont-ils été introduits ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 1972.;free;true;0;0.0
+27;Quel film marocain a remporté l'Étalon de Yennenga en 1973 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Les Mille et Une Mains de Souheil Ben Barka.;free;true;0;0.0
+28;Le thème « Le cinéaste africain du futur : implication éducative » a été abordé en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;5e FESPACO en 1976.;free;true;0;0.0
+29;Le film Djeli a remporté l'Étalon de Yennenga en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 1981.;free;true;0;0.0
+30;Le thème « Cinéma et libération des peuples » correspond à :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;9e FESPACO en 1985.;free;true;0;0.0
+31;Quel film algérien a remporté l'Étalon de Yennenga en 1985 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Histoire d'une rencontre de Brahim Tsaki.;free;true;0;0.0
+32;Le film Sarraounia a remporté l'Étalon de Yennenga en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 1987.;free;true;0;0.0
+33;Quel pays a remporté l'Étalon de Yennenga en 1989 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Ghana avec Heritage Africa.;free;true;0;0.0
+34;Le thème « Cinéma et libertés » correspond à l'édition :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;13e FESPACO en 1993.;free;true;0;0.0
+35;Quel film ivoirien a remporté l'Étalon de Yennenga en 1993 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Au nom du Christ de Gnoan Roger M'Bala.;free;true;0;0.0
+36;Le thème « Cinéma et histoire de l'Afrique » a été traité en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;14e FESPACO en 1995.;free;true;0;0.0
+37;Le film Pièces d'identités est originaire de :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;République démocratique du Congo.;free;true;0;0.0
+38;Le film Ali Zaoua a remporté l'Étalon de Yennenga en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;En 2001.;free;true;0;0.0
+39;Le pays invité d'honneur à la 29e édition du FESPACO était :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Le Tchad.;free;true;0;0.0
+40;Le film Drum, Étalon d'or 2005, est originaire de :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Afrique du Sud (Zola Maseko).;free;true;0;0.0
+41;Le premier festival du cinéma africain de Ouagadougou a été organisé par :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Un groupe de cinéphiles en 1969.;free;true;0;0.0
+42;Le FESPACO est une manifestation du :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Cinéma africain.;free;true;0;0.0
+43;Quelle édition du FESPACO a été la première à décerner l'Étalon de Yennenga ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;3e édition en 1972.;free;true;0;0.0
+44;Le film Le Wazzou polygame aborde principalement le thème :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;La polygamie.;free;true;0;0.0
+45;Le thème du FESPACO 1976 portait sur :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Le cinéaste africain du futur : implication éducative.;free;true;0;0.0
+46;Quel réalisateur camerounais a remporté l'Étalon de Yennenga ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Jean-Pierre Dikongué Pipa avec Muna Moto.;free;true;0;0.0
+47;Le thème du FESPACO 1981 mettait l'accent sur :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;La production et la distribution.;free;true;0;0.0
+48;Quel film ivoirien a remporté l'Étalon de Yennenga en 1981 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Djeli de Fadika Kramo-Lanciné.;free;true;0;0.0
+49;Le thème « Cinéma et identité culturelle » correspond à :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;10e FESPACO en 1987.;free;true;0;0.0
+50;Quel film mauritanien a remporté l'Étalon de Yennenga en 1987 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Sarraounia de Med Hondo (Mauritanie).;free;true;0;0.0
+51;Le thème « Cinéma et environnement » a été abordé en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;12e FESPACO en 1991.;free;true;0;0.0
+52;Quel réalisateur burkinabè a remporté l'Étalon de Yennenga en 1991 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Idrissa Ouédraogo avec Tilaï.;free;true;0;0.0
+54;Le film Guimba est originaire de :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Mali (Cheick Oumar Sissoko).;free;true;0;0.0
+55;Le thème « Cinéma, enfance et jeunesse » a été traité en :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;15e FESPACO en 1997.;free;true;0;0.0
+56;Quel film marocain a remporté l'Étalon de Yennenga en 2001 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Ali Zaoua de Nabil Ayouch.;free;true;0;0.0
+57;Le thème du FESPACO 2003 portait sur :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Le comédien dans la création.;free;true;0;0.0
+58;Quel film a remporté l'Étalon d'or lors du cinquantenaire en 2019 ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;The Mercy of the Jungle de Joël Karekezi (Rwanda).;free;true;0;0.0
+59;Le thème du FESPACO 2021 était :;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Cinéma d'Afrique et de la diaspora.;free;true;0;0.0
+60;Quel réalisateur burkinabè a remporté le prix lors de la 29e édition du FESPACO ?;CULTURE_GENERALE;RADIOBOX;{FESPACO};DEBUTANT;60;Dani Kouyaté avec Katanga, la danse des scorpions.;free;true;0;0.0
+61;Quelle figure de style établit un rapport de ressemblance avec un outil de comparaison ?;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;La comparaison repose sur un outil de comparaison (comme, ainsi que, etc.).;free;true;0;0.0
+62;« Il pleut des cordes » est un exemple de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;C'est une métaphore (comparaison implicite).;free;true;0;0.0
+63;Quelle figure consiste à représenter une chose ou une idée comme une personne ?;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;La personnification attribue des caractéristiques humaines.;free;true;0;0.0
+64;L'allégorie se reconnaît souvent par :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;L'emploi d'une majuscule pour représenter une idée abstraite.;free;true;0;0.0
+65;« Un cœur de pierre » est classé comme :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore usée devenue cliché.;free;true;0;0.0
+66;Quelle figure remplace un mot par un autre selon un lien logique ?;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;La métonymie repose sur un lien logique.;free;true;0;0.0
+67;« Les voiles disparurent à l'horizon » illustre une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Synecdoque (la partie pour le tout).;free;true;0;0.0
+68;« Le roi des animaux » est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Périphrase (expression descriptive).;free;true;0;0.0
+69;Quelle figure consiste à exagérer pour frapper l'esprit ?;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Hyperbole.;free;true;0;0.0
+70;Une énumération organisée de façon croissante ou décroissante est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Gradation.;free;true;0;0.0
+71;« Il nous a quittés » est un exemple de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Euphémisme (atténuation de la mort).;free;true;0;0.0
+72;Dire moins pour suggérer davantage correspond à :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Litote.;free;true;0;0.0
+73;La répétition d'un même mot en début de phrase est appelée :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Anaphore.;free;true;0;0.0
+74;Quelle figure répète la même structure syntaxique ?;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Parallélisme.;free;true;0;0.0
+75;Une affirmation déguisée sous forme de question est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Question oratoire (rhétorique).;free;true;0;0.0
+76;« Un silence assourdissant » est un exemple de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Oxymore (deux mots opposés unis).;free;true;0;0.0
+77;Dire le contraire de ce que l'on pense dans un but ironique relève de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Antiphrase.;free;true;0;0.0
+78;L'inversion de structure du type A-B / B-A est un :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Chiasme.;free;true;0;0.0
+79;Une rupture de construction syntaxique est appelée :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Anacoluthe.;free;true;0;0.0
+80;La répétition d'un même son de consonne correspond à :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Allitération.;free;true;0;0.0
+81;« La France a gagné par 2 à 0 » relève de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Synecdoque (le tout pour la partie).;free;true;0;0.0
+82;Dans le proverbe : « La vie est un long fleuve tranquille », quelle figure de style est employée ?;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore (assimilation sans outil).;free;true;0;0.0
+83;« Qui aime bien châtie bien » relève de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Antithèse (opposition aimer/châtier).;free;true;0;0.0
+84;Dans « Il pleut des cordes », on reconnaît :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore.;free;true;0;0.0
+85;« Les murs ont des oreilles » est un exemple de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Personnification.;free;true;0;0.0
+86;Dans la citation de Corneille : « Va, je ne te hais point », la figure est :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Litote (dire moins pour suggérer plus : je t'aime).;free;true;0;0.0
+87;« Les premiers seront les derniers » correspond à :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Paradoxe (contraire à l'opinion commune).;free;true;0;0.0
+88;Dans « Je viens de lire un Zola », on a :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métonymie (l'auteur pour l'œuvre).;free;true;0;0.0
+89;« Les voiles disparurent à l'horizon » illustre :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Synecdoque (la partie pour le tout).;free;true;0;0.0
+90;« Le roi des animaux » pour désigner le lion est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Périphrase.;free;true;0;0.0
+91;Dans « Je meurs de soif », la figure est :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Hyperbole (exagération).;free;true;0;0.0
+92;« Adieu, veau, vache, cochon, couvée » relève de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Accumulation (énumération).;free;true;0;0.0
+93;« Va, cours, vole et nous venge ! » est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Gradation (intensité croissante).;free;true;0;0.0
+94;« Il nous a quittés » pour dire il est mort est un :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Euphémisme.;free;true;0;0.0
+95;Dans le poème de Péguy : « Cœur qui a tant rêvé... Cœur éternel », il y a :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Anaphore (répétition de 'Cœur' en début).;free;true;0;0.0
+96;« Innocents dans un bagne, anges dans un enfer » relève de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Parallélisme (même structure syntaxique).;free;true;0;0.0
+97;« Ne suis-je pas adorable ? » est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Question rhétorique (oratoire).;free;true;0;0.0
+98;« Ah bravo ! » dit à un élève ayant échoué est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Antiphrase (ironie).;free;true;0;0.0
+99;Dans « Les sanglots longs des violons de l'automne », on observe :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Assonance (répétition du son [on]).;free;true;0;0.0
+100;« Il faut manger pour vivre et non vivre pour manger » illustre :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Chiasme (structure croisée).;free;true;0;0.0
+101;Dans la citation de Platon : « Le corps est la prison de l'âme », la figure de style est :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore.;free;true;0;0.0
+102;« L'homme est un loup pour l'homme » (Hobbes) illustre :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore.;free;true;0;0.0
+103;Dans le proverbe : « Le silence est d'or », on reconnaît :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore.;free;true;0;0.0
+104;« La raison gouverne le monde » relève de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Personnification.;free;true;0;0.0
+105;Dans la maxime : « Qui sème le vent récolte la tempête », la figure dominante est :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore.;free;true;0;0.0
+106;« La liberté guidant le peuple » (Delacroix) est un exemple de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Allégorie.;free;true;0;0.0
+107;Dans « Je pense, donc je suis » (Descartes), on observe surtout :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Parallélisme (construction symétrique).;free;true;0;0.0
+108;« L'habitude est une seconde nature » correspond à :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore.;free;true;0;0.0
+109;Dans le proverbe : « Trop de lumière aveugle », on reconnaît :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Paradoxe.;free;true;0;0.0
+110;« Le cœur a ses raisons que la raison ignore » (Pascal) illustre :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Chiasme (cœur/raison, raison/cœur).;free;true;0;0.0
+111;Dans « Un mortel immortel », on identifie :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Oxymore.;free;true;0;0.0
+112;« Je ne suis pas mécontent » pour dire je suis satisfait est une :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Litote.;free;true;0;0.0
+113;Dans « Il a vécu cent ans de souffrance en un jour », on relève :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Hyperbole.;free;true;0;0.0
+114;« Penser, c'est dire non » (Alain) correspond à :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Paradoxe.;free;true;0;0.0
+115;Dans « Les chaînes de l'ignorance », la figure est :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Métaphore.;free;true;0;0.0
+116;« Science sans conscience n'est que ruine de l'âme » (Rabelais) contient :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Antithèse (science/conscience).;free;true;0;0.0
+117;Dans « L'homme propose, Dieu dispose », on observe :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Parallélisme.;free;true;0;0.0
+118;« La mort n'est rien pour nous » (Épicure) est surtout :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Paradoxe.;free;true;0;0.0
+119;Dans « Les mains invisibles du destin », on reconnaît :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Personnification (le destin doté de mains).;free;true;0;0.0
+120;« Trop réfléchir tue l'action » relève de :;FRANCAIS;RADIOBOX;{figures_de_style};DEBUTANT;60;Paradoxe.;free;true;0;0.0

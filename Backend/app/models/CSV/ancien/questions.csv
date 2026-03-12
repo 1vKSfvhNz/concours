@@ -1,0 +1,26 @@
+id_question;enonce;matiere;type_question;tags;niveau_difficulte;temps_estime_secondes;explication;plan_minimum;est_gratuit;nombre_utilisations;taux_reussite
+1;Qu'est-ce qu'un exorde ?;CULTURE_GENERALE;RADIOBOX;{francais,discours,rhétorique};DEBUTANT;30;L'exorde est effectivement l'introduction d'un discours;free;TRUE;0;0.0
+2;Quels pays formaient le Conseil de l'Entente ?;HISTOIRE;RADIOBOX;{afrique,histoire,organisation};DEBUTANT;45;Le Conseil de l'Entente regroupait ces 5 pays;free;TRUE;0;0.0
+3;Premier site burkinabè inscrit au patrimoine mondial de l'UNESCO ?;CULTURE_GENERALE;RADIOBOX;{unesco,patrimoine,burkina};DEBUTANT;40;Inscrites en 2009;free;TRUE;0;0.0
+4;Quelle couleur ne fait pas partie de l'arc-en-ciel ?;CULTURE_GENERALE;RADIOBOX;{couleurs,physique,optique};DEBUTANT;25;Le rose n'est pas une couleur de l'arc-en-ciel;free;TRUE;0;0.0
+5;Combien de pays forment l'Autorité du Bassin de la Volta ?;GEOGRAPHIE;RADIOBOX;{afrique,fleuve,organisation};INTERMEDIAIRE;50;Burkina Faso, Ghana, Togo, Bénin, Côte d'Ivoire, Mali;free;TRUE;0;0.0
+6;Le Nigeria compte combien d'États ?;GEOGRAPHIE;RADIOBOX;{nigeria,afrique,politique};DEBUTANT;30;36 états + le territoire de la capitale;free;TRUE;0;0.0
+7;Les peintures rupestres se trouvent dans quelle localité du Burkina Faso ?;CULTURE_GENERALE;RADIOBOX;{art,histoire,burkina};INTERMEDIAIRE;45;Site de gravures et peintures rupestres;free;TRUE;0;0.0
+8;TVA signifie quoi ?;ECONOMIE;RADIOBOX;{économie,fiscalité,impôt};DEBUTANT;30;Définition exacte de la TVA;free;TRUE;0;0.0
+9;"Que signifie l'expression avoir l'estomac noué"" ?""";FRANCAIS;RADIOBOX;{expression,langue,francais};DEBUTANT;25;Expression décrivant l'anxiété;free;TRUE;0;0.0
+10;Comment appelle-t-on l'élevage des vers à soie ?;CULTURE_GENERALE;RADIOBOX;{agriculture,élevage,spécialisation};DEBUTANT;35;Élevage des vers à soie;free;TRUE;0;0.0
+11;"Que signifie l'expression faire chou blanc"" ?""";FRANCAIS;RADIOBOX;{expression,idiome,francais};DEBUTANT;25;Expression signifiant l'échec complet;free;TRUE;0;0.0
+12;Quelle est la solution de l'inéquation : 3x + 1 ≤ 10 ?;MATH;RADIOBOX;{math,algèbre,inéquation};DEBUTANT;60;3x ≤ 9 donc x ≤ 3;free;TRUE;0;0.0
+13;La TVA est :;ECONOMIE;RADIOBOX;{fiscalité,impôt,économie};DEBUTANT;30;La TVA est un impôt indirect sur la consommation;free;TRUE;0;0.0
+14;Quel est l'intrus parmi les actes d'état civil ?;DROIT;RADIOBOX;{droit,administration,état-civil};DEBUTANT;40;Document administratif, pas un acte;free;TRUE;0;0.0
+15;Quel mot n'a pas le tréma correctement placé ?;FRANCAIS;RADIOBOX;{orthographe,tréma,francais};INTERMEDIAIRE;45;"Doit s'écrire canoë""""";free;TRUE;0;0.0
+16;Un « anachronisme » est :;FRANCAIS;RADIOBOX;{vocabulaire,définition,francais};DEBUTANT;35;Définition exacte;free;TRUE;0;0.0
+17;L'Iran ne fait pas frontière avec quel pays ?;GEOGRAPHIE;RADIOBOX;{géographie,frontières,asie};INTERMEDIAIRE;50;Pas de frontière directe;free;TRUE;0;0.0
+18;Une série statistique a pour valeurs : 5, 8, 12, 5, 10. Quelle est la moyenne ?;MATH;RADIOBOX;{math,statistiques,moyenne};DEBUTANT;60;(5+8+12+5+10)/5 = 8;free;TRUE;0;0.0
+19;Parmi les noms suivants, relevé les anciens ministres de la culture :;CULTURE_GENERALE;CHECKBOX;{politique,culture,burkina};AVANCE;75;Ministre de la Culture 2016-2021;free;TRUE;0;0.0
+20;Quelle est la longueur du RN7 ?;GEOGRAPHIE;RADIOBOX;{géographie,transport,route};INTERMEDIAIRE;50;Longueur officielle du RN7;free;TRUE;0;0.0
+21;Les affluents du Mouhoun ?;GEOGRAPHIE;RADIOBOX;{géographie,fleuve,hydrographie};INTERMEDIAIRE;55;Affluent important;free;TRUE;0;0.0
+22;Quel est le nombre de vertèbre thoracique ?;SVT;RADIOBOX;{anatomie,biologie,corps-humain};DEBUTANT;40;12 vertèbres thoraciques chez l'humain;free;TRUE;0;0.0
+23;La première femme prix Nobel ?;CULTURE_GENERALE;RADIOBOX;{histoire,prix,distinction};DEBUTANT;35;Premier prix Nobel en 1903 (Physique);free;TRUE;0;0.0
+24;Quelle couleur obtient-on en mélangeant le bleu et le jaune ?;CULTURE_GENERALE;RADIOBOX;{couleurs,mélange,physique};DEBUTANT;25;Mélange bleu+jaune = vert;free;TRUE;0;0.0
+25;Dans quelle province se trouve la plaine rizicole Niéna-Dionkélé ?;GEOGRAPHIE;RADIOBOX;{géographie,agriculture,burkina};INTERMEDIAIRE;45;Située dans la province du Kénédougou;free;TRUE;0;0.0

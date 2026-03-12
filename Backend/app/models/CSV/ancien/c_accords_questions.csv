@@ -1,0 +1,60 @@
+id_question;enonce;matiere;type_question;tags;niveau_difficulte;temps_estime_secondes;explication;plan_minimum;est_gratuit;nombre_utilisations;taux_reussite
+1;"Le pluriel correct de une robe bleu marine est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Bleu marine est une couleur composée à valeur nominale → invariable.";free;true;0;0.0
+2;"Le pluriel correct de un drapeau vert clair est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Clair employé comme nuance de couleur est invariable.";free;true;0;0.0
+3;"Le pluriel correct de un pantalon bleu foncé est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Couleur composée (bleu foncé) → invariable.";free;true;0;0.0
+4;"Le pluriel correct de un mur rouge est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Adjectif de couleur simple → accord normal";free;true;0;0.0
+5;"Le pluriel correct de une voiture marron est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Marron est un nom de chose employé comme adjectif → invariable.";free;true;0;0.0
+6;"Le pluriel correct de une chemise écarlate est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Écarlate est un adjectif qualificatif → variable";free;true;0;0.0
+7;"Le pluriel correct de des yeux bleu clair est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Couleur composée → invariable.";free;true;0;0.0
+8;"Le pluriel correct de un chef-d'œuvre est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + préposition + nom : seul le premier nom varie";free;true;0;0.0
+9;"Le pluriel correct de un garde-fou est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + nom → les deux éléments prennent le pluriel";free;true;0;0.0
+10;"Le pluriel correct de un arc-en-ciel est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Seul le nom principal (arc) varie.";free;true;0;0.0
+11;"Le pluriel correct de un timbre-poste est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + Complément de nom → Pas d'accord pour le complément du nom";free;true;0;0.0
+12;"Le pluriel correct de un après-midi est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom composé → pluriel régulier sur le nom";free;true;0;0.0
+13;"Le pluriel correct de un laissez-passer est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Verbe + verbe substantivé → pluriel en -s.";free;true;0;0.0
+14;"Le pluriel correct de un coffre-fort est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + adjectif → les deux s'accordent";free;true;0;0.0
+15;"Le pluriel correct de un grand-mère est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Adjectif + nom → les deux prennent le pluriel.";free;true;0;0.0
+16;"Le pluriel correct de un sans-abri est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom composé figé → pluriel régulier";free;true;0;0.0
+17;"Le pluriel correct de un haut-parleur est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Adjectif + nom → double accord";free;true;0;0.0
+18;"Le pluriel correct de un aide-soignant est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + adjectif → les deux s'accordent";free;true;0;0.0
+19;"Le pluriel correct de un porte-drapeau est:";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Verbe + nom → seul le nom prend le pluriel";free;true;0;0.0
+20;"Le pluriel correct de des yeux bleu acier est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Bleu acier = couleur composée à valeur nominale → totalement invariable";free;true;0;0.0
+21;"Le pluriel correct de une robe jaune citron est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Citron est un nom de chose servant de référence → invariable.";free;true;0;0.0
+22;"Le pluriel correct de un tissu vert pâle est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Pâle employé comme nuance → invariable";free;true;0;0.0
+23;"Le pluriel correct de une lumière rouge sang est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Rouge sang = couleur composée → invariable";free;true;0;0.0
+24;"Le pluriel correct de des étoffes brun clair est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Couleur composée (brun clair) → aucun accord.";free;true;0;0.0
+25;"Le pluriel correct de une teinte mauve est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Mauve est un adjectif qualificatif, donc variable";free;true;0;0.0
+26;"Le pluriel correct de un sans-faute est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom composé figé → pluriel régulier en -s";free;true;0;0.0
+27;"Le pluriel correct de un tête-à-tête est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + préposition + nom → les deux noms prennent le pluriel";free;true;0;0.0
+28;"Le pluriel correct de un compte-rendu est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + participe passé substantivé → les deux s'accordent";free;true;0;0.0
+29;"Le pluriel correct de un passe-partout est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Verbe + adverbe → seul l'ensemble prend -s";free;true;0;0.0
+30;"Le pluriel correct de un va-et-vient est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom composé figé → pluriel en -s";free;true;0;0.0
+31;"Le pluriel correct de un manteau bleu nuit est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Bleu nuit = couleur composée → invariable";free;true;0;0.0
+32;"Le pluriel correct de un coffre vert olive est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Olive = nom de chose → invariable";free;true;0;0.0
+33;"Le pluriel correct de un aide-mémoire rouge vif est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Aide-mémoire → les deux éléments s'accordent. Rouge vif → couleur composée invariable";free;true;0;0.0
+34;"Le pluriel correct de un arc-en-ciel pâle est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Pâle = nuance de couleur → invariable";free;true;0;0.0
+35;"Le pluriel correct de un garde-corps gris foncé est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Garde-corps → seul garde prend le pluriel. Gris foncé → couleur composée invariable";free;true;0;0.0
+36;"Le pluriel correct de un haut-fourneau noir est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Adjectif + nom → double accord";free;true;0;0.0
+37;"Le pluriel correct de un porte-serviette blanc cassé est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Verbe + nom → seul le nom prend le pluriel. Blanc cassé → couleur composée invariable";free;true;0;0.0
+38;"Le pluriel correct de un demi-ton rouge sombre est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Demi → invariable devant le nom Rouge sombre → invariable";free;true;0;0.0
+39;"Le pluriel correct de un clair-obscur bleu-gris est :";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + nom → double accord. Bleu-gris = couleur composée → invariable";free;true;0;0.0
+40;"Choisissez la forme correcte : Les ___ étaient visibles à l'horizon.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Arc-en-ciel = nom + préposition + nom → seul le premier nom prend le pluriel";free;true;0;0.0
+41;"On a acheté des ___ très coûteux.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Chef-d'œuvre est figé ; chef se met au pluriel, œuvre reste invariable";free;true;0;0.0
+42;"Les murs étaient peints en ___.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Bleu clair → adjectif de couleur + adjectif qualificatif = invariable";free;true;0;0.0
+43;"Les ___ de ce quartier sont étroites.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Rues-de-la-Paix : seul le premier nom varie";free;true;0;0.0
+44;"Des robes ___ ont été exposées.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Rose est ici un nom de couleur, suivi d'un adjectif → invariable";free;true;0;0.0
+45;"Les ___ ont été sanctionnés.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Laisser-aller : verbe + verbe → pas d'accord";free;true;0;0.0
+46;"Ils portaient des pantalons ___.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Marron est un nom → invariable comme adjectif de couleur";free;true;0;0.0
+47;"Les ___ sont interdits.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Passe-droit = verbe + nom → seul le nom varie";free;true;0;0.0
+48;"Des chemises ___ étaient suspendues.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Bleu foncé = couleur + adjectif → invariable";free;true;0;0.0
+49;"Les ___ du marché sont surveillés.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Garde-fous = verbe + nom → seul le nom prend le pluriel";free;true;0;0.0
+50;"Des tissus ___ ont été importés.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Olive est un nom → adjectif de couleur invariable";free;true;0;0.0
+51;"Les ___ sont devenus obsolètes.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Coupe-papier = verbe + nom → seul le nom varie";free;true;0;0.0
+52;"Elles portaient des robes ___.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Sang est un nom → l'ensemble reste invariable";free;true;0;0.0
+53;"Les ___ ont été détruits.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Gratté-ciel = verbe + nom → seul le nom varie";free;true;0;0.0
+54;"Des chaussures ___ ont été vendues.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Aucune bonne réponse : on écrit « des chaussures noir et blanc » si chaque combine les deux couleurs. On écrit « des chaussures blanches et noires » si l'on désigne des chaussures distinctes, certaines étant blanches et d'autres noires.";free;true;0;0.0
+55;"Les ___ du contrat sont claires.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + nom = les deux s'accordent";free;true;0;0.0
+56;"Des tableaux ___ ornaient la salle.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Couleur composée figée → invariable";free;true;0;0.0
+57;"Les ___ ont été remplacés.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Deux noms → les deux prennent le pluriel";free;true;0;0.0
+58;"Ils ont acheté des tissus ___.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Citron est un nom → invariable";free;true;0;0.0
+59;"Les ___ sont interdits en zone urbaine.";FRANCAIS;RADIOBOX;{accords};DEBUTANT;30;"Nom + adjectif → les deux prennent le pluriel";free;true;0;0.0

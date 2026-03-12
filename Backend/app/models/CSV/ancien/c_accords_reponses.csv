@@ -1,0 +1,237 @@
+id_question;texte_reponse;est_correcte;ordre_affichage;annee
+1;"des robes bleues marines";false;1;2026
+1;"des robes bleu marines";false;2;2026
+1;"des robes bleu marine";true;3;2026
+1;"des robes bleus marines";false;4;2026
+2;"des drapeaux verts clairs";false;1;2026
+2;"des drapeaux vert clair";true;2;2026
+2;"des drapeaux verts clair";false;3;2026
+2;"des drapeaux vert clairs";false;4;2026
+3;"des pantalons bleus foncés";false;1;2026
+3;"des pantalons bleu foncé";true;2;2026
+3;"des pantalons bleus foncé";false;3;2026
+3;"des pantalons bleu foncés";false;4;2026
+4;"des murs rouge";false;1;2026
+4;"des murs rouges";true;2;2026
+4;"des mur rouges";false;3;2026
+4;"des murs rouges";false;4;2026
+5;"des voitures marronnes";false;1;2026
+5;"des voitures marron";true;2;2026
+5;"des voitures marrons";false;3;2026
+5;"des voitures marronnes";false;4;2026
+6;"des chemises écarlates";true;1;2026
+6;"des chemises écarlate";false;2;2026
+6;"des chemises écarlats";false;3;2026
+6;"des chemises écarlattes";false;4;2026
+7;"des yeux bleus clairs";false;1;2026
+7;"des yeux bleu clair";true;2;2026
+7;"des yeux bleus clair";false;3;2026
+7;"des yeux bleu clairs";false;4;2026
+8;"des chefs-d'œuvres";false;1;2026
+8;"des chefs-d'œuvre";true;2;2026
+8;"des chef-d'œuvres";false;3;2026
+8;"des chefs-d'œuvre";false;4;2026
+9;"des gardes-fous";true;1;2026
+9;"des garde-fous";false;2;2026
+9;"des gardes-fou";false;3;2026
+9;"des garde-fou";false;4;2026
+10;"des arcs-en-ciel";true;1;2026
+10;"des arc-en-ciels";false;2;2026
+10;"des arcs-en-ciels";false;3;2026
+10;"des arc-en-ciel";false;4;2026
+11;"des timbres-postes";true;1;2026
+11;"des timbres-poste";false;2;2026
+11;"des timbre-postes";false;3;2026
+11;"des timbre-poste";false;4;2026
+12;"des après-midis";true;1;2026
+12;"des après-midi";false;2;2026
+12;"des après-midies";false;3;2026
+12;"des après-midi";false;4;2026
+13;"des laissez-passers";true;1;2026
+13;"des laisses-passer";false;2;2026
+13;"des laissez-passe";false;3;2026
+13;"des laissez-passer";false;4;2026
+14;"des coffres-fort";false;1;2026
+14;"des coffre-forts";false;2;2026
+14;"des coffres-forts";true;3;2026
+14;"des coffre-fort";false;4;2026
+15;"des grand-mères";false;1;2026
+15;"des grands-mères";true;2;2026
+15;"des grande-mères";false;3;2026
+15;"des grand-mère";false;4;2026
+16;"des sans-abris";true;1;2026
+16;"des sans-abri";false;2;2026
+16;"des sans-abrits";false;3;2026
+16;"des san-abris";false;4;2026
+17;"des haut-parleurs";false;1;2026
+17;"des hauts-parleur";false;2;2026
+17;"des hauts-parleurs";true;3;2026
+17;"des haut-parleur";false;4;2026
+18;"des aides-soignant";false;1;2026
+18;"des aide-soignants";false;2;2026
+18;"des aides-soignants";true;3;2026
+18;"des aide-soignant";false;4;2026
+19;"des porte-drapeaux";true;1;2026
+19;"des portes-drapeaux";false;2;2026
+19;"des porte-drapeau";false;3;2026
+19;"des portes-drapeau";false;4;2026
+20;"des yeux bleus aciers";false;1;2026
+20;"des yeux bleu aciers";false;2;2026
+20;"des yeux bleu acier";true;3;2026
+20;"des yeux bleus acier";false;4;2026
+21;"des robes jaunes citrons";false;1;2026
+21;"des robes jaune citron";true;2;2026
+21;"des robes jaunes citron";false;3;2026
+21;"des robes jaune citrons";false;4;2026
+22;"des tissus verts pâles";false;1;2026
+22;"des tissus vert pâle";true;2;2026
+22;"des tissus verts pâle";false;3;2026
+22;"des tissus vert pâles";false;4;2026
+23;"des lumières rouges sang";false;1;2026
+23;"des lumières rouge sang";true;2;2026
+23;"des lumières rouges sangs";false;3;2026
+23;"des lumières rouge sangs";false;4;2026
+24;"des étoffes brunes claires";false;1;2026
+24;"des étoffes brun clair";true;2;2026
+24;"des étoffes bruns clairs";false;3;2026
+24;"des étoffes bruns clair";false;4;2026
+25;"des teintes mauves";true;1;2026
+25;"des teintes mauve";false;2;2026
+25;"des teintes maufs";false;3;2026
+25;"des teintes mauve";false;4;2026
+26;"des sans-fautes";true;1;2026
+26;"des sans-faute";false;2;2026
+26;"des sanses-fautes";false;3;2026
+26;"des sanses-faute";false;4;2026
+27;"des têtes-à-têtes";true;1;2026
+27;"des têtes-à-tête";false;2;2026
+27;"des tête-à-têtes";false;3;2026
+27;"des tête-à-tête";false;4;2026
+28;"des comptes-rendus";true;1;2026
+28;"des compte-rendus";false;2;2026
+28;"des comptes-rendu";false;3;2026
+28;"des compte-rendu";false;4;2026
+29;"des passes-partouts";false;1;2026
+29;"des passe-partout";false;2;2026
+29;"des passe-partouts";true;3;2026
+29;"des passes-partout";false;4;2026
+30;"des va-et-vients";true;1;2026
+30;"des vas-et-viens";false;2;2026
+30;"des va-et-vient";false;3;2026
+30;"des va-et-viens";false;4;2026
+31;"des manteaux bleus nuits";false;1;2026
+31;"des manteaux bleu nuit";true;2;2026
+31;"des manteaux bleus nuit";false;3;2026
+31;"des manteaux bleu nuits";false;4;2026
+32;"des coffres verts olives";false;1;2026
+32;"des coffres vert olive";true;2;2026
+32;"des coffres verts olive";false;3;2026
+32;"des coffres vert olives";false;4;2026
+33;"des aides-mémoires rouges vif";false;1;2026
+33;"des aide-mémoires rouge vif";false;2;2026
+33;"des aides-mémoires rouge vif";true;3;2026
+33;"des aide-mémoires rouges vifs";false;4;2026
+34;"des arcs-en-ciels pâles";false;1;2026
+34;"des arcs-en-ciel pâle";true;2;2026
+34;"des arc-en-ciel pâles";false;3;2026
+34;"des arcs-en-ciel pâles";false;4;2026
+35;"des gardes-corps gris foncés";false;1;2026
+35;"des gardes-corps gris foncé";true;2;2026
+35;"des garde-corps gris foncé";false;3;2026
+35;"des garde-corps gris foncés";false;4;2026
+36;"des hauts-fourneaux noirs";true;1;2026
+36;"des haut-fourneaux noirs";false;2;2026
+36;"des hauts-fourneau noirs";false;3;2026
+36;"des haut-fourneau noir";false;4;2026
+37;"des porte-serviettes blancs cassés";false;1;2026
+37;"des portes-serviettes blanc cassé";false;2;2026
+37;"des porte-serviettes blanc cassé";true;3;2026
+37;"des portes-serviettes blancs cassés";false;4;2026
+38;"des demi-tons rouges sombres";false;1;2026
+38;"des demis-tons rouge sombre";false;2;2026
+38;"des demi-tons rouge sombre";true;3;2026
+38;"des demis-ton rouge sombre";false;4;2026
+39;"des clairs-obscurs bleus-gris";true;1;2026
+39;"des clair-obscur bleu-gris";false;2;2026
+39;"des clairs-obscur bleu-gris";false;3;2026
+39;"des clair-obscurs bleu-gris";false;4;2026
+40;"arcs-en-ciel";true;1;2026
+40;"arc-en-ciels";false;2;2026
+40;"arcs-en-ciels";false;3;2026
+40;"arc-en-ciel";false;4;2026
+41;"chefs-d'œuvre";true;1;2026
+41;"chefs-d'œuvres";false;2;2026
+41;"chef-d'œuvres";false;3;2026
+41;"chef-d'œuvre";false;4;2026
+42;"bleus clair";false;1;2026
+42;"bleu clair";true;2;2026
+42;"bleus clairs";false;3;2026
+42;"bleu clairs";false;4;2026
+43;"rues-de-la-paix";true;1;2026
+43;"rue-de-la-paix";false;2;2026
+43;"rues-de-la-paies";false;3;2026
+43;"rues-de-la-paixes";false;4;2026
+44;"rose pâle";true;1;2026
+44;"roses pâles";false;2;2026
+44;"rose pâles";false;3;2026
+44;"roses pâle";false;4;2026
+45;"laisser-aller";true;1;2026
+45;"laissers-aller";false;2;2026
+45;"laisser-allers";false;3;2026
+45;"laisser-aller";false;4;2026
+46;"marrons";false;1;2026
+46;"Marron";true;2;2026
+46;"Marronnes";false;3;2026
+46;"marronés";false;4;2026
+47;"passe-droits";true;1;2026
+47;"passes-droits";false;2;2026
+47;"passe-droit";false;3;2026
+47;"passés-droits";false;4;2026
+48;"bleu foncé";true;1;2026
+48;"bleus foncés";false;2;2026
+48;"bleu foncés";false;3;2026
+48;"bleues foncé";false;4;2026
+49;"gardes-fous";false;1;2026
+49;"garde-fou";false;2;2026
+49;"gardes-fou";false;3;2026
+49;"garde-fous";true;4;2026
+50;"vert olive";true;1;2026
+50;"verts olive";false;2;2026
+50;"vert olives";false;3;2026
+50;"verts olives";false;4;2026
+51;"coupe-papier";false;1;2026
+51;"coupe-papiers";true;2;2026
+51;"coupes-papier";false;3;2026
+51;"coupes-papiers";false;4;2026
+52;"rouges sang";false;1;2026
+52;"rouge sang";true;2;2026
+52;"rouges sangs";false;3;2026
+52;"rouge sangs";false;4;2026
+53;"gratte-ciel";false;1;2026
+53;"gratte-ciels";true;2;2026
+53;"grattes-ciel";false;3;2026
+53;"grattes-ciels";false;4;2026
+54;"noir et blanc";false;1;2026
+54;"noirs et blancs";false;2;2026
+54;"noire et blanche";false;3;2026
+54;"noires et blanches";false;4;2026
+55;"clauses-types";true;1;2026
+55;"clause-type";false;2;2026
+55;"clauses-type";false;3;2026
+55;"clause-types";false;4;2026
+56;"vert-de-gris";true;1;2026
+56;"verts-de-gris";false;2;2026
+56;"vert-de-grises";false;3;2026
+56;"verts-de-grises";false;4;2026
+57;"états-majors";true;1;2026
+57;"état-major";false;2;2026
+57;"états-major";false;3;2026
+57;"état-majors";false;4;2026
+58;"jaune citron";true;1;2026
+58;"jaunes citron";false;2;2026
+58;"jaune citrons";false;3;2026
+58;"jaunes citrons";false;4;2026
+59;"poids-lourds";true;1;2026
+59;"poids-lourd";false;2;2026
+59;"poids-lourdes";false;3;2026
+59;"poids-lourde";false;4;2026

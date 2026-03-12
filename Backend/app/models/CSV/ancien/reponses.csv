@@ -1,0 +1,101 @@
+id_question;texte_reponse;est_correcte;ordre_affichage;annee
+1;C'est une excellente question...;false;1;2026
+1;C'est la première partie d'un discours;true;2;2026
+1;C'est une figure de style;false;3;2026
+1;Aucune bonne réponse;false;4;2026
+2;Burkina Faso, Côte d'Ivoire, Niger, Togo, Bénin;true;1;2026
+2;Sénégal, Mali, Burkina Faso;false;2;2026
+2;Côte d'Ivoire, Guinée, Ghana;false;3;2026
+2;Mali, Mauritanie, Burkina Faso;false;4;2026
+3;Les ruines de Loropéni;true;1;2026
+3;Le parc W;false;2;2026
+3;Le mausolée de Sankara;false;3;2026
+3;Les gravures de Pobe Mengao;false;4;2026
+4;Rouge;false;1;2026
+4;Indigo;false;2;2026
+4;Violet;false;3;2026
+4;Rose;true;4;2026
+5;4;false;1;2026
+5;5;false;2;2026
+5;6;true;3;2026
+5;7;false;4;2026
+6;30;false;1;2026
+6;36;true;2;2026
+6;38;false;3;2026
+6;40;false;4;2026
+7;Tiébélé;false;1;2026
+7;Pobe Mengao;true;2;2026
+7;Banfora;false;3;2026
+7;Fada N'Gourma;false;4;2026
+8;Taxe sur la valeur ajoutée;true;1;2026
+8;Taxe sur la vente et l'achat;false;2;2026
+8;Taxe variable d'acceptation;false;3;2026
+8;Taxe sur les véhicules automobiles;false;4;2026
+9;Avoir faim;false;1;2026
+9;Être stressé ou anxieux;true;2;2026
+9;Avoir mal au ventre;false;3;2026
+9;Être malade;false;4;2026
+10;Sériciculture;true;1;2026
+10;Lombriculture;false;2;2026
+10;Raniculture;false;3;2026
+10;Cuniculture;false;4;2026
+11;Obtenir un résultat positif;false;1;2026
+11;Ne pas réussir, échouer;true;2;2026
+11;Avoir beaucoup de succès;false;3;2026
+11;Se détendre;false;4;2026
+12;x ≤ 3;true;1;2026
+12;x ≥ 3;false;2;2026
+12;x ≤ -3;false;3;2026
+12;x ≥ -3;false;4;2026
+13;Un impôt indirect;true;1;2026
+13;Un droit;false;2;2026
+13;Un impôt direct;false;3;2026
+13;Une redevance;false;4;2026
+14;L'acte de naissance;false;1;2026
+14;L'acte de mariage;false;2;2026
+14;Le livret de famille;true;3;2026
+14;L'acte de décès;false;4;2026
+15;Canöe;true;1;2026
+15;Camaïeu;false;2;2026
+15;Capharnaüm;false;3;2026
+15;Haïr;false;4;2026
+16;Une confusion entre des époques différentes;true;1;2026
+16;Une contradiction de termes;false;2;2026
+16;Une divergence de points de vue;false;3;2026
+16;Une opposition entre deux mots;false;4;2026
+17;Irak;false;1;2026
+17;Koweït;true;2;2026
+17;Arabie Saoudite;false;3;2026
+17;Turquie;false;4;2026
+18;6;false;1;2026
+18;8;true;2;2026
+18;7;false;3;2026
+18;9;false;4;2026
+19;Abdoul Karim Sango;true;1;2026
+19;Abdoul Wahabou Drabo;true;2;2026
+19;Jean claud Dioma;false;3;2026
+19;Élise Thombiano;false;4;2026
+20;120km;false;1;2026
+20;160km;false;2;2026
+20;240km;false;3;2026
+20;310km;true;4;2026
+21;Nazinon;true;1;2026
+21;Kou;true;2;2026
+21;Bougouriba;true;3;2026
+21;Comoé;false;4;2026
+22;4;false;1;2026
+22;5;false;2;2026
+22;7;false;3;2026
+22;12;true;4;2026
+23;Marie Curie;true;1;2026
+23;Esther Duflo;false;2;2026
+23;Simone Beauvoir;false;3;2026
+23;Jane Addams;false;4;2026
+24;bleu;false;1;2026
+24;vert;true;2;2026
+24;jaune;false;3;2026
+24;violet;false;4;2026
+25;Kénédougou;true;1;2026
+25;Houet;false;2;2026
+25;Cascades;false;3;2026
+25;Banwa;false;4;2026

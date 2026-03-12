@@ -1,0 +1,477 @@
+id_question;texte_reponse;est_correcte;ordre_affichage;annee
+1;1890-1892;false;1;2026
+1;1894-1895;false;2;2026
+1;1896-1897;true;3;2026
+1;1900-1901;false;4;2026
+2;Une colonie autonome;false;1;2026
+2;Un territoire civil;false;2;2026
+2;Un territoire militaire;true;3;2026
+2;Un État fédéré;false;4;2026
+3;Sénégal;false;1;2026
+3;Soudan français;false;2;2026
+3;Côte-d'Ivoire;false;3;2026
+3;Haut-Sénégal-Niger;true;4;2026
+4;1917;false;1;2026
+4;1918;false;2;2026
+4;1919;true;3;2026
+4;1920;false;4;2026
+5;15 août 1930;false;1;2026
+5;4 septembre 1932;true;2;2026
+5;11 décembre 1935;false;3;2026
+5;7 mars 1940;false;4;2026
+6;1945;false;1;2026
+6;1946;false;2;2026
+6;1947;true;3;2026
+6;1948;false;4;2026
+7;Maurice Yaméogo;false;1;2026
+7;Sangoulé Lamizana;false;2;2026
+7;Ouezzin Coulibaly;true;3;2026
+7;Joseph Ki-Zerbo;false;4;2026
+8;5 août 1960;false;1;2026
+8;31 mars 1957;false;2;2026
+8;11 décembre 1958;true;3;2026
+8;27 novembre 1960;false;4;2026
+9;11 décembre 1958;false;1;2026
+9;15 mars 1959;true;2;2026
+9;5 août 1960;false;3;2026
+9;27 novembre 1960;false;4;2026
+10;11 décembre 1958;false;1;2026
+10;27 novembre 1960;false;2;2026
+10;5 août 1960;true;3;2026
+10;3 janvier 1966;false;4;2026
+11;Parlementaire;false;1;2026
+11;Monarchique;false;2;2026
+11;Présidentiel;true;3;2026
+11;Militaire;false;4;2026
+12;Maurice Yaméogo;false;1;2026
+12;Général Sangoulé Lamizana;true;2;2026
+12;Sayé Zerbo;false;3;2026
+12;Blaise Compaoré;false;4;2026
+13;27 novembre 1977;false;1;2026
+13;14 juin 1970;false;2;2026
+13;28 mai 1978;true;3;2026
+13;8 février 1974;false;4;2026
+14;7 novembre 1982;false;1;2026
+14;25 novembre 1980;true;2;2026
+14;11 janvier 1983;false;3;2026
+14;15 octobre 1987;false;4;2026
+15;Thomas Sankara;false;1;2026
+15;Sayé Zerbo;false;2;2026
+15;Jean-Baptiste Ouédraogo;true;3;2026
+15;Blaise Compaoré;false;4;2026
+16;11 janvier 1983;false;1;2026
+16;15 octobre 1987;false;2;2026
+16;4 août 1984;true;3;2026
+16;25 décembre 1985;false;4;2026
+17;22 décembre 1986;false;1;2026
+17;25 décembre 1985;true;2;2026
+17;15 octobre 1987;false;3;2026
+17;4 août 1984;false;4;2026
+18;27 novembre 1977;false;1;2026
+18;15 octobre 1987;false;2;2026
+18;2 juin 1991;true;3;2026
+18;30 octobre 2014;false;4;2026
+19;13 novembre 2014;false;1;2026
+19;30 octobre 2014;true;2;2026
+19;29 novembre 2015;false;3;2026
+19;22 janvier 2022;false;4;2026
+20;22 janvier 2022;false;1;2026
+20;30 septembre 2022;false;2;2026
+20;30 décembre 2023;true;3;2026
+20;21 octobre 2022;false;4;2026
+21;La création de la Haute-Volta;false;1;2026
+21;Le rattachement au Haut-Sénégal-Niger;false;2;2026
+21;L'instauration du territoire militaire;true;3;2026
+21;La colonisation civile;false;4;2026
+22;Avant 1901;false;1;2026
+22;Après l'instauration du territoire militaire;true;2;2026
+22;Après la création de la colonie de Haute-Volta;false;3;2026
+22;Après la Première Guerre mondiale;false;4;2026
+23;Avant son rattachement colonial;false;1;2026
+23;Après son rattachement au Haut-Sénégal-Niger;true;2;2026
+23;Après son partage;false;3;2026
+23;Après sa reconstitution;false;4;2026
+24;1930;false;1;2026
+24;1932;true;2;2026
+24;1945;false;3;2026
+24;1947;false;4;2026
+25;La Seconde Guerre mondiale;false;1;2026
+25;La suppression de 1932;true;2;2026
+25;La création de la colonie;false;3;2026
+25;L'indépendance;false;4;2026
+26;Président de la République;false;1;2026
+26;Premier ministre;false;2;2026
+26;Vice-président puis président du gouvernement;true;3;2026
+26;Président de l'Assemblée nationale;false;4;2026
+27;Avant l'adoption de toute Constitution;false;1;2026
+27;Avant la première Constitution;true;2;2026
+27;Après l'indépendance;false;3;2026
+27;Après la IIe Constitution;false;4;2026
+28;Présidentiel;false;1;2026
+28;Militaire;false;2;2026
+28;Monarchique;false;3;2026
+28;Parlementaire;true;4;2026
+29;Parlementaire;false;1;2026
+29;Militaire;false;2;2026
+29;Institué par la première Constitution;true;3;2026
+29;De la IIe Constitution;false;4;2026
+30;Une République militaire;false;1;2026
+30;Un régime présidentiel;true;2;2026
+30;Un régime parlementaire renforcé;false;3;2026
+30;Une transition politique;false;4;2026
+31;Sangoulé Lamizana;false;1;2026
+31;Maurice Yaméogo;true;2;2026
+31;Ouezzin Coulibaly;false;3;2026
+31;Sayé Zerbo;false;4;2026
+32;1966;false;1;2026
+32;1970;true;2;2026
+32;1974;false;3;2026
+32;1977;false;4;2026
+33;Avant la IIe République;false;1;2026
+33;Après l'adoption de la IIIe Constitution;true;2;2026
+33;Après la IVe Constitution;false;3;2026
+33;Après son élection;false;4;2026
+34;Judiciaire;false;1;2026
+34;Diplomatique;false;2;2026
+34;Militaire;true;3;2026
+34;Économique;false;4;2026
+35;Un régime militaire pur;false;1;2026
+35;Un retour à l'ordre constitutionnel;true;2;2026
+35;Une transition révolutionnaire;false;3;2026
+35;Un régime parlementaire;false;4;2026
+36;Lamizana;false;1;2026
+36;Sayé Zerbo;true;2;2026
+36;Ouédraogo;false;3;2026
+36;Sankara;false;4;2026
+37;1982;false;1;2026
+37;Janvier 1983;true;2;2026
+37;Août 1983;false;3;2026
+37;Août 1984;false;4;2026
+38;Avant la prise du pouvoir par Sankara;false;1;2026
+38;Un an après la Révolution;true;2;2026
+38;Le jour de la Révolution;false;3;2026
+38;Après la guerre de Noël;false;4;2026
+39;1987;false;1;2026
+39;1991;true;2;2026
+39;2014;false;3;2026
+39;2015;false;4;2026
+40;1er mars 2022;false;1;2026
+40;30 septembre 2022;false;2;2026
+40;30 décembre 2023;true;3;2026
+40;21 octobre 2022;false;4;2026
+41;Révolutionnaire;false;1;2026
+41;De Transition;false;2;2026
+41;Toujours constitutionnel;true;3;2026
+41;Militaire sans charte;false;4;2026
+42;L'adoption de la Constitution de 1991;false;1;2026
+42;Le soulèvement populaire;false;2;2026
+42;Un premier coup d'État en janvier 2022;true;3;2026
+42;L'élection de Roch Kaboré;false;4;2026
+43;Après le soulèvement populaire;false;1;2026
+43;Avant la Transition;false;2;2026
+43;Après la Transition de 2014;true;3;2026
+43;Pendant la Transition;false;4;2026
+44;Le départ de Blaise Compaoré;false;1;2026
+44;Le soulèvement populaire;false;2;2026
+44;L'adoption d'une charte de Transition;true;3;2026
+44;L'élection présidentielle;false;4;2026
+45;Par élection;false;1;2026
+45;Par coup d'État;false;2;2026
+45;Dans le cadre de la Transition;true;3;2026
+45;Après une révision constitutionnelle;false;4;2026
+46;Le changement de nom du pays;false;1;2026
+46;La Constitution de 1991;true;2;2026
+46;Le coup d'État de 1987;false;3;2026
+46;Le multipartisme de 2015;false;4;2026
+47;Avant la Révolution;false;1;2026
+47;Pendant la Révolution;false;2;2026
+47;Avec la IVe République;true;3;2026
+47;Après le soulèvement de 2014;false;4;2026
+48;Jean-Baptiste Ouédraogo;false;1;2026
+48;Sayé Zerbo;false;2;2026
+48;Thomas Sankara;true;3;2026
+48;Sangoulé Lamizana;false;4;2026
+49;1974;false;1;2026
+49;1985;false;2;2026
+49;1986;true;3;2026
+49;1987;false;4;2026
+50;La Révolution;false;1;2026
+50;Un conflit frontalier avec le Mali;true;2;2026
+50;Une décision de la CIJ;false;3;2026
+50;Un changement constitutionnel;false;4;2026
+51;Le jour de la Révolution;false;1;2026
+51;Un an après la Révolution;true;2;2026
+51;Avant la Révolution;false;3;2026
+51;Après le coup d'État de 1987;false;4;2026
+52;En 1984;false;1;2026
+52;Après la prise du pouvoir de Sankara;true;2;2026
+52;Après la guerre de Noël;false;3;2026
+52;Après 1987;false;4;2026
+53;Président;false;1;2026
+53;Chef de l'État;false;2;2026
+53;Premier ministre;true;3;2026
+53;Ministre de la Défense;false;4;2026
+54;Sayé Zerbo;false;1;2026
+54;Sankara;false;2;2026
+54;Jean-Baptiste Ouédraogo;true;3;2026
+54;Lamizana;false;4;2026
+55;Avant 1978;false;1;2026
+55;Après 1982;false;2;2026
+55;En 1980;true;3;2026
+55;En 1977;false;4;2026
+56;Avant la suspension constitutionnelle;false;1;2026
+56;Après la suspension de 1974;true;2;2026
+56;Avant la IIe République;false;3;2026
+56;Après le coup d'État de 1980;false;4;2026
+57;Maurice Yaméogo;false;1;2026
+57;Sangoulé Lamizana;true;2;2026
+57;Sayé Zerbo;false;3;2026
+57;Sankara;false;4;2026
+58;La IIIe République;false;1;2026
+58;La IIe République;true;2;2026
+58;La IVe République;false;3;2026
+58;Un régime militaire;false;4;2026
+59;Avant l'indépendance;false;1;2026
+59;Après l'indépendance;false;2;2026
+59;Après le coup d'État de 1966;true;3;2026
+59;Après la IIIe Constitution;false;4;2026
+61;Code général des investissements;false;1;2026
+61;Code général des impôts;true;2;2026
+61;Code de gestion intérieure;false;3;2026
+61;Contribution générale des impôts;false;4;2026
+62;Direction générale des investissements;false;1;2026
+62;Direction générale des impôts;true;2;2026
+62;Direction gouvernementale intérieure;false;3;2026
+62;Département général des impôts;false;4;2026
+63;Impôt burkinabè sur l’industrie et le commerce agricole;false;1;2026
+63;Impôt sur les bénéfices industriels, commerciaux et agricoles;true;2;2026
+63;Impôt de base sur l’industrie et le commerce;false;3;2026
+63;Impôt général agricole;false;4;2026
+64;Impôt sur les bénéfices non commerciaux;true;1;2026
+64;Impôt de base non commercial;false;2;2026
+64;Impôt burkinabè non catégoriel;false;3;2026
+64;Impôt sur les biens non commerciaux;false;4;2026
+65;Impôt spécial;false;1;2026
+65;Impôt synthétique;false;2;2026
+65;Impôt sur les sociétés;true;3;2026
+65;Impôt sectoriel;false;4;2026
+66;Impôt unique sur les traitements et salaires;true;1;2026
+66;Impôt unifié du travail salarié;false;2;2026
+66;Impôt urbain sur les traitements;false;3;2026
+66;Impôt sur les unités salariales;false;4;2026
+67;Taxe sur la valeur annuelle;false;1;2026
+67;Taxe sur les ventes agricoles;false;2;2026
+67;Taxe sur la valeur ajoutée;true;3;2026
+67;Taxe variable annuelle;false;4;2026
+68;Impôt sur les revenus commerciaux mobiliers;false;1;2026
+68;Impôt sur les revenus des capitaux mobiliers;true;2;2026
+68;Impôt régional des capitaux monétaires;false;3;2026
+68;Impôt sur les revenus communaux mobiliers;false;4;2026
+69;Contribution minimale d'État;false;1;2026
+69;Contribution des micro-entreprises;true;2;2026
+69;Contribution monétaire exceptionnelle;false;3;2026
+69;Contribution municipale économique;false;4;2026
+70;Identifiant fiscal unique;false;1;2026
+70;Identifiant financier unique;true;2;2026
+70;Identité fiscale universelle;false;3;2026
+70;Instrument fiscal unifié;false;4;2026
+71;Procès-verbal;false;1;2026
+71;Produit variable;false;2;2026
+71;Plus-values;true;3;2026
+71;Paiement validé;false;4;2026
+72;Organisation harmonisée du droit africain;false;1;2026
+72;Organisation pour l'harmonisation en Afrique du droit des affaires;true;2;2026
+72;Office africain du droit administratif;false;3;2026
+72;Organisation africaine des affaires;false;4;2026
+73;Système comptable harmonisé africain;false;1;2026
+73;Système comptable de l'OHADA;true;2;2026
+73;Système communautaire harmonisé des affaires;false;3;2026
+73;Système central OHADA;false;4;2026
+74;Union économique monétaire africaine;false;1;2026
+74;Union économique et monétaire Ouest africaine;true;2;2026
+74;Union étatique monétaire ouest-africaine;false;3;2026
+74;Union économique des marchés ouest-africains;false;4;2026
+75;Communauté économique des États de l'Afrique de l'Ouest;true;1;2026
+75;Communauté des États d'Afrique orientale;false;2;2026
+75;Conférence économique des États africains;false;3;2026
+75;Comité économique des États africains;false;4;2026
+76;Banque centrale économique africaine occidentale;false;1;2026
+76;Banque centrale des États de l'Afrique de l'Ouest;true;2;2026
+76;Banque communautaire de l'Afrique orientale;false;3;2026
+76;Banque centrale des économies africaines;false;4;2026
+77;Conférence interfraicaine des marchés d’assurance;true;1;2026
+77;Comité international des marchés africains;false;2;2026
+77;Commission interfraicaine monétaire;false;3;2026
+77;Centre international des marchés africains;false;4;2026
+78;Groupement d’investissement économique;false;1;2026
+78;Groupe international économique;false;2;2026
+78;Groupement d’intérêt économique;true;3;2026
+78;Gestion internationale des entreprises;false;4;2026
+79;Autorité fiscale;true;1;2026
+79;Autres textes fiscaux;false;2;2026
+79;Application des taxes fiscales;false;3;2026
+79;Administration du trésor fiscal;false;4;2026
+80;Franc fédéral;false;1;2026
+80;Franc financier africain;false;2;2026
+80;Franc CFA;true;3;2026
+80;Fonds communautaire africain;false;4;2026
+81;Toutes les opérations réalisées en Afrique;false;1;2026
+81;Les opérations réalisées au Burkina Faso non exonérées;true;2;2026
+81;Les opérations réalisées par des résidents uniquement;false;3;2026
+81;Les opérations réalisées dans l'espace UEMOA;false;4;2026
+82;Au lieu d'arrivée;false;1;2026
+82;Au siège du vendeur;false;2;2026
+82;Au lieu de départ de l'expédition;true;3;2026
+82;Au lieu de facturation;false;4;2026
+83;Ne sont jamais imposables;false;1;2026
+83;Sont imposables au Burkina Faso;true;2;2026
+83;Sont imposables dans le pays d'exécution uniquement;false;3;2026
+83;Sont exonérées automatiquement;false;4;2026
+84;1 mois;false;1;2026
+84;2 mois;false;2;2026
+84;3 mois;true;3;2026
+84;6 mois;false;4;2026
+85;31 décembre;false;1;2026
+85;31 mars;true;2;2026
+85;30 juin;false;3;2026
+85;28 février;false;4;2026
+86;5 %;false;1;2026
+86;10 %;true;2;2026
+86;25 %;false;3;2026
+86;50 %;false;4;2026
+87;25 %;false;1;2026
+87;50 %;false;2;2026
+87;75 %;false;3;2026
+87;100 %;true;4;2026
+88;50 %;false;1;2026
+88;75 %;false;2;2026
+88;100 %;false;3;2026
+88;200 %;true;4;2026
+89;Les véhicules;false;1;2026
+89;Les biens immeubles;true;2;2026
+89;Les revenus mobiliers;false;3;2026
+89;Les salaires;false;4;2026
+90;2e exercice suivant;false;1;2026
+90;3e exercice;false;2;2026
+90;5e exercice;true;3;2026
+90;10e exercice;false;4;2026
+91;25%;false;1;2026
+91;30%;false;2;2026
+91;35%;true;3;2026
+91;40%;false;4;2026
+92;10%;false;1;2026
+92;15%;false;2;2026
+92;20%;true;3;2026
+92;25%;false;4;2026
+93;500 millions FCFA de CA;false;1;2026
+93;1 milliard FCFA de CA ou d’actif brut;true;2;2026
+93;5 milliards FCFA;false;3;2026
+93;10 milliards FCFA;false;4;2026
+94;À l’émission de l’ordre;false;1;2026
+94;À la validation du contribuable;false;2;2026
+94;À la confirmation d’encaissement;true;3;2026
+94;À l’édition de la facture;false;4;2026
+95;D’émission;false;1;2026
+95;D’horodatage;true;2;2026
+95;De signature;false;3;2026
+95;De paiement;false;4;2026
+96;10 %;false;1;2026
+96;15 %;false;2;2026
+96;20 %;true;3;2026
+96;25 %;false;4;2026
+97;Sans condition;false;1;2026
+97;Sous preuve de réalité et caractère non exagéré;true;2;2026
+97;Jamais;false;3;2026
+97;Seulement partiellement;false;4;2026
+98;Un bon de commande;false;1;2026
+98;Une quittance simple;false;2;2026
+98;Une facture;true;3;2026
+98;Un reçu bancaire;false;4;2026
+99;10 %;false;1;2026
+99;15 %;false;2;2026
+99;20 %;false;3;2026
+99;25 %;true;4;2026
+100;1er janvier 2016;false;1;2026
+100;1er janvier 2017;false;2;2026
+100;1er janvier 2018;true;3;2026
+100;1er janvier 2020;false;4;2026
+101;Au domicile du contribuable;false;1;2026
+101;Dans les locaux de l’administration fiscale sans avis préalable;true;2;2026
+101;Sur autorisation judiciaire;false;3;2026
+101;Après mise en demeure obligatoire;false;4;2026
+102;Inspecteur des impôts;false;1;2026
+102;Contrôleur des impôts;true;2;2026
+102;Receveur des impôts;false;3;2026
+102;Directeur régional;false;4;2026
+103;3 jours avant;false;1;2026
+103;5 jours avant;false;2;2026
+103;8 jours avant;true;3;2026
+103;15 jours avant;false;4;2026
+104;Refus tacite;false;1;2026
+104;Nullité de la procédure;false;2;2026
+104;Acceptation;true;3;2026
+104;Prescription;false;4;2026
+105;Il est déjà en contrôle;false;1;2026
+105;Il n’a pas reçu d’avis de vérification;true;2;2026
+105;Il a déjà été redressé;false;3;2026
+105;Il est en contentieux;false;4;2026
+106;De l’importation;false;1;2026
+106;De la facturation;false;2;2026
+106;De la mise à la consommation;true;3;2026
+106;Du paiement bancaire;false;4;2026
+107;50 F CFA;false;1;2026
+107;75 F CFA;false;2;2026
+107;100 F CFA;false;3;2026
+107;125 F CFA;true;4;2026
+108;5%;false;1;2026
+108;10%;false;2;2026
+108;12%;true;3;2026
+108;15%;false;4;2026
+109;3%;false;1;2026
+109;5%;true;2;2026
+109;7%;false;3;2026
+109;10%;false;4;2026
+110;5%;false;1;2026
+110;6%;false;2;2026
+110;7%;true;3;2026
+110;10%;false;4;2026
+111;Avant le 5 du mois;false;1;2026
+111;Avant le 10 du mois;false;2;2026
+111;Avant le 15 du mois;true;3;2026
+111;Avant le 30 du mois;false;4;2026
+112;Pendant 2 ans;false;1;2026
+112;Pendant 3 ans;false;2;2026
+112;Pour leur premier exercice;true;3;2026
+112;Définitivement;false;4;2026
+113;2 acomptes provisionnels;false;1;2026
+113;3 acomptes provisionnels;true;2;2026
+113;4 acomptes provisionnels;false;3;2026
+113;Aucun acompte;false;4;2026
+114;1er juillet;false;1;2026
+114;15 juillet;true;2;2026
+114;30 juillet;false;3;2026
+114;31 décembre;false;4;2026
+115;5 premiers jours;false;1;2026
+115;10 premiers jours du mois suivant;true;2;2026
+115;15 premiers jours;false;3;2026
+115;30 jours;false;4;2026
+116;1 an;false;1;2026
+116;2 ans;false;2;2026
+116;3 ans;true;3;2026
+116;5 ans;false;4;2026
+117;Aux conseils municipaux;false;1;2026
+117;Aux ventes publiques;true;2;2026
+117;Aux assemblées générales;false;3;2026
+117;Aux audiences judiciaires;false;4;2026
+118;Le poids net;false;1;2026
+118;Le chiffre d’affaires;false;2;2026
+118;La valeur en douane;true;3;2026
+118;Le prix de vente local;false;4;2026
+119;Au montant total payé;false;1;2026
+119;Uniquement au montant normal;true;2;2026
+119;À la moitié;false;3;2026
+119;Nulle part;false;4;2026
+120;Au domicile du défunt;false;1;2026
+120;Dans l’État de résidence des héritiers;false;2;2026
+120;Dans l’État où ils sont situés;true;3;2026
+120;Dans l’État de nationalité;false;4;2026

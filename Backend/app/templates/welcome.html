@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; line-height: 1.6;">
+    <div style="max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #ddd; border-radius: 10px;">
+        <h2 style="color: #2563eb;">Bienvenue sur {{ site_name }} !</h2>
+        
+        <p>Bonjour {{ full_name }},</p>
+        
+        <p>Votre compte a été créé avec succès sur {{ site_name }}.</p>
+        
+        <p><strong>Vos informations de connexion :</strong></p>
+        <ul>
+            <li><strong>Email :</strong> {{ email }}</li>
+            <li><strong>Code de connexion :</strong> {{ login_code }}</li>
+        </ul>
+        
+        <p>Vous pouvez maintenant accéder à toutes les fonctionnalités :</p>
+        <ul>
+            {% for feature in features %}
+            <li>{{ feature }}</li>
+            {% endfor %}
+        </ul>
+                
+        <div style="text-align: center; margin: 25px 0;">
+            <a href="{{ site_url }}/auth/login" style="background-color: #2563eb; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;">
+                Me connecter à mon compte
+            </a>
+        </div>
+        
+        <p>Pour toute question, n'hésitez pas à nous contacter à <a href="mailto:{{ support_email }}">{{ support_email }}</a>.</p>
+        
+        <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;">
+        
+        <p style="color: #666; font-size: 12px;">
+            Cet email a été envoyé automatiquement, merci de ne pas y répondre.<br>
+            &copy; {{ current_year }} {{ site_name }}. Tous droits réservés.
+        </p>
+    </div>
+</body>
+</html>

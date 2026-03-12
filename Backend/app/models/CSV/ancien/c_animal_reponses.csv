@@ -1,0 +1,221 @@
+id_question;texte_reponse;est_correcte;ordre_affichage;annee
+1;"La musaraigne pygmée";false;1;2026
+1;"Le microcèbe de Mme Berthe";false;2;2026
+1;"La chauve-souris bourdon";true;3;2026
+1;"Le ouistiti pygmée";false;4;2026
+2;"La souris domestique";false;1;2026
+2;"La gerboise naine";true;2;2026
+2;"Le rat pygmée";false;3;2026
+2;"Le hamster";false;4;2026
+3;"Le Paedocypris progenetica";false;1;2026
+3;"La grenouille Paedophryne amaunensis";true;2;2026
+3;"Le têtard pygmée";false;3;2026
+3;"Le colibri d'Elena";false;4;2026
+4;"Le moineau";false;1;2026
+4;"Le colibri d'Elena";true;2;2026
+4;"Le martinet";false;3;2026
+4;"Le roitelet";false;4;2026
+5;"Le ouistiti pygmée";false;1;2026
+5;"Le tarsier";false;2;2026
+5;"Le microcèbe de Mme Berthe";true;3;2026
+5;"Le loris lent";false;4;2026
+6;"Le gobie nain";false;1;2026
+6;"Le Paedocypris progenetica";true;2;2026
+6;"Le poisson-crayon";false;3;2026
+6;"L'alevin pygmée";false;4;2026
+7;"Le serpent filiforme";false;1;2026
+7;"Le Leptotyphlops";false;2;2026
+7;"Le Tetracheilostoma carlae";true;3;2026
+7;"Le python nain";false;4;2026
+8;"L'éléphant";false;1;2026
+8;"La girafe";true;2;2026
+8;"Le rhinocéros";false;3;2026
+8;"L'autruche";false;4;2026
+9;"Le cachalot";false;1;2026
+9;"Le requin-baleine";false;2;2026
+9;"Le calamar géant";false;3;2026
+9;"La baleine bleue";true;4;2026
+10;"120 tonnes";false;1;2026
+10;"150 tonnes";false;2;2026
+10;"190 tonnes";true;3;2026
+10;"220 tonnes";false;4;2026
+11;"Le requin blanc";false;1;2026
+11;"Le thon rouge";false;2;2026
+11;"Le requin-baleine";true;3;2026
+11;"L'espadon";false;4;2026
+12;"Le gorille";false;1;2026
+12;"Le bonobo";false;2;2026
+12;"Le chimpanzé";true;3;2026
+12;"L'orang-outan";false;4;2026
+13;"L'éléphant";false;1;2026
+13;"Le grand dauphin";true;2;2026
+13;"Le chimpanzé";false;3;2026
+13;"Le cachalot";false;4;2026
+14;"Le perroquet";false;1;2026
+14;"Le hibou";false;2;2026
+14;"Le corbeau";true;3;2026
+14;"L’aigle";false;4;2026
+15;"Le crabe";false;1;2026
+15;"Le calamar";false;2;2026
+15;"La pieuvre";true;3;2026
+15;"La méduse";false;4;2026
+16;"La tortue";false;1;2026
+16;"L’escargot";true;2;2026
+16;"L’étoile de mer";false;3;2026
+16;"Le paresseux";false;4;2026
+17;"Le guépard";false;1;2026
+17;"L’aigle royal";false;2;2026
+17;"Le faucon pèlerin";true;3;2026
+17;"Le springbok";false;4;2026
+18;"Le requin de Groenland";false;1;2026
+18;"La baleine du Groenland";false;2;2026
+18;"Monorhaphis chuni";true;3;2026
+18;"Arctica islandica";false;4;2026
+19;"La baleine bleue";false;1;2026
+19;"La baleine franche";false;2;2026
+19;"La baleine du Groenland";true;3;2026
+19;"Le cachalot";false;4;2026
+20;"Chauve-souris pygmée";false;1;2026
+20;"Kitti à nez de porc";true;2;2026
+20;"Chauve-souris naine d'Asie";false;3;2026
+20;"Mini-chiroptère";false;4;2026
+21;"1 cm";false;1;2026
+21;"5 mm";false;2;2026
+21;"7 mm";true;3;2026
+21;"12 mm";false;4;2026
+22;"Le ouistiti pygmée";false;1;2026
+22;"Le microcèbe de Mme Berthe";true;2;2026
+22;"Le tarsier";false;3;2026
+22;"Le loris";false;4;2026
+23;"Le microcèbe";false;1;2026
+23;"Le ouistiti pygmée";true;2;2026
+23;"Le tamarin";false;3;2026
+23;"Le macaque nain";false;4;2026
+24;"L'éléphant";false;1;2026
+24;"Le rhinocéros";false;2;2026
+24;"La girafe";true;3;2026
+24;"L'autruche";false;4;2026
+25;"3 m";false;1;2026
+25;"3,5 m";false;2;2026
+25;"4 m";true;3;2026
+25;"4,5 m";false;4;2026
+26;"Le condor";false;1;2026
+26;"L'aigle royal";false;2;2026
+26;"L'autruche d'Afrique";true;3;2026
+26;"L'albatros";false;4;2026
+27;"14 m";false;1;2026
+27;"18 m";false;2;2026
+27;"20 m";false;3;2026
+27;"21 m";true;4;2026
+28;"Le python royal";false;1;2026
+28;"L'anaconda";true;2;2026
+28;"Le crocodile du Nil";false;3;2026
+28;"Le boa";false;4;2026
+29;"300 kg";false;1;2026
+29;"500 kg";false;2;2026
+29;"700 kg";true;3;2026
+29;"1 000 kg";false;4;2026
+30;"20 kg";false;1;2026
+30;"30 kg";false;2;2026
+30;"40 kg";true;3;2026
+30;"50 kg";false;4;2026
+31;"Rhinocéros noir";false;1;2026
+31;"Rhinocéros indien";false;2;2026
+31;"Rhinocéros blanc d'Afrique";true;3;2026
+31;"Rhinocéros de Sumatra";false;4;2026
+32;"D'un adulte";false;1;2026
+32;"D'un enfant de 10 ans";false;2;2026
+32;"D'un enfant de 5 ans";false;3;2026
+32;"D'un enfant de 3 ans";true;4;2026
+33;"Le chimpanzé";false;1;2026
+33;"Le rat";false;2;2026
+33;"L'éléphant";true;3;2026
+33;"Le dauphin";false;4;2026
+34;"2 000";false;1;2026
+34;"4 000";false;2;2026
+34;"6 000";false;3;2026
+34;"8 000";true;4;2026
+35;"5 m/h";false;1;2026
+35;"6,2 m/h";false;2;2026
+35;"8,4 m/h";true;3;2026
+35;"10 m/h";false;4;2026
+36;"200 km/h";false;1;2026
+36;"250 km/h";false;2;2026
+36;"300 km/h";false;3;2026
+36;"320 km/h";true;4;2026
+37;"Le dauphin";false;1;2026
+37;"Le cachalot";false;2;2026
+37;"La baleine du Groenland";true;3;2026
+37;"La baleine bleue";false;4;2026
+38;"Un poisson";false;1;2026
+38;"Un reptile";false;2;2026
+38;"Un mollusque";true;3;2026
+38;"Un crustacé";false;4;2026
+39;"200 ans";false;1;2026
+39;"300 ans";false;2;2026
+39;"350 ans";false;3;2026
+39;"400 ans";true;4;2026
+40;"Le microcèbe";false;1;2026
+40;"La chauve-souris bourdon";true;2;2026
+40;"Le ouistiti pygmée";false;3;2026
+40;"Le colibri d'Elena";false;4;2026
+41;"Reptiles";false;1;2026
+41;"Mammifères";false;2;2026
+41;"Amphibiens";true;3;2026
+41;"Poissons";false;4;2026
+42;"2 cm";false;1;2026
+42;"1 cm";false;2;2026
+42;"7 mm";true;3;2026
+42;"8 mm";false;4;2026
+43;"Le gobie";false;1;2026
+43;"Le Paedocypris progenetica";true;2;2026
+43;"Le poisson-rasoir";false;3;2026
+43;"Le poisson-clown";false;4;2026
+44;"Le tarsier";false;1;2026
+44;"Le ouistiti pygmée";false;2;2026
+44;"Le microcèbe de Mme Berthe";true;3;2026
+44;"Le loris";false;4;2026
+45;"Le dauphin";false;1;2026
+45;"Le chimpanzé";true;2;2026
+45;"L'éléphant";false;3;2026
+45;"Le perroquet";false;4;2026
+46;"Le rat";false;1;2026
+46;"Le chien";false;2;2026
+46;"Le cochon";true;3;2026
+46;"Le singe";false;4;2026
+47;"5 m/h";false;1;2026
+47;"6 m/h";false;2;2026
+47;"8,4 m/h";true;3;2026
+47;"10 m/h";false;4;2026
+48;"Le springbok";false;1;2026
+48;"Le guépard";true;2;2026
+48;"Le lion";false;3;2026
+48;"Le cheval";false;4;2026
+49;"15 m";false;1;2026
+49;"10 m";false;2;2026
+49;"20 m";true;3;2026
+49;"25 m";false;4;2026
+50;"Le cerveau";false;1;2026
+50;"Le foie";false;2;2026
+50;"Le cœur";true;3;2026
+50;"Les poumons";false;4;2026
+51;"Le rhinocéros noir";false;1;2026
+51;"Le rhinocéros indien";false;2;2026
+51;"Le rhinocéros de Sumatra";false;3;2026
+51;"Le rhinocéros blanc d'Afrique";true;4;2026
+52;"Le buffle";false;1;2026
+52;"L'hippopotame amphibie";true;2;2026
+52;"Le bison";false;3;2026
+52;"Le gorille";false;4;2026
+53;"Le rat";true;1;2026
+53;"Le cochon";false;2;2026
+53;"Le singe";false;3;2026
+53;"Le chien";false;4;2026
+54;"L'étoile de mer";false;1;2026
+54;"L'escargot";true;2;2026
+54;"La tortue";false;3;2026
+54;"Le paresseux";false;4;2026
+55;"Le requin de Groenland";false;1;2026
+55;"La baleine du Groenland";false;2;2026
+55;"Arctica islandica";false;3;2026
+55;"Monorhaphis chuni";true;4;2026

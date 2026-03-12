@@ -1,0 +1,120 @@
+id_question;enonce;matiere;type_question;tags;niveau_difficulte;temps_estime_secondes;explication;plan_minimum;est_gratuit;nombre_utilisations;taux_reussite
+1;L'occupation des royaumes mossis par la France a eu lieu entre :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+2;En 1901, le territoire de la Haute-Volta devient :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+3;À quelle colonie la Haute-Volta est-elle rattachée en 1904 ?;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+4;La colonie de la Haute-Volta est créée en :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+5;La Haute-Volta est partagée entre des territoires voisins par décret le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+6;La Haute-Volta est reconstituée en :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+7;Qui est désigné vice-président puis président du gouvernement le 31 mars 1957 ?;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+8;La République de Haute-Volta est proclamée le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+9;La première Constitution de la Haute-Volta est adoptée le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+10;L'indépendance de la Haute-Volta est proclamée le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+11;La deuxième Constitution est adoptée le 27 novembre 1960 sous un régime :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+12;Qui devient président après le coup d'État du 3 janvier 1966 ?;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+13;La IIIe République débute avec l'élection de Sangoulé Lamizana le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+14;Le Comité Militaire de Redressement pour le Progrès National est instauré le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+15;Qui dirige le Conseil de Salut du Peuple à partir du 7 novembre 1982 ?;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+16;Le pays prend officiellement le nom de Burkina Faso le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+17;La guerre de Noël avec le Mali a lieu le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+18;La IVe République est instaurée après l'adoption de la Constitution du :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+19;Le soulèvement populaire ayant entraîné le départ de Blaise Compaoré débute le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+20;La Constitution de 1991 est révisée le :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+21;L'occupation des royaumes mossis par la France précède immédiatement :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+22;Le rattachement de la Haute-Volta au Haut-Sénégal-Niger intervient :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+23;La création de la colonie de Haute-Volta intervient :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+24;La suppression administrative de la Haute-Volta date de :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+25;La reconstitution de la Haute-Volta est postérieure à :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+26;Ouezzin Coulibaly devient chef du gouvernement sous le statut de :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+27;La République de Haute-Volta est proclamée :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+28;La première Constitution de la Haute-Volta instaure un régime :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+29;L'indépendance intervient sous le régime :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+30;La IIe Constitution marque le passage à :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+31;Le coup d'État du 3 janvier 1966 met fin au pouvoir de :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+32;La IIe République est instaurée en :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+33;La suspension de la Constitution par Lamizana intervient :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+34;Le conflit frontalier avec le Mali de 1974 est :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+35;La IVe Constitution est adoptée sous :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+36;Le Comité Militaire de Redressement pour le Progrès National est dirigé par :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+37;Thomas Sankara devient Premier ministre en :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+38;Le changement de nom du pays intervient :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+39;Le multipartisme est officiellement instauré en :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+40;La révision constitutionnelle la plus récente citée dans le document date du :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+41;La révision de la Constitution de 1991 intervient sous un régime :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+42;Le coup d'État du 30 septembre 2022 intervient après :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+43;Roch Marc Christian Kaboré est élu président :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+44;La Transition de 2014 débute officiellement avec :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+45;Michel Kafando devient président :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+46;La IVe République débute avec :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+47;Le multipartisme est instauré :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+48;Le coup d'État du 15 octobre 1987 met fin au pouvoir de :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+49;La décision de la CIJ concernant le différend frontalier avec le Mali date de :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+50;La guerre de Noël est directement liée à :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+51;Le Burkina Faso change de nom :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+52;Les Comités de Défense de la Révolution sont créés :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+53;Thomas Sankara est d'abord :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+54;Le Conseil de Salut du Peuple est dirigé par :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+55;Le Comité Militaire de Redressement pour le Progrès National est instauré :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+56;La IVe Constitution est adoptée :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+57;La suspension de la Constitution en 1974 est décidée par :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+58;La IIIe Constitution instaure :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+59;La IIe Constitution est adoptée :;HISTOIRE;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+61;Que signifie l’abréviation CGI ?;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+62;DGI signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+63;L’abréviation IBICA désigne :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+64;IBNC signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+65;Le sigle IS signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+66;IUTS signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+67;La TVA correspond à :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+68;IRCM signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+69;Le sigle CME signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+70;IFU désigne :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+71;Le sigle PV signifie en fiscalité :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+72;OHADA signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+73;SYSCOHADA signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+74;UEMOA signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+75;CEDEAO signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+76;BCEAO signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+77;CIMA signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+78;GIE signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+79;ATF signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+80;Le symbole F ou FCFA signifie :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+81;Selon le principe de territorialité, sont soumises à la TVA :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+82;Le lieu de livraison d'un bien transporté est réputé situé :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+83;Les prestations exécutées à l'étranger mais utilisées au Burkina Faso :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+84;La déclaration d'enregistrement d'une habitation doit être déposée dans un délai de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+85;Le paiement de la taxe de résidence a lieu à partir de l'année d'imposition au plus tard :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+86;En cas de déclaration tardive des bénéfices imposables, la majoration initiale est de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+87;Si la déclaration n'est pas déposée dans les 30 jours après mise en demeure, la majoration est de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+88;Le défaut de versement des retenues IUTS par l'employeur peut entraîner une pénalité allant jusqu'à :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+89;La contribution foncière porte sur :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+90;Le report d'un déficit est possible jusqu'au :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+91;Le taux supérieur du barème progressif des IBNC est :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+92;Les centres de gestion agréés donnent DROIT à une réduction d’impôt de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+93;La documentation sur les prix de transfert est obligatoire pour les entreprises ayant :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+94;Le télé-paiement prend effet :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+95;Les données SINTAX font foi en cas de contentieux à la date :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+96;La taxe spécifique sur les plus-values de cessions minières est de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+97;Les sommes payées vers un pays à régime fiscal privilégié sont déductibles :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+98;Les industriels et commerçants doivent obligatoirement délivrer :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+99;La pénalité pour déclaration tardive en matière de contribution foncière est :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+100;La loi portant CGI entre en vigueur à compter du :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+101;Le contrôle sur pièces s’effectue :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+102;La vérification de comptabilité sur place est effectuée par des agents ayant au minimum la qualité de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+103;Le contribuable doit être avisé d’une vérification de comptabilité au minimum :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+104;Le défaut de réponse à une notification de redressement dans un délai de 30 jours vaut :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+105;Le contribuable peut rectifier spontanément une omission sans pénalité si :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+106;La taxe sur les produits pétroliers est exigible lors :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+107;Le tarif de la taxe sur le super carburant est de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+108;La taxe sur le café et le thé est fixée à :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+109;La taxe sur les jeux est fixée à :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+110;La taxe spécifique sur les entreprises de télécommunication est de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+111;Les entreprises de télécommunication doivent déclarer et payer la taxe :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+112;Les sociétés nouvellement créées sont exonérées du minimum forfaitaire :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+113;L’impôt sur les sociétés donne lieu au versement de :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+114;Les acomptes provisionnels d’IS sont payables notamment le :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+115;La retenue IUTS opérée par l’employeur doit être reversée dans les :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+116;Les documents relatifs aux retenues doivent être conservés pendant :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+117;Les agents des impôts peuvent assister :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+118;La taxe sur les noix de colas est assise sur :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+119;En cas de relations spéciales entraînant des intérêts excessifs, l’imposition s’applique :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0
+120;Les biens immobiliers en matière de successions sont imposables :;DROIT;RADIOBOX;;INTERMEDIAIRE;60;;free;true;0;0.0

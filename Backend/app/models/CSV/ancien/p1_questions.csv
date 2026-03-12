@@ -1,0 +1,61 @@
+id_question;enonce;matiere;type_question;tags;niveau_difficulte;temps_estime_secondes;explication;plan_minimum;est_gratuit;nombre_utilisations;taux_reussite
+1;Le petit de la poule et du coq s'appelle :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le poussin.;free;true;0;0.0
+2;Le petit de l'âne et de l'ânesse est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est L'ânon.;free;true;0;0.0
+3;Le bébé de la brebis et du bélier s'appelle :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est L'agneau.;free;true;0;0.0
+4;Le petit de la chèvre et du bouc est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le cabri.;free;true;0;0.0
+5;Le petit du cheval et de la jument se nomme :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le poulain.;free;true;0;0.0
+6;Le bébé du cochon et de la truie est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le porcelet.;free;true;0;0.0
+7;Le petit du lapin et de la lapine est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le lapereau.;free;true;0;0.0
+8;Le bébé du lièvre et de la hase s'appelle :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le levreau.;free;true;0;0.0
+9;Le petit de la vache et du taureau est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le veau.;free;true;0;0.0
+10;Le bébé du chien et de la chienne est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le chiot.;free;true;0;0.0
+11;Le petit du chat et de la chatte se nomme :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le chaton.;free;true;0;0.0
+12;Le bébé de l'aigle s'appelle :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est L'aiglon.;free;true;0;0.0
+13;Le petit du canard est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le caneton.;free;true;0;0.0
+14;Le bébé de l'ours et de l'ourse est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le ourson.;free;true;0;0.0
+15;Le petit du loup et de la louve s'appelle :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le louveteau.;free;true;0;0.0
+16;Le bébé du sanglier et de la laie est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le marcassin.;free;true;0;0.0
+17;Le petit de l'éléphant s'appelle :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est L'éléphanteau.;free;true;0;0.0
+18;Le bébé du lion et de la lionne est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le lionceau.;free;true;0;0.0
+19;Le petit de la baleine se nomme :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le baleineau.;free;true;0;0.0
+20;Le bébé de la grenouille est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le têtard.;free;true;0;0.0
+21;Quelle association est entièrement correcte ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Coq – Poule – Poussin.;free;true;0;0.0
+22;Le trio exact concernant l’âne est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Âne – Ânesse – Ânon.;free;true;0;0.0
+23;Chez les ovins, on parle de :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Bélier – Brebis – Agneau.;free;true;0;0.0
+24;Quelle proposition concerne correctement le lièvre ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Lièvre – Hase – Levreau.;free;true;0;0.0
+25;Le petit de la vache est appelé « veau ». Sa femelle adulte est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est La vache.;free;true;0;0.0
+26;Quel ensemble est exact pour le porc ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Cochon – Truie – Porcelet.;free;true;0;0.0
+27;Dans les animaux domestiques, on a :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Chien – Chienne – Chiot.;free;true;0;0.0
+28;Quel est le féminin correct du furet et le nom de son petit ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Furette – Fureton.;free;true;0;0.0
+29;Dans les volailles, le dindon a pour :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Femelle : dinde / Petit : dindonneau.;free;true;0;0.0
+30;Quel est le bon enchaînement chez les cervidés ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Cerf – Biche – Faon.;free;true;0;0.0
+31;Chez les canards, on parle de :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Canard – Cane – Caneton.;free;true;0;0.0
+32;Le corbeau et sa descendance sont correctement désignés par :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Corbeau – Corneille – Corbillot.;free;true;0;0.0
+33;Quel trio est exact pour les camélidés ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Chameau – Chamelle – Chamelon.;free;true;0;0.0
+34;Le lama se distingue par :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Femelle : lama / Petit : cria.;free;true;0;0.0
+35;Chez les félins de la savane, le lion a pour :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Femelle : lionne / Petit : lionceau.;free;true;0;0.0
+36;Le guépard est correctement associé à :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Guépard – Guéparde – Guépardeau.;free;true;0;0.0
+37;Quelle est la combinaison parfaite chez les primates ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Singe – Guenon – Guenaud / Guenuche.;free;true;0;0.0
+38;Le bébé de l’orque est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est L’orqueau.;free;true;0;0.0
+39;Quel couple est exact en milieu marin ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Requin – Requine – Requineau.;free;true;0;0.0
+40;L’anguille se distingue par un petit nommé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est La civelle.;free;true;0;0.0
+41;Quelle proposition est strictement exacte ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Lièvre - Hase - Levreau.;free;true;0;0.0
+42;Le trio correct concernant le porc est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Cochon - Truie - Porcelet.;free;true;0;0.0
+43;Lequel de ces petits appartient à un animal marin ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le blanchon.;free;true;0;0.0
+44;Quelle association est fautive ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Loup - Louve - Loupceau (fautive).;free;true;0;0.0
+45;Le bébé du lama se distingue par :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Un nom spécifique non dérivé (cria).;free;true;0;0.0
+46;Quel animal a un petit nommé “différemment” de son groupe zoologique proche ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Lama.;free;true;0;0.0
+47;Quel est le seul trio entièrement exact ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Canard - Cane - Caneton.;free;true;0;0.0
+48;Le terme “corbillot” désigne :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le petit du corbeau.;free;true;0;0.0
+49;Quelle confusion est volontairement exploitée en concours ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Toutes les réponses.;free;true;0;0.0
+50;Quel animal a un petit dont le nom n’évoque pas directement l’espèce ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Singe.;free;true;0;0.0
+51;Le bébé de l’orgue est appelé :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Orqueau.;free;true;0;0.0
+52;Quel duo femelle/petit est exact ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Guéparde - Guépardeau.;free;true;0;0.0
+53;Le petit de la grenouille est :;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le têtard.;free;true;0;0.0
+54;Quelle affirmation est correcte ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le veau peut être marin.;free;true;0;0.0
+55;Quel animal a un petit dont le nom commence par une consonne rare en français courant ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Zèbre.;free;true;0;0.0
+56;Quelle paire est exacte ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Girafe - Girafon ou Girafeau.;free;true;0;0.0
+57;Quel animal a un petit appelé « blancon » ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Le phoque.;free;true;0;0.0
+58;Quelle proposition est fausse ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Dauphin - Dauphine - Baleineau.;free;true;0;0.0
+59;Quel animal a un petit dont le nom ne se termine pas par -eau ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est Lama.;free;true;0;0.0
+60;Quelle est la femelle du porc ?;CULTURE_GENERALE;RADIOBOX;{animaux};DEBUTANT;30;La bonne réponse est La truie.;free;true;0;0.0
