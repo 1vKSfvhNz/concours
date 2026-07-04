@@ -1,0 +1,169 @@
+================================================================================
+                    📚 CONCOURS - PLATEFORME DE PRÉPARATION AUX CONCOURS
+                    Version 1.0.0
+================================================================================
+
+📌 DESCRIPTION GÉNÉRALE
+================================================================================
+
+Concours est une plateforme complète de préparation aux concours et examens.
+Elle permet aux utilisateurs de :
+
+   📖 Consulter des cours et des annales
+   📝 Passer des examens et tests en ligne
+   📊 Suivre leur progression
+   🏆 Accéder à des concours par type et cycle
+   💳 Gérer leurs abonnements
+
+La plateforme est conçue pour les étudiants, les candidats aux concours et
+les professionnels souhaitant se former et s'évaluer.
+
+================================================================================
+🎯 OBJECTIFS DU PROJET
+================================================================================
+
+1. Offrir une plateforme de préparation aux concours
+2. Centraliser les annales et cours par concours
+3. Proposer des examens et tests en ligne
+4. Suivre la progression des utilisateurs
+5. Générer des recommandations personnalisées
+6. Proposer un système d'abonnement premium
+
+================================================================================
+⚙️ FONCTIONNALITÉS PRINCIPALES
+================================================================================
+
+📚 1. GESTION DES CONCOURS
+   - Type de concours (Pharmacie, Médecine, Droit, etc.)
+   - Cycle (Licence, Master, Doctorat)
+   - Sessions par année
+   - Organisation et description
+
+📖 2. COURS ET PARCOURS
+   - Matières (Mathématiques, Chimie, Physique, etc.)
+   - Niveaux (Débutant, Intermédiaire, Avancé)
+   - Parcours d'apprentissage
+   - Recommandations personnalisées
+
+📝 3. EXAMENS ET TESTS
+   - Génération aléatoire d'examens
+   - QCM avec réponses
+   - Mode démo (public)
+   - Mode premium (examen complet)
+   - Correction automatique
+   - Historique et statistiques
+
+❓ 4. QUESTIONS
+   - Banque de questions
+   - Filtrage par matière, niveau, tags
+   - Réponses avec correction
+   - Statistiques par question
+
+📊 5. PROGRESSION
+   - Suivi des cours terminés
+   - Pourcentage de progression
+   - Examens passés
+   - Statistiques globales
+   - Recommandations
+
+👤 6. GESTION DES UTILISATEURS
+   - Inscription avec code
+   - Connexion sécurisée
+   - Profil utilisateur
+   - Historique d'activité
+   - Badges et niveaux
+
+💳 7. SYSTÈME DE PAIEMENT
+   - Abonnements (Free / Premium)
+   - Paiements par Mobile Money
+   - Historique des paiements
+   - Facturation
+
+================================================================================
+🛠️ STACK TECHNOLOGIQUE
+================================================================================
+
+BACKEND :
+   - FastAPI 0.100+      : Framework API REST
+   - SQLAlchemy 2.0+     : ORM asynchrone
+   - PostgreSQL 15+      : Base de données
+   - Alembic 1.18+       : Migrations
+   - Pydantic 2.0+       : Validation
+   - JWT (PyJWT) 2.13+   : Authentification
+
+FRONTEND WEB :
+   - SvelteKit 2.0+      : Framework JavaScript
+   - TailwindCSS 3.0+    : Framework CSS
+   - Skeleton UI         : Composants UI
+
+APPLICATION MOBILE :
+   - Capacitor           : Application hybride
+   - Android             : Version Android
+
+================================================================================
+📁 STRUCTURE DU PROJET
+================================================================================
+
+concours/
++-- Backend/
+|   +-- app/
+|   |   +-- api/v1/          # Routes API
+|   |   +-- core/            # Configuration et sécurité
+|   |   +-- enums/           # Énumérations
+|   |   +-- models/          # Modèles SQLAlchemy
+|   |   +-- schemas/         # Schémas Pydantic
+|   |   +-- services/        # Services métier
+|   |   +-- static/          # Fichiers statiques
+|   |   +-- templates/       # Templates HTML
+|   |   +-- logs/            # Logs
+|   +-- requirements.txt
+|   +-- .env.example
++-- Frontend/
+|   +-- src/
+|   |   +-- lib/             # Bibliothèques
+|   |   +-- routes/          # Routes SvelteKit
+|   +-- static/
+|   +-- android/             # Application Android
+|   +-- package.json
++-- pdf/                     # Fichiers PDF
+
+================================================================================
+🔐 AUTHENTIFICATION
+================================================================================
+
+L'application utilise un système d'authentification par code à 6 chiffres
+envoyé par email.
+
+PROCESSUS DE CONNEXION :
+   1. L'utilisateur saisit son email
+   2. Un code à 6 chiffres est envoyé par email
+   3. L'utilisateur saisit le code pour se connecter
+   4. Un token JWT est généré pour les sessions
+
+================================================================================
+📚 DOCUMENTATION API
+================================================================================
+
+   🔵 Swagger UI  : http://localhost:8000/docs
+   🔴 ReDoc      : http://localhost:8000/redoc
+
+================================================================================
+📧 CONTACT
+================================================================================
+
+   🌐 Projet : https://github.com/1vKSfvhNz/herboguide
+   📧 Email : concoursdirectetpro2025@gmail.com
+   📞 Téléphone : +22661506121
+
+================================================================================
+🏢 À PROPOS DE L'AUTEUR
+================================================================================
+
+   BELEMSOBGO Ozias Kévin Jaïrus Noomwende - Développeur Full Stack
+   Spécialisé en : FastAPI, SvelteKit, PostgreSQL, Docker
+   Expérience : Développement d'applications web et mobiles
+   Passion : Logiciels, Applications et l'Electronique
+
+================================================================================
+                    📚 CONCOURS - © 2024 Tous droits réservés
+================================================================================
