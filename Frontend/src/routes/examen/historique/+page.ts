@@ -13,21 +13,18 @@ interface PageData {
 export const load: Load = async () => {
   try {
     // Charger les données initiales en parallèle via les stores
-    const [concoursRes, modesRes, cyclesRes] = await Promise.all([
-      concoursStore.fetchConcours(),
-      examenStore.chargerModesExamen(),
-      concoursStore.fetchCycles()
+    const [concoursRes, modesRes] = await Promise.all([
+      concoursStore.fetchConcours(null),
+      examenStore.chargerModesExamen()
     ]);
 
     // Récupérer l'état actuel des stores
     const concoursList = concoursRes || [];
     const modesList = (modesRes || []).filter(mode => mode.value !== 'demo');
-    const cyclesList = cyclesRes || [];
 
     return {
       concoursList,
-      modesList,
-      cyclesList,
+      modesList
     };
   } catch (error) {
     console.error('Error loading page data:', error);
@@ -38,11 +35,6 @@ export const load: Load = async () => {
       modesList: [
         { value: 'examen', name: 'Mode Examen' },
         { value: 'simulation', name: 'Mode Simulation' }
-      ],
-      cyclesList: [
-        { id_cycle: 1, label: 'A' },
-        { id_cycle: 2, label: 'B' },
-        { id_cycle: 3, label: 'C' }
       ]
     };
   }

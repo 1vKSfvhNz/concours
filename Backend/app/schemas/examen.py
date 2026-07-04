@@ -7,8 +7,9 @@ from enums import ModeExamen, NiveauDifficulte
 # ========== ENUMS ==========
 
 class CorrectionRequest(BaseModel):
+    type_concours: str
+    ordre_questions: Dict[int, int]
     reponses: Dict[str, Union[int, List[int]]]
-    ordre_reponses: Dict[str, int]
     duree_secondes: int
 
 # ========== REQUÊTES ==========
@@ -88,8 +89,8 @@ class ExamenResponse(BaseModel):
     examen_uuid: str = Field(None, description="Identifiant unique de l'examen")
     id_concours: int
     type_concours: str
-    id_session: Optional[int]
-    session: Optional[str]
+    id_session: Optional[int] = None
+    session: Optional[str] = None
     questions: List[QuestionExamen]
     mode: ModeExamen
     nombre_questions: int

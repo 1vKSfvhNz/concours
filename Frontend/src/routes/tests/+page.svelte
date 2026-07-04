@@ -48,7 +48,7 @@
       ExamenPublicAPI.sauvegarderExamenLocal(examen);
       
       // Rediriger vers la page du test
-      goto(`/tests/${examen.id_examen}`);
+      goto(`/tests/${examen.examen_uuid}`);
     } catch (err) {
       errorMessage = err instanceof Error ? err.message : 'Une erreur est survenue';
     } finally {

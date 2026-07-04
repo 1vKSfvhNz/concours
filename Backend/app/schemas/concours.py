@@ -69,7 +69,7 @@ class ConcoursResponse(ConcoursBase):
 
 class ConcoursDemoResponse(BaseModel):
     total: int
-    concours: List[Dict]
+    concours: List[ConcoursResponse]
     message: str
     limitations: dict
 

@@ -11,9 +11,10 @@ export interface DemoExamRequest {
 }
 
 export interface CorrectionRequest {
-  examen_id: string;
+  examen_uuid: string;
+  type_concours: string;
   reponses: Record<string, number | number[]>;
-  ordre_reponses: Record<string, number>;
+  ordre_questions: Record<string, number>;
   duree_secondes: number
 }
 
@@ -133,10 +134,11 @@ export class ExamenPublicAPI {
   static async corrigerExamenDemo(request: CorrectionRequest): Promise<ResultatExamenResponse> {
     try {
       const response = await api.post<ResultatExamenResponse>(
-        `${this.basePath}/${encodeURIComponent(request.examen_id)}/corriger`,
+        `${this.basePath}/${encodeURIComponent(request.examen_uuid)}/corriger`,
         {
+          type_concours: request.type_concours,
           reponses: request.reponses,
-          ordre_reponses: request.ordre_reponses,
+          ordre_questions: request.ordre_questions,
           duree_secondes: request.duree_secondes
         }
       );

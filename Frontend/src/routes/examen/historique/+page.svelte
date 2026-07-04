@@ -12,14 +12,14 @@
     data: {
       concoursList: ConcoursResponse[];
       modesList: Array<{ name: string; value: string }>;
-      cyclesList: Array<{ label: string; id_cycle: number }>;
+      // cyclesList: Array<{ label: string; id_cycle: number }>;
     };
   }>();
 
   // Filtres pour l'historique (sans limit/offset, chargement complet)
   let filters = $state({
     id_concours: null as number | null,
-    id_cycle: null as number | null,
+    // id_cycle: null as number | null,
     date_passage: null as string | null,
     limit: 15,
     offset: 0
@@ -32,7 +32,7 @@
 
   const idCycle = localStorage.getItem('historique/id_cycle');
   // svelte-ignore state_referenced_locally
-  filters.id_cycle = idCycle !== null ? Number(idCycle) : null;
+  // filters.id_cycle = idCycle !== null ? Number(idCycle) : null;
 
   // La date reste une string ou null, mais on ignore "null" comme valeur
   const datePassageRaw = localStorage.getItem('historique/date_passage');
@@ -114,7 +114,7 @@
 
   async function chargerStatistiquesExamens() {
     try {
-      const stats = await progressionStore.fetchExamStatistics(filters.id_concours, filters.id_cycle, 'all');
+      const stats = await progressionStore.fetchExamStatistics(filters.id_concours, null, 'all');
       statistiquesExamens = stats;
     } catch (e: any) {
       console.error('Erreur chargement stats examens', e);
@@ -130,7 +130,7 @@
   async function resetFilters() {
     filters = {
       id_concours: null,
-      id_cycle: null,
+      // id_cycle: null,
       date_passage: null,
       limit: 40,
       offset: 0
@@ -143,8 +143,8 @@
     localStorage.setItem('Path', 'historique');
     if (filters.id_concours !== null)
       localStorage.setItem('historique/id_concours', String(filters.id_concours));
-    if (filters.id_cycle !== null)
-      localStorage.setItem('historique/id_cycle', String(filters.id_cycle));
+    // if (filters.id_cycle !== null)
+    //   localStorage.setItem('historique/id_cycle', String(filters.id_cycle));
     if (filters.date_passage !== null)
       localStorage.setItem('historique/date_passage', String(filters.date_passage));
     goto(`/examen/resultats/${uuid}`);
@@ -206,7 +206,7 @@
 
       <!-- Sélecteur de cycle -->
       <!-- svelte-ignore event_directive_deprecated -->
-      <select
+      <!-- <select
         bind:value={filters.id_cycle}
         on:change={appliquerFiltres}
         class="px-3 py-2 border border-gray-300 rounded-lg"
@@ -216,8 +216,8 @@
           <option value={cycle.id_cycle}>
             {cycle.label}
           </option>
-        {/each}
-      </select>
+        {/each} -->
+      <!-- </select> -->
 
       <!-- Filtre par date -->
       <!-- svelte-ignore event_directive_deprecated -->
@@ -283,13 +283,13 @@
           </svg>
           <h4 class="text-lg font-medium text-gray-900 mb-2">Aucun résultat trouvé</h4>
           <p class="text-gray-600 mb-4">
-            {#if filters.id_concours || filters.id_cycle || filters.date_passage}
+            {#if filters.id_concours || filters.date_passage}
               Aucun examen ne correspond à vos critères.
             {:else}
               Vous n'avez encore passé aucun examen.
             {/if}
           </p>
-          {#if filters.id_concours || filters.id_cycle || filters.date_passage}
+          {#if filters.id_concours || filters.date_passage}
             <!-- svelte-ignore event_directive_deprecated -->
             <button on:click={resetFilters} class="px-4 py-2 bg-blue-600 text-white rounded-lg">
               Réinitialiser les filtres

@@ -1,12 +1,14 @@
 # routes/examen_public.py
 from fastapi import APIRouter, Depends, HTTPException, Query
+from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
-from typing import Optional
 
 from core.database_async import get_db
 from services import examen_public_service
 from schemas.examen import ExamenResponse, ResultatExamenResponse, CorrectionRequest
 from schemas.concours import ConcoursDemoResponse
+from models.question import Question
+from models.concours import Concours
 
 examen_public_router = APIRouter(prefix="/examen/demo", tags=["Examen Démo"])
 
@@ -36,52 +38,43 @@ async def get_available_concours_for_demo(
             detail=f"Erreur lors de la récupération des concours: {str(e)}"
         )
 
-
 @examen_public_router.post("/generer", response_model=ExamenResponse)
 async def generate_demo_exam(
     type_concours: str,
     nombre_questions: int = Query(..., ge=5, le=20),
-    cycle_session: Optional[str] = None,
     db: AsyncSession = Depends(get_db)
 ):
     """
     Génère un examen QCM démo sans authentification
     """
     try:
-        concours_disponibles = await examen_public_service.get_concours_disponibles(db)
-        types_disponibles = [c["type_concours"] for c in concours_disponibles]
+        # =====================================================
+        # 🔎 Récupérer le concours via le modèle
+        # =====================================================
+        stmt = select(Concours).where(
+            Concours.type_concours.ilike(type_concours.strip())
+        )
+        result = await db.execute(stmt)
+        concours = result.scalar_one_or_none()
 
-        if not types_disponibles:
+        if not concours:
             raise HTTPException(
                 status_code=404,
-                detail="Aucun concours disponible pour les démos. Veuillez contacter l'administrateur."
+                detail=f"Concours '{type_concours}' introuvable"
             )
 
-        type_concours_normalized = type_concours.lower().strip()
-        types_disponibles_normalized = [t.lower() for t in types_disponibles]
-
-        if type_concours_normalized not in types_disponibles_normalized:
-            matching_types = [t for t in types_disponibles if type_concours_normalized in t.lower()]
-            if matching_types:
-                raise HTTPException(
-                    status_code=400,
-                    detail=f"Type de concours non disponible pour les démos. "
-                           f"Suggestions: {', '.join(matching_types[:3])}"
-                )
-            else:
-                raise HTTPException(
-                    status_code=400,
-                    detail=f"Type de concours non disponible. "
-                           f"Types disponibles: {', '.join(types_disponibles[:10])}"
-                )
-
+        # =====================================================
+        # 🎯 Génération examen DEMO
+        # =====================================================
         examen = await examen_public_service.generer_examen_demo(
             db=db,
-            type_concours=type_concours,
-            nombre_questions=nombre_questions,
-            cycle_session=cycle_session
+            id_concours=concours.id_concours,  # ✅ FIX
+            nombre_questions=nombre_questions
         )
 
+        # =====================================================
+        # ✨ Message bonus
+        # =====================================================
         if examen.instructions:
             examen.instructions["message"] = (
                 "Cet examen est une démonstration. "
@@ -93,37 +86,35 @@ async def generate_demo_exam(
 
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
+
     except HTTPException:
         raise
+
     except Exception as e:
         raise HTTPException(
             status_code=500,
             detail=f"Erreur lors de la génération de l'examen: {str(e)}"
         )
 
+# Dans examen_public_router.py
 
-@examen_public_router.post("/{examen_id}/corriger", response_model=ResultatExamenResponse)
+@examen_public_router.post("/{examen_uuid}/corriger", response_model=ResultatExamenResponse)
 async def correct_demo_exam(
-    examen_id: str,
+    examen_uuid: str,
     payload: CorrectionRequest,
     db: AsyncSession = Depends(get_db)
 ):
     """
     Corrige un examen démo et retourne les résultats
     """
-    reponses = payload.reponses
-    ordre_reponses = payload.ordre_reponses
-    duree_secondes = payload.duree_secondes
-
     try:
-        if not reponses:
-            raise HTTPException(
-                status_code=400,
-                detail="Aucune réponse fournie"
-            )
+        # Vérifier que des réponses sont fournies
+        if not payload.reponses:
+            raise HTTPException(status_code=400, detail="Aucune réponse fournie")
 
+        # Convertir les clés en int et les valeurs en int/list[int]
         reponses_validees = {}
-        for q_id, r_value in reponses.items():
+        for q_id, r_value in payload.reponses.items():
             try:
                 question_id = int(q_id)
                 if isinstance(r_value, list):
@@ -136,9 +127,10 @@ async def correct_demo_exam(
                     detail=f"Format invalide pour la question {q_id}: {str(e)}"
                 )
 
+        # Convertir l'ordre des questions (optionnel)
         ordre_valide = {}
-        if ordre_reponses:
-            for q_id, ordre in ordre_reponses.items():
+        if payload.ordre_questions:
+            for q_id, ordre in payload.ordre_questions.items():
                 try:
                     question_id = int(q_id)
                     ordre_valide[question_id] = int(ordre)
@@ -148,22 +140,14 @@ async def correct_demo_exam(
                         detail=f"Format invalide pour l'ordre de la question {q_id}"
                     )
 
-        reponses_ordonnees = {}
-        if ordre_valide:
-            questions_triees = sorted(
-                reponses_validees.items(),
-                key=lambda x: ordre_valide.get(x[0], float('inf'))
-            )
-            for question_id, reponse in questions_triees:
-                reponses_ordonnees[question_id] = reponse
-        else:
-            reponses_ordonnees = reponses_validees
-
+        # Appeler le service
         resultat = await examen_public_service.corriger_examen_demo(
             db=db,
-            examen_id=examen_id,
-            reponses_utilisateur=reponses_ordonnees,
-            duree_secondes=duree_secondes
+            examen_uuid=examen_uuid,
+            type_concours=payload.type_concours,
+            reponses_utilisateur=reponses_validees,
+            duree_secondes=payload.duree_secondes,
+            ordre_questions=ordre_valide  # Optionnel
         )
 
         return resultat
@@ -175,7 +159,6 @@ async def correct_demo_exam(
             status_code=500,
             detail=f"Erreur lors de la correction: {str(e)}"
         )
-
 
 @examen_public_router.get("/session/{session_id}/info")
 async def get_session_demo_info(
@@ -228,9 +211,7 @@ async def get_demo_stats(
                     "total_concours_disponibles": 0,
                     "total_questions_publiques": 0,
                     "moyenne_questions_par_concours": 0,
-                    "questions_par_type": {}
                 },
-                "top_concours": [],
                 "limitations": {
                     "max_questions_par_examen": 20,
                     "types_questions": "QCM uniquement",
@@ -239,19 +220,13 @@ async def get_demo_stats(
                 },
                 "message": "Aucun concours avec des questions publiques disponibles."
             }
+        
+        stmt = select(Question).where(Question.est_gratuit == True)
+        result = await db.execute(stmt)
+        questions = result.scalars().all()
 
-        total_questions = sum(c["questions_gratuites"] for c in concours)
+        total_questions = len(questions)
         total_concours = len(concours)
-
-        questions_par_type = {}
-        for c in concours:
-            questions_par_type[c["type_concours"]] = questions_par_type.get(c["type_concours"], 0) + c["questions_gratuites"]
-
-        top_concours = sorted(
-            concours,
-            key=lambda x: x["questions_gratuites"],
-            reverse=True
-        )[:5]
 
         return {
             "statistiques": {
@@ -259,16 +234,8 @@ async def get_demo_stats(
                 "total_questions_publiques": total_questions,
                 "moyenne_questions_par_concours": round(
                     total_questions / max(1, total_concours), 1
-                ),
-                "questions_par_type": questions_par_type
+                )
             },
-            "top_concours": [
-                {
-                    "type": c["type_concours"],
-                    "questions": c["questions_gratuites"]
-                }
-                for c in top_concours
-            ],
             "limitations": {
                 "max_questions_par_examen": 20,
                 "types_questions": "QCM uniquement",

@@ -350,7 +350,7 @@ async def register(
 
     # Créer le token d'accès
     access_token_expires = timedelta(hours=settings.ACCESS_TOKEN_EXPIRE_HOURS)
-    access_token = await auth_service.create_access_token(
+    access_token = auth_service.create_access_token(
         data={
             "sub": user.username,
             "user_id": user.id,

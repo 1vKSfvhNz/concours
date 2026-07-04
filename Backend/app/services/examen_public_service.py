@@ -10,7 +10,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from core.config import format_duree
 from models.concours import Concours, SessionConcours
 from models.question import Question, Reponse, SessionQuestion
-from enums import TypeConcours
 from schemas.examen import (
     ExamenResponse,
     QuestionExamen,
@@ -55,126 +54,115 @@ class ExamenPublicService:
     @staticmethod
     async def generer_examen_demo(
         db: AsyncSession,
-        type_concours: str,
+        id_concours: int,
         nombre_questions: int = 10,
-        cycle_session: Optional[str] = None,
-        niveau_difficulte: Optional[str] = None,
-        tags: Optional[List[str]] = None
+        difficulte: Optional[str] = None,
+        themes: Optional[List[str]] = None,
     ) -> ExamenResponse:
+
+        # ============================================================
+        # 🎯 Sécurisation nombre de questions
+        # ============================================================
         if nombre_questions < 5 or nombre_questions > 20:
             nombre_questions = 10
 
-        # Requête de base : questions gratuites
-        stmt = select(Question).distinct().where(Question.est_gratuit.is_(True))
+        # ============================================================
+        # 📥 Récupération questions (FREE uniquement)
+        # ============================================================
+        from services.question_service import QuestionService
 
-        # Filtre par type de concours via les relations
-        if type_concours:
-            try:
-                type_concours_enum = TypeConcours(type_concours)
-                stmt = (
-                    stmt
-                    .join(SessionQuestion, Question.sessions)
-                    .join(SessionConcours, SessionQuestion.session)
-                    .join(Concours, SessionConcours.concours)
-                    .where(Concours.type_concours == type_concours_enum)
-                )
-            except ValueError:
-                # Fallback : filtre par tags
-                stmt = stmt.where(Question.tags.contains([type_concours]))
+        questions = await QuestionService.generate_random_questions(
+            db=db,
+            id_concours=id_concours,
+            plan_utilisateur="free",  # 🔥 MODE DEMO = FREE
+            nombre_questions=nombre_questions,
+            difficulte=difficulte,
+            themes=themes
+        )
 
-        if cycle_session:
+        if not questions:
+            raise ValueError("Aucune question disponible pour ce concours en mode démo")
+
+        # ============================================================
+        # 🧠 Construction examen
+        # ============================================================
+        questions_examen: list[QuestionExamen] = []
+        total_duree_secondes = 0
+
+        for question in questions:
+
+            # Récupérer réponses
             stmt = (
-                stmt
-                .join(SessionQuestion, Question.sessions)
-                .join(SessionConcours, SessionQuestion.session)
-                .where(SessionConcours.cycle_session == cycle_session)
-            )
-
-        if niveau_difficulte:
-            stmt = stmt.where(Question.niveau_difficulte == niveau_difficulte)
-
-        if tags:
-            for tag in tags:
-                stmt = stmt.where(Question.tags.contains([tag]))
-
-        stmt = stmt.limit(200)
-        result = await db.execute(stmt)
-        questions_disponibles = list(result.scalars().all())
-
-        if not questions_disponibles:
-            # Fallback ultime : juste questions gratuites avec tags
-            stmt = select(Question).where(Question.est_gratuit.is_(True))
-            if type_concours:
-                stmt = stmt.where(Question.tags.contains([type_concours]))
-            if tags:
-                for tag in tags:
-                    stmt = stmt.where(Question.tags.contains([tag]))
-            result = await db.execute(stmt.limit(100))
-            questions_disponibles = list(result.scalars().all())
-
-        if not questions_disponibles:
-            raise ValueError(f"Aucune question gratuite disponible pour {type_concours}")
-
-        # Sélection aléatoire
-        if len(questions_disponibles) > nombre_questions:
-            questions_selectionnees = random.sample(questions_disponibles, nombre_questions)
-        else:
-            questions_selectionnees = questions_disponibles
-
-        questions_formatees = []
-        for question in questions_selectionnees:
-            # Récupérer les réponses
-            stmt_reponses = (
                 select(Reponse)
                 .where(Reponse.id_question == question.id_question)
                 .order_by(Reponse.ordre_affichage)
             )
-            result_reponses = await db.execute(stmt_reponses)
-            reponses = list(result_reponses.scalars().all())
+            result = await db.execute(stmt)
+            reponses = result.scalars().all()
 
             if not reponses:
                 continue
 
+            # Mélange
             reponses_melangees = random.sample(reponses, len(reponses))
+
             reponses_examen = [
                 ReponseExamen(
-                    id_reponse=rep.id_reponse,
-                    texte_reponse=rep.texte_reponse,
+                    id_reponse=r.id_reponse,
+                    texte_reponse=r.texte_reponse,
                     ordre_affichage=i
                 )
-                for i, rep in enumerate(reponses_melangees, 1)
+                for i, r in enumerate(reponses_melangees, 1)
             ]
 
-            questions_formatees.append(
+            questions_examen.append(
                 QuestionExamen(
                     id_question=question.id_question,
                     enonce=question.enonce,
                     type_question=question.type_question.value,
                     reponses=reponses_examen,
                     points=1,
-                    temps_suggere_secondes=ExamenPublicService._get_temps_suggere(question)
+                    temps_suggere_secondes=question.temps_estime_secondes or 60
                 )
             )
 
-        if not questions_formatees:
-            raise ValueError("Aucune question gratuite valide avec réponses disponibles")
+            total_duree_secondes += question.temps_estime_secondes or 60
 
-        duree_estimee = sum(q.temps_suggere_secondes for q in questions_formatees) // 60
+        if not questions_examen:
+            raise ValueError("Aucune question valide avec réponses")
 
+        # ============================================================
+        # 🧠 Infos concours
+        # ============================================================
+        stmt_concours = select(Concours).where(
+            Concours.id_concours == id_concours
+        )
+        result_concours = await db.execute(stmt_concours)
+        concours = result_concours.scalar_one_or_none()
+
+        # ============================================================
+        # ⏱️ Durée
+        # ============================================================
+        duree_estimee_minutes = max(1, total_duree_secondes // 60)
+        # ============================================================
+        # 📤 Retour
+        # ============================================================
         return ExamenResponse(
-            id_examen=str(uuid.uuid4()),
-            questions=questions_formatees,
-            type_concours=type_concours,
-            cycle_session=cycle_session or "Tous cycles",
+            examen_uuid=str(uuid.uuid4()),
+            id_concours=id_concours,
+            type_concours=concours.type_concours if concours else "None",
+            questions=questions_examen,
             mode=ModeExamen.DEMO,
-            nombre_questions=len(questions_formatees),
-            duree_estimee_minutes=max(1, duree_estimee),
+            nombre_questions=len(questions_examen),
+            duree_estimee_minutes=duree_estimee_minutes,
             timestamp_generation=datetime.now(timezone.utc),
             instructions={
-                "limitations": "Cet examen est une démo avec des questions gratuites uniquement. Les résultats ne seront pas sauvegardés.",
-                "max_questions": len(questions_formatees),
-                "expire_in": "24h",
+                "mode": "demo",
                 "niveau_acces": "free",
+                "limitations": "Questions gratuites uniquement",
+                "expire_in": "24h",
+                "themes": themes or [],
+                "difficulte": difficulte or "mixte",
             }
         )
 
@@ -184,97 +172,102 @@ class ExamenPublicService:
     @staticmethod
     async def corriger_examen_demo(
         db: AsyncSession,
-        examen_id: str,
+        examen_uuid: str,
+        type_concours: str,
         reponses_utilisateur: Dict[int, Union[int, List[int]]],
-        duree_secondes: int = 0
+        duree_secondes: int = 0,
+        ordre_questions: Dict[int, int] = None  # Optionnel, pour l'ordre d'affichage
     ) -> ResultatExamenResponse:
-        if not reponses_utilisateur:
-            raise ValueError("Aucune réponse fournie")
+        """
+        Corrige un examen démo.
+        - Récupère toutes les questions de l'examen (via l'UUID)
+        - Pour chaque question, cherche la réponse utilisateur (si aucune, elle est considérée comme vide)
+        - Évalue chaque question via QuestionService.evaluate_answer
+        - Génère les statistiques et recommandations
+        """
 
-        corrections = []
+        # 3. Parcourir toutes les questions
+        details_correction: List[DetailCorrection] = []
         score = 0
-        total_questions = len(reponses_utilisateur)
+        total_questions = len(ordre_questions)
 
-        for question_id, reponse_utilisateur in reponses_utilisateur.items():
-            # Récupérer la question
-            stmt_q = select(Question).where(Question.id_question == question_id)
-            result_q = await db.execute(stmt_q)
-            question = result_q.scalar_one_or_none()
+        from services.question_service import QuestionService
 
-            if not question:
-                continue
+        for id, ordre in ordre_questions.items():
+            # Récupérer la réponse utilisateur pour cette question (si présente)
+            reponse_utilisateur = reponses_utilisateur.get(id)
 
-            # Récupérer toutes les réponses correctes
-            stmt_correct = select(Reponse).where(
-                Reponse.id_question == question_id,
-                Reponse.est_correcte == True
+            # Évaluer via QuestionService
+            evaluation = await QuestionService.evaluate_answer(
+                db=db,
+                question_id=id,
+                reponse_ids=reponse_utilisateur
             )
-            result_correct = await db.execute(stmt_correct)
-            reponses_correctes = list(result_correct.scalars().all())
 
-            # Convertir la réponse utilisateur en liste
-            if isinstance(reponse_utilisateur, int):
-                reponses_utilisateur_ids = [reponse_utilisateur]
-            else:
-                reponses_utilisateur_ids = reponse_utilisateur
+            stmt_qu = select(Question).where(Question.id_question == id)
+            result = await db.execute(stmt_qu)
+            question = result.scalar_one_or_none()
 
-            # Récupérer les objets réponses utilisateur
-            reponses_utilisateur_obj = []
-            if reponses_utilisateur_ids:
-                stmt_user = select(Reponse).where(Reponse.id_reponse.in_(reponses_utilisateur_ids))
-                result_user = await db.execute(stmt_user)
-                reponses_utilisateur_obj = list(result_user.scalars().all())
-
-            reponses_correctes_ids = [rc.id_reponse for rc in reponses_correctes]
-
-            # Vérification de la réponse
-            est_correcte = False
-            if isinstance(reponse_utilisateur, list) or len(reponses_correctes) > 1:
-                reponses_utilisateur_set = set(reponses_utilisateur_ids)
-                reponses_correctes_set = set(reponses_correctes_ids)
-                est_correcte = (reponses_utilisateur_set == reponses_correctes_set)
-            else:
-                if reponses_utilisateur_ids and len(reponses_correctes) == 1:
-                    est_correcte = (reponses_utilisateur_ids[0] == reponses_correctes_ids[0])
-
-            if est_correcte:
+            # Incrémenter le score si correct
+            if evaluation.get("correct"):
                 score += 1
 
-            # Textes pour le feedback
-            reponse_texte_utilisateur = ", ".join(r.texte_reponse for r in reponses_utilisateur_obj)
-            reponse_texte_correcte = ", ".join(r.texte_reponse for r in reponses_correctes)
+            # Récupérer les textes des réponses utilisateur
+            reponses_user = []
+            if reponse_utilisateur is not None:
+                if isinstance(reponse_utilisateur, int):
+                    stmt_ru = select(Reponse).where(Reponse.id_reponse == reponse_utilisateur)
+                    result_ru = await db.execute(stmt_ru)
+                    reponses_user = list(result_ru.scalars().all())
+                elif isinstance(reponse_utilisateur, list) and reponse_utilisateur:
+                    stmt_ru = select(Reponse).where(Reponse.id_reponse.in_(reponse_utilisateur))
+                    result_ru = await db.execute(stmt_ru)
+                    reponses_user = list(result_ru.scalars().all())
 
-            explications = [question.explication for rc in reponses_correctes if question.explication]
-            explication = ", ".join(explications) if explications else None
-
-            corrections.append(
-                DetailCorrection(
-                    question_enonce=question.enonce,
-                    type_question=question.type_question.value,
-                    reponse_texte_utilisateur=reponse_texte_utilisateur,
-                    reponse_texte_correcte=reponse_texte_correcte,
-                    est_correcte=est_correcte,
-                    explication=explication,
-                    niveau_difficulte=question.niveau_difficulte.value if question.niveau_difficulte else None,
-                    tags=question.tags or []
-                )
+            texte_reponse_utilisateur = (
+                ", ".join(r.texte_reponse for r in reponses_user)
+                if reponses_user else None
             )
 
-        pourcentage = (score / total_questions * 100) if total_questions > 0 else 0
-        note_sur_20 = (score / total_questions * 20) if total_questions > 0 else 0
+            # Bonnes réponses
+            correct_reponses = evaluation.get("correct_reponses") or []
+            texte_bonnes_reponses = ", ".join(r.texte_reponse for r in correct_reponses)
 
-        themes_performance = await ExamenPublicService._analyser_themes_performance(corrections)
-        niveaux_performance = await ExamenPublicService._analyser_performance_par_niveau(corrections)
-        insights = await ExamenPublicService._generer_insights_detaille(corrections)
-        recommendations = await ExamenPublicService._generer_recommandations(themes_performance, corrections)
+            detail = DetailCorrection(
+                question_enonce=question.enonce or "",
+                type_question=question.type_question.value,
+                reponse_texte_utilisateur=texte_reponse_utilisateur,
+                reponse_texte_correcte=texte_bonnes_reponses,
+                est_correcte=evaluation.get("correct", False),
+                explication=question.explication,
+                niveau_difficulte=(
+                    question.niveau_difficulte.value
+                    if question.niveau_difficulte else None
+                ),
+                tags=list(question.tags) if question.tags else None
+            )
+            details_correction.append(detail)
+
+        # 4. Calculs finaux
+        pourcentage = (score / total_questions * 100) if total_questions > 0 else 0
+        note_sur_20 = (pourcentage * 20) / 100
+
+        # 5. Statistiques et recommandations
+        themes_performance = await ExamenPublicService._analyser_themes_performance(details_correction)
+        niveaux_performance = await ExamenPublicService._analyser_performance_par_niveau(details_correction)
+        insights = await ExamenPublicService._generer_insights_detaille(details_correction)
+        recommendations = await ExamenPublicService._generer_recommandations(themes_performance, details_correction)
 
         return ResultatExamenResponse(
+            examen_uuid=examen_uuid,
+            type_concours=type_concours,
+            mode=ModeExamen.DEMO.value,
             score=score,
             total_questions=total_questions,
             pourcentage=round(pourcentage, 2),
             duree=format_duree(duree_secondes),
             note_sur_20=round(note_sur_20, 2),
-            details_correction=corrections,
+            details_correction=details_correction,
             statistiques={
                 "score_pourcentage": round(pourcentage, 2),
                 "questions_correctes": score,
@@ -283,7 +276,7 @@ class ExamenPublicService:
                 "performance_par_niveau": niveaux_performance,
                 "mode": "demo",
                 "insights": insights,
-                "examen_id": examen_id,
+                "examen_uuid": examen_uuid,
                 "mode_correction": "demo",
                 "ordre_total_questions": total_questions
             },
@@ -415,34 +408,22 @@ class ExamenPublicService:
     # MÉTHODES D'INFORMATION
     # ------------------------------------------------------------------
     @staticmethod
-    async def get_concours_disponibles(db: AsyncSession) -> List[Dict]:
-        """
-        Liste des concours disponibles pour les démos (au moins 1 question gratuite)
-        """
-        stmt = (
-            select(
-                Concours.id_concours,
-                Concours.type_concours,
-                func.count(distinct(Question.id_question)).label("questions_gratuites")
-            )
-            .join(Concours.sessions)
-            .join(SessionConcours.questions)
-            .join(SessionQuestion.question)
-            .where(Question.est_gratuit.is_(True))
-            .group_by(Concours.id_concours, Concours.type_concours)
-        )
+    async def get_concours_disponibles(
+        db: AsyncSession,
+        skip: int = 0,
+        limit: int = 100,
+        type_concours: Optional[str] = None,
+    ) -> List[Concours]:
+        """Récupère la liste des concours avec filtres (asynchrone)"""
+        stmt = select(Concours).where(Concours.est_gratuit == True)
+
+        if type_concours:
+            stmt = stmt.where(Concours.type_concours == type_concours)
+
+        stmt = stmt.order_by(Concours.type_concours.asc()).offset(skip).limit(limit)
         result = await db.execute(stmt)
-        rows = result.all()
-
-        return [
-            {
-                "id_concours": row.id_concours,
-                "type_concours": row.type_concours.value if hasattr(row.type_concours, 'value') else str(row.type_concours),
-                "questions_gratuites": row.questions_gratuites
-            }
-            for row in rows
-        ]
-
+        return list(result.scalars().all())
+    
     @staticmethod
     async def get_session_demo_info(
         db: AsyncSession,
